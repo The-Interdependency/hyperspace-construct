@@ -22,13 +22,30 @@ jobs:
           node --version
           df -h .
           df -i .
+      - name: Build and verify the independent layer package
+        run: |
+          python3 tools/package.py build
+          python3 tools/package.py check
+          mkdir -p "$RUNNER_TEMP/hc-standalone"
+          tar -xzf dist/hc-english-layer.tar.gz -C "$RUNNER_TEMP/hc-standalone"
+          echo "HC_LAYER=$RUNNER_TEMP/hc-standalone/hc-english-layer" >> "$GITHUB_ENV"
       - name: Verify and extract every source-derived gonol
+        working-directory: ${{ env.HC_LAYER }}
         run: python3 tools/corpus.py extract
       - name: Verify every ASCII and UTF-8 scalar record
+        working-directory: ${{ env.HC_LAYER }}
         run: python3 tools/glyphs.py check
       - name: Verify every observed spelling transformation
+        working-directory: ${{ env.HC_LAYER }}
         run: python3 tools/morphology.py check
       - name: Replay every gonol through the native codec
+        working-directory: ${{ env.HC_LAYER }}
         run: node tools/corpus-inspect.js check
       - name: Preserve original records
+        working-directory: ${{ env.HC_LAYER }}
         run: node tools/gnl.js check
+      - name: Rebuild the package after extraction without duplicate gonols
+        working-directory: ${{ env.HC_LAYER }}
+        run: |
+          python3 tools/package.py build --output "$RUNNER_TEMP/hc-rebuilt.tar.gz"
+          cmp "$GITHUB_WORKSPACE/dist/hc-english-layer.tar.gz" "$RUNNER_TEMP/hc-rebuilt.tar.gz"

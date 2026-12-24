@@ -85,7 +85,8 @@ def affix_parts(spelling, overrides):
 class Lexicon:
     def __init__(self, folder):
         self.folder = Path(folder)
-        raw = {name: read_file(folder, name) for name in ('words.txt', 'roots.txt', 'affixiates.txt')}
+        # Physical folders do not change the pinned logical inventory identities.
+        raw = {name: read_file(folder, 'inventories/' + name) for name in ('words.txt', 'roots.txt', 'affixiates.txt')}
         self.pins = {name: {'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()} for name, data in raw.items()}
         self.words = inventory(raw['words.txt'], 'words.txt')
         self.word_ids = {word: i for i, word in enumerate(self.words)}
@@ -335,8 +336,8 @@ def apply(lexicon, document, root, affix, target=None, wide=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=('build', 'check', 'apply'))
-    parser.add_argument('--directory', type=Path, default=ROOT / 'English')
-    parser.add_argument('--output', type=Path, help='operator path; defaults to DIRECTORY/word.opr')
+    parser.add_argument('--directory', type=Path, default=ROOT / 'English', help='English layer root containing inventories/, operators/, and source/')
+    parser.add_argument('--output', type=Path, help='operator path; defaults to DIRECTORY/operators/word.opr')
     parser.add_argument('--root', help='exact construction-base identity')
     parser.add_argument('--affix', help='exact marked identity; use --affix=-ing for leading hyphens')
     parser.add_argument('--target', help='exact target filter, preserving every construction of that target')
@@ -344,7 +345,7 @@ def main():
     parser.add_argument('--progress', action='store_true')
     args = parser.parse_args(); started = time.monotonic()
     try:
-        lexicon = Lexicon(args.directory); output = args.output or args.directory / 'word.opr'
+        lexicon = Lexicon(args.directory); output = args.output or args.directory / 'operators/word.opr'
         if args.command == 'build':
             document = derive(lexicon, args.progress); validate(document, lexicon)
             data = operator_bytes(document); publish(output, data)

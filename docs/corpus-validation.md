@@ -63,7 +63,7 @@ retained 474,102 files are unchanged; 243,906 excess word constructions and 19
 unused glyph records were removed. An independent filter of the previous index
 matches the new index byte for byte: 49,628,820 bytes, SHA-256
 `a0cd191cf79500dda4ffe2a8b7423e2a395239835b90a993d7f22ad9d97d0162`.
-The rebuilt archive is 17,173,910 bytes, SHA-256
+The spelling-only archive before directory organization was 17,173,910 bytes, SHA-256
 `e409d73178dc8e52d378be9027f48c44533cf8af37e27e8f45e7a7e9929e8c01`.
 
 The native replay resolves every extracted file through the JavaScript codec,
@@ -136,12 +136,40 @@ The `.gnl` files retain constituents and the specified side/radius fields.
 to 3. Its recorded result is distinct from the process that produces a spelling
 change.
 
-Affix-call spelling changes belong in `English/word.opr`: what changes, where it
+Affix-call spelling changes belong in `English/operators/word.opr`: what changes, where it
 changes, and the observed alternatives. Construction verification does not
-select an alternative or supply a meaning. `English/punctuation.opr` and
-`English/sentence.opr` are reserved filenames for later structural work. The
+select an alternative or supply a meaning. `English/operators/punctuation.opr` and
+`English/operators/sentence.opr` are reserved filenames for later structural work. The
 existing fifth circle remains available for user-entered definitions and starts
 empty.
 
 **hmmm:** A retained spelling and a verified construction are inspectable facts.
 Choosing a spelling change requires its own recorded evidence.
+
+## Directory organization (2026-12-24)
+
+Inventories now live in `English/inventories/`, spelling operators in
+`English/operators/`, and all native constructions share
+`English/gonols/catalog/`. The original 36 records live in that catalog;
+extraction extends it instead of creating a separate seed copy. Compressed
+transport lives in `English/gonols/bundle/`. Source provenance stays in
+`English/source/`.
+
+A complete streaming comparison against commit
+`05681f4a525652829a3f972cc5ce6eb2fe57dd97` verified all 474,102 gonol payloads
+and the complete index byte for byte. All seven moved inventory files,
+`word.opr`, and the original 36 native records are unchanged. The archive's
+internal metadata changed only `inputs`, `profile_sha256`, and
+`default_extraction` to bind the organized paths. No gonol filename, reference,
+side field, or radius changed.
+
+The organized archive is 17,173,931 bytes, SHA-256
+`8fb57b72874e176a86566ae8bc1a84881d5d51e0c04794ee25c8f674c421f9e4`.
+The full source-derived build passed with 474,102 gonols and zero omissions.
+
+The [standalone package](packaging.md) selects local tools, codecs, data, profiles,
+and licenses explicitly. CI builds it, unpacks it outside the checkout, and runs
+the complete extraction, character check, morphology regeneration, native replay,
+and seed checks there. It then rebuilds the package after extraction and requires
+byte equality, preventing expanded catalog files from duplicating constructions
+in a distribution. Consult the exact commit's CI run for execution results.

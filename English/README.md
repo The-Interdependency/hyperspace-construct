@@ -6,20 +6,39 @@ Dictionary definitions, semantic relations, and complete dictionary or morpholog
 snapshots are excluded. No network, remote dictionary, package installation, or
 learned model is needed to build or read the delivered data.
 
+## Layout
+
+| Directory | Contents |
+| --- | --- |
+| `inventories/` | Word, root/base, affixiate, and character lists; character inventory manifest |
+| `operators/` | `operators/word.opr`; punctuation and sentence operator names remain reserved |
+| `gonols/catalog/` | One canonical native file per spelling; the original 36 are retained here |
+| `gonols/bundle/` | Compressed transport parts, complete index, and corpus manifest |
+| `gonols/` | Gonol/corpus profiles and original seed recipe |
+| `source/` | Pinned source provenance and license notices |
+
+Extraction extends `gonols/catalog/`; it does not create a second seed catalog.
+Roots, affixiates, and required glyphs share records by exact spelling. Inventory
+membership does not determine a second physical location.
+
+This layer has its own [standalone package](../docs/packaging.md), including the
+local tools and codecs. It works without the five-circle interface, Git, metadata
+tooling, a sibling repository, or a network connection.
+
 | Inventory | Entries | Purpose |
 | --- | ---: | --- |
-| `words.txt` | 715,652 | Complete retained spelling inventory, one entry per line |
-| `roots.txt` | 471,714 | Construction bases from the source headword/lemma fields |
-| `affixiates.txt` | 2,304 | Exact prefix and suffix spellings with their host-slot markers |
+| `inventories/words.txt` | 715,652 | Complete retained spelling inventory, one entry per line |
+| `inventories/roots.txt` | 471,714 | Construction bases from the source headword/lemma fields |
+| `inventories/affixiates.txt` | 2,304 | Exact prefix and suffix spellings with their host-slot markers |
 
 Here, a root is a construction base; the name does not assert etymological
 irreducibility. Entries retain their exact spelling, including case and source
 anomalies. The root and affixiate inventories determine which constructions are
-stored as `.gnl` files. Inclusion in `words.txt` alone does not create a gonol.
+stored as `.gnl` files. Inclusion in `inventories/words.txt` alone does not create a gonol.
 
-The actual binary files are packaged in ordered `gonols.tar.gz.part-NNN` files,
+The actual binary files are packaged in ordered `gonols/bundle/gonols.tar.gz.part-NNN` files,
 with an index and a manifest. The commands below read every listed part as one
-archive. [corpus-manifest.json](corpus-manifest.json) records the exact part
+archive. [corpus manifest](gonols/bundle/corpus-manifest.json) records the exact part
 inventory, computed counts, and input identities.
 
 ```sh
@@ -31,8 +50,8 @@ node tools/corpus-inspect.js root running
 node tools/corpus-inspect.js affix -ing
 ```
 
-Run these commands from the repository root. Extraction creates one native file
-per gonol under `English/build/gonols`. The Python checker compares every archive
+Run these commands from the repository or unpacked package root. Extraction creates one native file
+per gonol under `English/gonols/catalog`. The Python checker compares every archive
 record with the complete root/affixiate inventory; the Node checker independently
 resolves every extracted record through HC's native codec. Neither uses a sample.
 Standard-library Python and Node are the only tools required.
@@ -45,7 +64,7 @@ storage beyond its few payload bytes.
 The archive parts keep publication within transport limits; they do not divide
 or sample the inventory. Each part and the whole archive have recorded byte
 counts and checksums. A local rebuild also writes the joined archive to
-`English/build/gonols.tar.gz`. That ignored cache is not needed for checking or
+`English/gonols/bundle/cache/gonols.tar.gz`. That ignored cache is not needed for checking or
 extraction from a fresh checkout.
 
 Reserved filename characters are reversibly escaped: `A/C` is stored as
@@ -56,10 +75,10 @@ inventories, both refer to the same `a-.gnl` construction. Inventory membership
 cannot create a second instruction or change its side fields or radius.
 
 The `.gnl` envelope stores constituents and the specified side/radius fields.
-Affix-call spelling transformations belong in `word.opr`, with changes and their
+Affix-call spelling transformations belong in `operators/word.opr`, with changes and their
 locations recorded separately from the base and affixiate files. Observed
-alternatives are retained without assigning meanings. `punctuation.opr` and
-`sentence.opr` are reserved for later structural work.
+alternatives are retained without assigning meanings. `operators/punctuation.opr` and
+`operators/sentence.opr` are reserved for later structural work.
 
 ## Complete character inventories
 
@@ -68,9 +87,9 @@ needed by the root/affixiate catalog:
 
 | File | Records | Contents |
 | --- | ---: | --- |
-| `glyphs-ascii-safe.txt` | 95 | Printable ASCII, including SPACE |
-| `glyphs-ascii.jsonl` | 128 | All ASCII values, including controls |
-| `glyphs-utf8.jsonl` | 1,112,064 | Every Unicode scalar value encodable in UTF-8 |
+| `inventories/glyphs-ascii-safe.txt` | 95 | Printable ASCII, including SPACE |
+| `inventories/glyphs-ascii.jsonl` | 128 | All ASCII values, including controls |
+| `inventories/glyphs-utf8.jsonl` | 1,112,064 | Every Unicode scalar value encodable in UTF-8 |
 
 The JSONL files contain one JSON string per LF-delimited record. Each string
 decodes to exactly one scalar. JSON escapes preserve newline, NUL and other
@@ -84,7 +103,7 @@ combining sequence, and is not restricted to English. Surrogate code points are
 excluded because they are not Unicode scalars. No meanings or operators are
 attached to these records.
 
-`glyph-inventory.json` records the exact ranges, file hashes and primary sources.
+`inventories/glyph-inventory.json` records the exact ranges, file hashes and primary sources.
 The standard-library generator verifies every record and refuses to replace a
 different existing file:
 
@@ -109,17 +128,20 @@ The original 36 files remain byte-identical at the catalog root:
 specified constructions; the records themselves do not select or execute a
 spelling transformation.
 
-The original `-ing` layout remains six bytes. A compound uses a tagged payload of UTF-8 filename references. See [the binary format](../docs/gnl-format.md) and the local [profile](gnl-profile.json). A letter such as `s.gnl` remains distinct from its affixiate `-s.gnl`.
+The original `-ing` layout remains six bytes. A compound uses a tagged payload of UTF-8 filename references. See [the binary format](../docs/gnl-format.md) and the local [profile](gonols/gnl-profile.json). A letter such as `s.gnl` remains distinct from its affixiate `-s.gnl`.
 
 From the repository root, using Node's built-in modules only:
 
 ```sh
 node tools/gnl.js check
-node tools/gnl.js inspect English/running.gnl
+node tools/gnl.js inspect English/gonols/catalog/running.gnl
 node tools/gnl.js build
 ```
 
-`build` reads the explicit [seed inputs](seed.json), validates their reference closure, and creates missing files. It accepts byte-identical existing files and refuses to overwrite a different gonol. `check` reads the actual binary files and rejects broken references or cycles.
+`build` reads the explicit [seed inputs](gonols/seed.json), validates their reference closure, and creates missing files. It accepts byte-identical existing files and refuses to overwrite a different gonol. `check` reads the actual binary files and rejects broken references or cycles.
+
+For a custom catalog directory, keep `gnl-profile.json` and `seed.json` in its
+immediate parent. The directory argument always names the catalog itself.
 
 The filesystem CLI requires Node/platform support for `O_NOFOLLOW` and
 `O_NONBLOCK` (verified on Linux). It opens each gonol once, validates and reads

@@ -6,7 +6,7 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const G = require('../src/gnl.js');
 const S = require('../src/gnl-storage.js');
-const defaultDirectory = path.resolve(__dirname, '../English/build/gonols');
+const defaultDirectory = path.resolve(__dirname, '../English/gonols/catalog');
 
 function logicalName(id) {
   if (typeof id !== 'string') throw TypeError('A corpus file identity is required.');

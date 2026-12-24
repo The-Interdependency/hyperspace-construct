@@ -2,9 +2,9 @@
 
 Each gonol has one logical file named `<glyphs>.gnl`. The binary envelope is
 shared by the original records and the root/affixiate construction catalog.
-`English/corpus-manifest.json` records the exact catalog inventory. Word
-spellings remain in `English/words.txt`; construction bases come from
-`English/roots.txt`, and affixiates from `English/affixiates.txt`. The files
+`English/gonols/bundle/corpus-manifest.json` records the exact catalog inventory. Word
+spellings remain in `English/inventories/words.txt`; construction bases come from
+`English/inventories/roots.txt`, and affixiates from `English/inventories/affixiates.txt`. The files
 contain construction data, not glossary definitions.
 
 ## Specified construction
@@ -138,7 +138,7 @@ this NUL-framed reference profile; the pinned construction lists contain no NUL.
 The separate complete character inventories include NUL as data without
 extending this `.gnl` profile.
 
-The corpus uses one flat catalog of `<escaped glyphs>.gnl` files. Required glyphs,
+The corpus uses one flat catalog in `English/gonols/catalog/` of `<escaped glyphs>.gnl` files. Required glyphs,
 roots, and affixiates can share a file. A reference `a.gnl`
 always identifies that glyph; a reference `a-.gnl` always identifies the same
 affixiate construction, even when the spelling also appears in `roots.txt`.
@@ -157,8 +157,8 @@ the reserved-character filename encoding. Its default retains the original logic
 Filesystem callers must use `gnl-storage.js`, not join logical names directly
 onto paths. The complete corpus's native reader is `tools/corpus-inspect.js`.
 
-The original-record CLI requires the catalog directory to declare `hc.gnl/1` in
-`gnl-profile.json`; it refuses another declared profile. The core decoder
+The original-record CLI requires the catalog parent to declare `hc.gnl/1` in
+`gnl-profile.json`, beside `seed.json`; it refuses another declared profile. The core decoder
 implements this profile explicitly.
 
 The writer refuses to overwrite an existing file whose bytes differ. Existing
@@ -169,12 +169,12 @@ repository revision identifies a particular catalog version.
 
 Successful binary round trips and reference resolution establish that the files
 retain the specified fields, ordering, multiplicity, and reusable constituents.
-Affix-call spelling transformations belong in `English/word.opr`, separate from
+Affix-call spelling transformations belong in `English/operators/word.opr`, separate from
 the `.gnl` envelope. Their evidence identifies what changes, where, and the
 observed alternatives. A stored result such as `running` does not itself select
 or execute a change.
 
-`English/punctuation.opr` and `English/sentence.opr` are reserved filenames for
+`English/operators/punctuation.opr` and `English/operators/sentence.opr` are reserved filenames for
 later structural work. The existing five-circle interface remains available;
 its fifth circle starts empty and retains only user-entered definitions. The
 construction catalog supplies no glossary.

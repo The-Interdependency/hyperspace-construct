@@ -5,13 +5,13 @@
     "file": "gonols.tar.gz",
     "gzip_mtime": 0,
     "index": "INDEX.jsonl",
-    "joined_local_copy": "build/gonols.tar.gz; generated local copy, not a published source artifact",
+    "joined_local_copy": "bundle/cache/gonols.tar.gz; generated local copy, not a published source artifact",
     "manifest": "MANIFEST.json",
     "member_mtime": 0,
     "tar_format": "PAX",
-    "transport": "Ordered gonols.tar.gz.part-001 etc., at most 8 MiB each; external manifest pins each part and the exact concatenated archive; readers consume all parts automatically."
+    "transport": "Ordered bundle/gonols.tar.gz.part-001 etc., at most 8 MiB each; bundle/corpus-manifest.json pins each part and the exact concatenated archive; readers consume all parts automatically."
   },
-  "default_extraction": "build/gonols",
+  "default_extraction": "catalog",
   "failures": [
     "NUL in input",
     "lone surrogate",
@@ -40,19 +40,26 @@
   "roots": "Every source headword/lemma spelling retained in roots.txt as a lexical construction base; no assertion of etymological irreducibility.",
   "runtime_packages": [],
   "sources": {
-    "affixiates.txt": "c6c77eced406747fc44b14b0df861590af2c8c3bfc629a83fea1181341e3d889",
-    "roots.txt": "776d657ceb1eb30df079c77086596a6061a33a566f0824f76155d3ebe7470241",
+    "inventories/affixiates.txt": "c6c77eced406747fc44b14b0df861590af2c8c3bfc629a83fea1181341e3d889",
+    "inventories/roots.txt": "776d657ceb1eb30df079c77086596a6061a33a566f0824f76155d3ebe7470241",
+    "inventories/words.txt": "50a529163425e8d0667e33bc302ef67c038ec058e81f21800d078e08ce458b1b",
     "source/LICENSE.md": "672cc8b5663e8dc74c4b07a9dcf477193853575b119908fd3dc0aeeb60a9dbbb",
     "source/WNDB_License.txt": "df30ec18fbabcdaf031b79ea026d3e6b959010cffe6dd7be9ac137822175b904",
     "source/morphynet/NOTICE.md": "c70c11f1b108394b98a042636ba2174326d3c8e89339c38801d4c706ca0862d8",
-    "source/source-manifest.json": "b520d2e770d66bc5981d57f257cd1e4483f66eb2d5c8b0d8deb7ea8ec8b381c3",
-    "words.txt": "50a529163425e8d0667e33bc302ef67c038ec058e81f21800d078e08ce458b1b"
+    "source/source-manifest.json": "b520d2e770d66bc5981d57f257cd1e4483f66eb2d5c8b0d8deb7ea8ec8b381c3"
+  },
+  "storage_layout": {
+    "bundle": "English/gonols/bundle",
+    "catalog": "English/gonols/catalog",
+    "inventories": "English/inventories",
+    "operators": "English/operators",
+    "provenance": "English/source"
   },
   "transport": {
     "additional_glyphs": "<escaped glyph>.gnl at catalog root",
     "affixiates": "<escaped affixiate>.gnl at catalog root; the six original records remain byte-identical",
     "case": "Preserved; extraction requires case-sensitive Unicode-preserving storage",
-    "catalog": "One flat catalog: <escaped glyphs>.gnl for every root/base, affixiate and required glyph; exact spelling has one identity.",
+    "catalog": "One flat gonols/catalog directory under English: <escaped glyphs>.gnl for every root/base, affixiate and required glyph; exact spelling has one identity.",
     "escape": "U+0000..U+001F and ASCII <>:\"/\\|?*% use uppercase %HH; other scalars remain exact",
     "original_records": "Original 36 root filenames and bytes are preserved",
     "references": "FF followed by NUL-terminated UTF-8 catalog-root physical paths, never ../ traversal",

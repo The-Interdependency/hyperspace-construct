@@ -226,8 +226,8 @@ def build(directory):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=("build", "check"))
-    parser.add_argument("--directory", type=Path, default=ROOT / "English",
-                        help="existing output directory (default: repository English/)")
+    parser.add_argument("--directory", type=Path, default=ROOT / "English/inventories",
+                        help="existing output directory (default: repository English/inventories/)")
     args = parser.parse_args()
     try:
         with directory_fd(args.directory) as directory:

@@ -1,6 +1,6 @@
 # Pinned spelling inventories
 
-The data inputs are `../words.txt`, `../roots.txt`, and `../affixiates.txt`.
+The data inputs are `../inventories/words.txt`, `../inventories/roots.txt`, and `../inventories/affixiates.txt`.
 They contain spellings only, one per line. `source-manifest.json` records their
 exact hashes, counts, original source revisions, projection, and attachment side
 for the one affix spelling whose two hyphens make its side ambiguous.

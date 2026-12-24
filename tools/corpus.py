@@ -5,9 +5,11 @@ import argparse, contextlib, gzip, hashlib, io, json, os, re, shutil, stat, sys,
 from pathlib import Path
 ROOT = Path(__file__).absolute().parent.parent
 ENGLISH = ROOT / 'English'
+BUNDLE = ENGLISH / 'gonols/bundle'
+CATALOG = ENGLISH / 'gonols/catalog'
 RESERVED = frozenset('<>:"/\\|?*%')
 LISTS = ('words.txt', 'roots.txt', 'affixiates.txt')
-OUTPUTS = LISTS + ('corpus-index.jsonl.gz', 'corpus-manifest.json')
+OUTPUTS = ('corpus-index.jsonl.gz', 'corpus-manifest.json')
 PART_BYTES = 8 * 1024 * 1024
 PROFILE = 'hc.corpus/2'
 
@@ -286,10 +288,10 @@ class Corpus:
 def read_corpus():
     corpus = Corpus()
     with SafeDirectory(ENGLISH) as source:
-        profile_bytes = source.read('corpus-profile.json'); profile = parse_json(profile_bytes)
+        profile_bytes = source.read('gonols/corpus-profile.json'); profile = parse_json(profile_bytes)
         if profile.get('profile') != PROFILE: fail('Unsupported corpus profile')
         corpus.profile_sha256 = sha(profile_bytes)
-        required_sources = set(LISTS) | {'source/source-manifest.json', 'source/LICENSE.md', 'source/WNDB_License.txt', 'source/morphynet/NOTICE.md'}
+        required_sources = {'inventories/' + name for name in LISTS} | {'source/source-manifest.json', 'source/LICENSE.md', 'source/WNDB_License.txt', 'source/morphynet/NOTICE.md'}
         if set(profile.get('sources', {})) != required_sources: fail('Corpus profile must pin exactly the spelling inputs and their provenance')
         input_bytes = {}
         for path, expected in profile['sources'].items():
@@ -303,7 +305,7 @@ def read_corpus():
             fail('Unsupported or incomplete spelling inventory manifest')
         inventories = {}
         for path in LISTS:
-            data = input_bytes[path]
+            data = input_bytes['inventories/' + path]
             if not data.endswith(b'\n'): fail('Spelling inventory requires final LF: ' + path)
             values = data.decode('utf-8', 'strict').split('\n')[:-1]
             for value in values:
@@ -326,8 +328,8 @@ def read_corpus():
             else: fail('Affixiate spelling has no host marker: ' + spelling)
             if len(spelling) < 2: fail('Affixiate has no interior')
             corpus.affix(spelling, side)
-        seed_bytes = source.read('seed.json'); seed = parse_json(seed_bytes)
-        corpus.inputs['seed.json'] = {'sha256': sha(seed_bytes), 'bytes': len(seed_bytes)}
+        seed_bytes = source.read('gonols/seed.json'); seed = parse_json(seed_bytes)
+        corpus.inputs['gonols/seed.json'] = {'sha256': sha(seed_bytes), 'bytes': len(seed_bytes)}
         if seed.get('profile') != 'hc.gnl/1' or len(seed['atoms']) != 27 or len(seed['affixiates']) != 6 or len(seed['sequences']) != 3: fail('Original 36-record seed changed unexpectedly')
         for glyph in seed['atoms']:
             if len(text(glyph, 'seed atom')) != 1: fail('Seed atom is not one scalar')
@@ -346,9 +348,9 @@ def read_corpus():
             refs = sequence['references']
             corpus.legacy[path] = (0, b'\xff' + b''.join(text(ref, 'seed reference').encode('utf-8') + b'\0' for ref in refs), len(refs), 0)
         for path in corpus.legacy:
-            original = source.read(path)
+            original = source.read('gonols/catalog/' + path)
             if unpack(original) != corpus.expected(path) or original != corpus.encoded(path): fail('Original gonol differs from its explicit recipe: ' + path)
-            corpus.inputs[path] = {'sha256': sha(original), 'bytes': len(original)}
+            corpus.inputs['gonols/catalog/' + path] = {'sha256': sha(original), 'bytes': len(original)}
     for word in corpus.roots:
         if len(word) > 255: fail('Root/base exceeds one radius byte: ' + repr(word))
         corpus.glyphs.update(word)
@@ -373,7 +375,6 @@ def materialize_metadata(corpus, stage, compressed_index=True):
     output_hashes = {}
     for name, values in inventories.items():
         data = ''.join(value + '\n' for value in sorted(values)).encode('utf-8')
-        (stage / name).write_bytes(data)
         output_hashes[name] = {'sha256': sha(data), 'bytes': len(data), 'lines': len(values)}
     counts = {'words': len(corpus.words), 'roots': len(corpus.roots), 'affixiates': len(corpus.affixes), 'prefixes': sum(side == 'prefix' for side in corpus.affixes.values()), 'suffixes': sum(side == 'suffix' for side in corpus.affixes.values()), 'glyphs': len(corpus.glyphs), 'gonol_files': len(corpus.records)}
     index = stage / 'INDEX.jsonl'; total_bytes = 0
@@ -384,7 +385,7 @@ def materialize_metadata(corpus, stage, compressed_index=True):
     if compressed_index:
         with index.open('rb') as source: write_gzip(source, stage / 'corpus-index.jsonl.gz')
     counts['gonol_bytes'] = total_bytes
-    core = {'profile': PROFILE, 'profile_sha256': corpus.profile_sha256, 'inputs': corpus.inputs, 'counts': counts, 'inventories': output_hashes, 'index': {'file': 'INDEX.jsonl', 'sha256': index_sha, 'bytes': index_bytes, 'records': len(corpus.records)}, 'archive_order': 'gonol paths sorted by exact Unicode spelling, then INDEX.jsonl and MANIFEST.json', 'default_extraction': 'English/build/gonols', 'runtime_packages': [], 'scope': 'Complete pinned word inventory; gonols only for roots/bases, affixiates and required glyphs. No glossary or source morphology relations.'}
+    core = {'profile': PROFILE, 'profile_sha256': corpus.profile_sha256, 'inputs': corpus.inputs, 'counts': counts, 'inventories': output_hashes, 'index': {'file': 'INDEX.jsonl', 'sha256': index_sha, 'bytes': index_bytes, 'records': len(corpus.records)}, 'archive_order': 'gonol paths sorted by exact Unicode spelling, then INDEX.jsonl and MANIFEST.json', 'default_extraction': 'English/gonols/catalog', 'runtime_packages': [], 'scope': 'Complete pinned word inventory; gonols only for roots/bases, affixiates and required glyphs. No glossary or source morphology relations.'}
     (stage / 'MANIFEST.json').write_bytes(json_bytes(core))
     return core
 
@@ -451,10 +452,8 @@ def verify_bundle(directory, corpus, expected):
         actual_parts = {name for name in os.listdir(actual.fd) if name.startswith('gonols.tar.gz.part-')}
         if actual_parts != {part['file'] for part in manifest['archive']['parts']}:
             fail('Archive part inventory is not an exact bijection')
-        for name in LISTS:
-            with actual.reader(name) as source: actual_value = hash_stream(source)
-            with (expected / name).open('rb') as source: expected_value = hash_stream(source)
-            if actual_value != expected_value: fail('Inventory differs from source reconstruction: ' + name)
+        # Inventories are verified once at their source-owned locations by
+        # read_corpus; the bundle carries their pins, not duplicate list files.
         with actual.reader('corpus-index.jsonl.gz') as compressed:
             index = SingleGzipReader(compressed)
             with (expected / 'INDEX.jsonl').open('rb') as source:
@@ -505,7 +504,7 @@ def publish(stage, destination):
     return len(pending)
 
 def cache_joined_archive(stage, directory):
-    with SafeDirectory(Path(directory) / 'build', create=True) as cache:
+    with SafeDirectory(Path(directory) / 'cache', create=True) as cache:
         name = 'gonols.tar.gz'
         if cache.exists(name):
             with cache.reader(name) as stream: existing = hash_stream(stream)
@@ -515,7 +514,7 @@ def cache_joined_archive(stage, directory):
             with (stage / name).open('rb') as stream: cache.install(name, stream)
 
 def preflight_joined_archive(stage, directory):
-    try: cache = SafeDirectory(Path(directory) / 'build')
+    try: cache = SafeDirectory(Path(directory) / 'cache')
     except FileNotFoundError: return
     with cache:
         if cache.exists('gonols.tar.gz'):
@@ -576,8 +575,8 @@ def extract(directory, destination):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=('build', 'check', 'extract'))
-    parser.add_argument('--output', type=Path, default=ENGLISH, help='Directory containing the corpus bundle outputs')
-    parser.add_argument('--directory', type=Path, default=ENGLISH / 'build/gonols', help='Native extraction destination')
+    parser.add_argument('--output', type=Path, default=BUNDLE, help='Directory containing the corpus bundle outputs (English/gonols/bundle)')
+    parser.add_argument('--directory', type=Path, default=CATALOG, help='Native extraction destination (English/gonols/catalog)')
     args = parser.parse_args()
     operation = {'build': build, 'check': check, 'extract': lambda directory: extract(directory, args.directory)}[args.command]
     try: result = operation(args.output)
