@@ -206,7 +206,7 @@ def build(output, manifest, contents):
     with SafeDirectory(output.parent, create=True) as directory:
         temporary = '.hc-package-' + uuid.uuid4().hex + '.tmp'
         fd = os.open(temporary, os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW,
-                     0o644, dir_fd=directory.fd)
+                     0o600, dir_fd=directory.fd)
         try:
             with os.fdopen(fd, 'wb') as raw:
                 with gzip.GzipFile(filename='', mode='wb', fileobj=raw, compresslevel=9, mtime=0) as compressed:
