@@ -1,0 +1,67 @@
+{
+  "profile": "hc.gnl/1",
+  "atoms": [
+    " ",
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y",
+    "z"
+  ],
+  "affixiates": [
+    "re-",
+    "de-",
+    "-s",
+    "-es",
+    "-ing",
+    "-er"
+  ],
+  "sequences": [
+    {
+      "glyphs": "run",
+      "references": [
+        "r.gnl",
+        "u.gnl",
+        "n.gnl"
+      ]
+    },
+    {
+      "glyphs": "running",
+      "references": [
+        "run.gnl",
+        "n.gnl",
+        "-ing.gnl"
+      ]
+    },
+    {
+      "glyphs": "runner",
+      "references": [
+        "run.gnl",
+        "n.gnl",
+        "-er.gnl"
+      ]
+    }
+  ],
+  "source": "Running is user-specified; runner is the discussed -er alternative. These recipes do not implement general inflection."
+}

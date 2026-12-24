@@ -70,5 +70,30 @@
     "semantic interpretation through the full HC construction",
     "complete punctuation and grammar rules",
     "audio and video circles are reserved for later work"
-  ]
+  ],
+  "gonol_records": {
+    "profile": "English/gnl-profile.json",
+    "catalog": "English/",
+    "format": "binary .gnl, one file per exact glyph spelling",
+    "seed_count": 36,
+    "source": [
+      "src/gnl-bits.js",
+      "src/gnl.js"
+    ],
+    "commands": [
+      "node tools/gnl.js build",
+      "node tools/gnl.js check",
+      "node tools/gnl.js inspect English/running.gnl"
+    ],
+    "interface_status": "The existing five-circle workspace remains available; .gnl files are not yet its persistence format.",
+    "specified_circle_order": [
+      "letters",
+      "affixiates"
+    ],
+    "hmmm": [
+      "geometric consonant insertion and completion ranking",
+      "full exit placement",
+      "remaining side operations"
+    ]
+  }
 }
