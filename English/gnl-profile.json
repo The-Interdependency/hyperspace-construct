@@ -1,0 +1,86 @@
+{
+  "profile": "hc.gnl/1",
+  "authority": "User HC specifications; standalone dependency-free hyperspace-construct.",
+  "filename": "<exact glyphs>.gnl; SPACE is literally \" .gnl\"",
+  "envelope": {
+    "bit_order": "most significant first",
+    "fields": [
+      "left4",
+      "payload8n",
+      "radius8",
+      "right4"
+    ],
+    "boundary": "EOF; side nibbles are not delimiters"
+  },
+  "operations": {
+    "0": "affixable",
+    "15": "not affixable",
+    "1..14": "unassigned; preserve but do not execute"
+  },
+  "radius": {
+    "range": [
+      0,
+      255
+    ],
+    "scale": "2^-depth",
+    "atoms_and_affixiates": 0,
+    "sequence": "number of ordered references"
+  },
+  "payloads": {
+    "literal": "Exact UTF-8 for an atom or hyphen-marked affixiate",
+    "references": "FF then NUL-terminated UTF-8 sibling filenames, in occurrence order"
+  },
+  "storage_choices": [
+    "FF is a payload tag, not an operation code.",
+    "References preserve exact Unicode; no normalization.",
+    "Reject NUL, slash, backslash and lone surrogates in filenames.",
+    "Profile version is directory-scoped; compact records have no embedded version."
+  ],
+  "radial_relations": {
+    "affixiate": "all constituent edge depths zero",
+    "sequence": "constituent edge depths 1 through N; interiors retained"
+  },
+  "scope": {
+    "seed_files": 36,
+    "runtime_packages": [],
+    "network": false,
+    "implemented": [
+      "binary packing",
+      "UTF-8 and ordered filename references",
+      "closed-reference resolution",
+      "exact radial-depth relations"
+    ],
+    "unestablished": [
+      "automatic geometric insertion",
+      "autocomplete ranking",
+      "fully oriented exit placement",
+      "complete corpus",
+      "multiple constructions of one spelling"
+    ]
+  },
+  "file_plan": {
+    "src/gnl-bits.js": "envelope codec",
+    "src/gnl.js": "payload codec and radial reference graph",
+    "tools/gnl.js": "generate, verify and inspect",
+    "English/seed.json": "explicit seed inputs",
+    "English/*.gnl": "binary gonol records",
+    "docs/gnl-format.md": "format and boundaries",
+    ".gitattributes": "Preserve .gnl files as exact binary data in Git."
+  },
+  "validation": [
+    "independent packing oracle",
+    "exact readback",
+    "missing references and cycles fail",
+    "ordered multiplicity retained",
+    "UTF-8 remains exact",
+    "no differing file overwritten",
+    "running references run,n,-ing with radius3"
+  ],
+  "rollout": "Add .gnl storage; existing interface and workspace JSON stay available.",
+  "rollback": "Revert additive .gnl commit.",
+  "hmmm": [
+    "14 operation codes unassigned",
+    "Explicit recipes do not prove an inflection operator",
+    "Complete Unicode filename portability remains open"
+  ]
+}

@@ -22,6 +22,8 @@ The alphabet order, circle layout, ASCII secondary inventories, and fold scale a
 
 The source model is in `src/model.js`; `web/app.js` binds its operations to the SVG display. Closing applies the model's geometric scale to its retained contents. The display does not claim to infer meaning, implement a complete English corpus, or recover semantics through a finished HC engine.
 
+Binary gonol records now live in [English/](English/README.md). Each `<glyphs>.gnl` file has one radius byte; compounds reference existing sibling gonols. See [the format](docs/gnl-format.md) for the exact bytes and supported construction rules. The existing five-circle workspace JSON remains a separate interface format.
+
 Audio and video remain the sixth and seventh circles for later work.
 
 **hmmm:** Complete glossary closure, grammar, and geometric meaning recovery remain construction work. This first interface keeps those places available without inventing their results.
