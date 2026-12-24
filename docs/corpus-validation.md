@@ -20,7 +20,7 @@ inventory is not mistaken for a finished English glossary or meaning engine.
 | Side-qualified affixiate spellings | 2,304 |
 | Prefix spellings | 1,631 |
 | Suffix spellings | 673 |
-| Unicode scalar glyphs | 229 |
+| Unicode scalar values observed in the corpus | 229 |
 | Actual binary gonol files | 718,027 |
 
 The counts overlap: a one-scalar word reuses its glyph record, and the original
@@ -74,9 +74,24 @@ Different valid compression of the same construction does not create different
 gonol instructions.
 
 The retained `.github/workflows/corpus.yml` repeats full extraction and native
-replay on a fresh Linux checkout, followed by the original-record check.
+replay on a fresh Linux checkout, the complete character-inventory check, and
+the original-record check.
 Python and Node standard libraries supply the tools; no project package or
 network dictionary is loaded.
+
+## Complete character inventory checks
+
+`python3 tools/glyphs.py check` checks all 128 ASCII values, all 95 printable
+ASCII values, and all 1,112,064 Unicode scalars in ascending order. Every JSONL
+record must round-trip to exactly one scalar; no normalization is performed.
+The check rejects missing, extra, reordered or changed records and verifies
+the manifest's exact counts, byte lengths, ranges and hashes. These inventories
+are independent of the 229 observed corpus scalar values and the gonol archive.
+
+Independent complete enumeration agreed with the delivered files. Rebuilding
+preserved their hashes and modification times. A conflicting existing manifest
+blocked publication of missing outputs, and symbolic links and a FIFO were
+rejected without changing the targets.
 
 ## Independent adverse-input review
 

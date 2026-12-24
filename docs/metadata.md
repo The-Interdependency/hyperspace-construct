@@ -13,7 +13,7 @@ HC dependency or needed for corpus build, check, extraction or native replay.
 
 Generation calls `msdmd.collect.collect` with the repository root,
 `repo='The-Interdependency/hyperspace-construct'`, `snapshot_identity=True`,
-`required_sources=['src/model.js', 'web/app.js', 'src/gnl-bits.js', 'tools/corpus.py']`,
+`required_sources=['src/model.js', 'web/app.js', 'src/gnl-bits.js', 'tools/corpus.py', 'tools/glyphs.py']`,
 and `max_file_bytes=16777216`. The `generated_outputs` exclusions are:
 
 ```python
@@ -21,14 +21,17 @@ and `max_file_bytes=16777216`. The `generated_outputs` exclusions are:
     'docs/hc_msdmd.ts', 'docs/hc_msdmd.mmd',
     'English/words.txt', 'English/headwords.txt', 'English/forms.txt',
     'English/affixiates.txt', 'English/glyphs.txt',
+    'English/glyphs-ascii-safe.txt', 'English/glyphs-ascii.jsonl',
+    'English/glyphs-utf8.jsonl',
     'English/corpus-coverage.json', 'English/corpus-index.jsonl.gz',
     'English/gonols.tar.gz.part-001', 'English/gonols.tar.gz.part-002',
     'English/gonols.tar.gz.part-003',
 ]
 ```
 
-The corpus manifest remains included and binds these derived artifacts to their
-source identities, exact counts and checksums. The ignored `English/build/`
+The corpus and character-inventory manifests remain included and bind these
+derived artifacts to their source identities or ranges, exact counts and checksums.
+The ignored `English/build/`
 directory holds local extraction and caches, outside the repository snapshot.
 The generated outputs are excluded from their own source snapshot to avoid a
 circular identity. `render_typescript` uses import path `./msdmd-collection`;

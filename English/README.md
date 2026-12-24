@@ -53,6 +53,40 @@ the corresponding inventories one per line. Headwords and upstream lemma fields
 are not relabeled as independently established roots. Raw source-format anomalies
 remain flagged and traceable; the build does not silently correct or discard them.
 
+## Complete character inventories
+
+The complete character inventories are separate from `glyphs.txt`, which contains
+only the 229 scalar values observed in the pinned corpus:
+
+| File | Records | Contents |
+| --- | ---: | --- |
+| `glyphs-ascii-safe.txt` | 95 | Printable ASCII, including SPACE |
+| `glyphs-ascii.jsonl` | 128 | All ASCII values, including controls |
+| `glyphs-utf8.jsonl` | 1,112,064 | Every Unicode scalar value encodable in UTF-8 |
+
+The JSONL files contain one JSON string per LF-delimited record. Each string
+decodes to exactly one scalar. JSON escapes preserve newline, NUL and other
+controls without confusing them with record separators. Other invisible values
+remain in their exact UTF-8 encoding. Split records on LF bytes only; Unicode
+line separators can occur within a string. No normalization is applied.
+
+The full Unicode inventory includes unassigned values, noncharacters and private
+use values. It enumerates scalar values, not font glyphs or every possible
+combining sequence, and is not restricted to English. Surrogate code points are
+excluded because they are not Unicode scalars. No meanings or operators are
+attached to these records.
+
+`glyph-inventory.json` records the exact ranges, file hashes and primary sources.
+The standard-library generator verifies every record and refuses to replace a
+different existing file:
+
+```sh
+python3 tools/glyphs.py check
+python3 tools/glyphs.py build
+```
+
+These files do not extend the current `.gnl` profile or create additional gonols.
+
 ## Original records retained
 
 The original 36 files remain byte-identical at the catalog root:
