@@ -71,8 +71,8 @@
     "audio and video circles are reserved for later work"
   ],
   "gonol_records": {
-    "profile": "English/gnl-profile.json",
-    "catalog": "English/",
+    "profile": "English/gonols/gnl-profile.json",
+    "catalog": "English/gonols/catalog",
     "format": "binary .gnl, one canonical file per exact glyph spelling in a flat catalog",
     "seed_count": 36,
     "source": [
@@ -83,7 +83,7 @@
     "commands": [
       "node tools/gnl.js build",
       "node tools/gnl.js check",
-      "node tools/gnl.js inspect English/running.gnl"
+      "node tools/gnl.js inspect English/gonols/catalog/running.gnl"
     ],
     "interface_status": "The existing five-circle workspace remains available; .gnl files are not yet its persistence format.",
     "specified_circle_order": [
@@ -95,31 +95,37 @@
       "remaining side operations"
     ],
     "full_corpus": {
-      "profile": "English/corpus-profile.json",
-      "manifest": "English/corpus-manifest.json",
+      "profile": "English/gonols/corpus-profile.json",
+      "manifest": "English/gonols/bundle/corpus-manifest.json",
       "source_scope": "Pinned spelling-only lists: 715652 words, 471714 construction bases in roots.txt, and 2304 affixiates; no glossary or semantic snapshots.",
       "commands": [
         "python3 tools/corpus.py check",
         "python3 tools/corpus.py extract",
         "node tools/corpus-inspect.js check"
       ],
-      "joined_local_archive": "English/build/gonols.tar.gz",
+      "joined_local_archive": "English/gonols/bundle/cache/gonols.tar.gz",
       "scope": "Construct every listed base and affixiate with required glyphs; words outside this set remain inventory entries.",
-      "catalog": "English/build/gonols",
+      "catalog": "English/gonols/catalog",
       "construction_counts": {
         "roots": 471714,
         "affixiates": 2304,
         "required_glyphs": 210,
         "gonol_files": 474102
       },
-      "archive_part_pattern": "English/gonols.tar.gz.part-NNN; exact ordered inventory in corpus-manifest.json"
+      "archive_part_pattern": "English/gonols/bundle/gonols.tar.gz.part-NNN; exact ordered inventory in corpus-manifest.json"
     }
   },
   "operator_files": {
-    "English/word.opr": "Affix-call spelling changes, their locations, and observed alternatives; separate from .gnl construction data",
+    "English/operators/word.opr": "Affix-call spelling changes, their locations, and observed alternatives; separate from .gnl construction data",
     "reserved": [
-      "English/punctuation.opr",
-      "English/sentence.opr"
+      "English/operators/punctuation.opr",
+      "English/operators/sentence.opr"
     ]
+  },
+  "independent_layer": {
+    "manifest": "package-manifest.json",
+    "build": "python3 tools/package.py build --output /tmp/hc-english.tar.gz",
+    "documentation": "docs/packaging.md",
+    "scope": "Spelling inventories, operators, gonol records, local tools and provenance; independent of the five-circle interface and further construction."
   }
 }

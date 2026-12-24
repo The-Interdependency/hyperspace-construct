@@ -1,0 +1,42 @@
+{
+  "schema": "hc.package/1",
+  "name": "hc-english-layer",
+  "entry_document": "docs/packaging.md",
+  "files": [
+    "LICENSE",
+    "package-manifest.json",
+    "tools/package.py",
+    "tools/corpus.py",
+    "tools/glyphs.py",
+    "tools/morphology.py",
+    "tools/gnl.js",
+    "tools/corpus-inspect.js",
+    "src/gnl-bits.js",
+    "src/gnl.js",
+    "src/gnl-storage.js",
+    "English/README.md",
+    "English/gonols/gnl-profile.json",
+    "English/gonols/corpus-profile.json",
+    "English/gonols/seed.json",
+    "English/gonols/bundle/corpus-manifest.json",
+    "English/gonols/bundle/corpus-index.jsonl.gz",
+    "docs/gnl-format.md",
+    "docs/spelling-operators.md",
+    "docs/packaging.md"
+  ],
+  "directories": [
+    "English/inventories",
+    "English/operators",
+    "English/source"
+  ],
+  "corpus_bundle": {
+    "directory": "English/gonols/bundle",
+    "manifest": "corpus-manifest.json",
+    "index": "corpus-index.jsonl.gz"
+  },
+  "seed_catalog": {
+    "declaration": "English/gonols/seed.json",
+    "directory": "English/gonols/catalog"
+  },
+  "scope": "Local spelling inventories, spelling operators, native gonol codecs and corpus transport. The original seed records share the one canonical catalog; extracted corpus records and caches are not repackaged. No browser interface, Git data, or development metadata tooling is required."
+}

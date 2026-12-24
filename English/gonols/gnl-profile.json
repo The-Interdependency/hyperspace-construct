@@ -36,7 +36,7 @@
     "NUL is excluded from this NUL-framed logical-reference profile; lone surrogates are rejected.",
     "Filesystem-reserved ASCII/control characters and % are reversibly escaped in physical names only.",
     "One flat catalog has one canonical file per exact spelling, shared across source inventories.",
-    "Profile version is directory-scoped; compact records have no embedded version."
+    "Profile version is scoped to gonols/gnl-profile.json for its catalog/ directory; compact records have no embedded version."
   ],
   "radial_relations": {
     "affixiate": "all constituent edge depths zero",
@@ -57,15 +57,15 @@
       "fully oriented exit placement",
       "multiple constructions of one spelling"
     ],
-    "full_corpus": "corpus-profile.json (hc.corpus/2) and corpus-manifest.json; original 36 remain exact regression fixtures",
-    "construction_set": "roots.txt, affixiates.txt, and their required glyph records; words.txt retains the complete spelling inventory"
+    "full_corpus": "corpus-profile.json (hc.corpus/2) and bundle/corpus-manifest.json; original 36 remain exact regression fixtures within the single catalog",
+    "construction_set": "English/inventories/roots.txt, affixiates.txt, and their required glyph records; words.txt retains the complete spelling inventory"
   },
   "file_plan": {
     "src/gnl-bits.js": "envelope codec",
     "src/gnl.js": "payload codec and radial reference graph",
     "tools/gnl.js": "generate, verify and inspect",
-    "English/seed.json": "explicit seed inputs",
-    "English/*.gnl": "binary gonol records",
+    "English/gonols/seed.json": "explicit seed inputs",
+    "English/gonols/catalog/*.gnl": "binary gonol records",
     "docs/gnl-format.md": "format and boundaries",
     ".gitattributes": "Preserve .gnl files as exact binary data in Git."
   },
@@ -86,10 +86,10 @@
     "Case-sensitive, Unicode-preserving filesystem required; NUL framing remains bounded."
   ],
   "operator_boundaries": {
-    "word": "English/word.opr: affix-call spelling changes, their locations, and observed alternatives; separate from .gnl construction data",
+    "word": "English/operators/word.opr: affix-call spelling changes, their locations, and observed alternatives; separate from .gnl construction data",
     "reserved_filenames": [
-      "English/punctuation.opr",
-      "English/sentence.opr"
+      "English/operators/punctuation.opr",
+      "English/operators/sentence.opr"
     ]
   }
 }

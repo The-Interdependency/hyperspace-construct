@@ -1,8 +1,8 @@
 # Spelling operators
 
-`English/word.opr` is a deterministic gzip container holding a canonical JSON
+`English/operators/word.opr` is a deterministic gzip container holding a canonical JSON
 spelling operator built from the complete
-local `words.txt`, `roots.txt`, and `affixiates.txt` inventories. It records observed
+local `English/inventories/words.txt`, `roots.txt`, and `affixiates.txt` inventories. It records observed
 construction alternatives. An observation establishes exact spelling compatibility;
 it does not establish meaning, a grammatical role, or permission to produce an
 unobserved word.
@@ -121,6 +121,10 @@ materialized or linguistically validated. Replacing an entire base without any
 retained anchor is excluded.
 
 ## Rebuilding and boundaries
+
+The `--directory` argument names the English layer root; its `inventories/` and
+`source/` supply inputs, and its `operators/word.opr` is the default output.
+Logical inventory keys and operator bytes do not change when these files move.
 
 The implementation uses Python's standard library, local files, and POSIX safe-file
 operations. It performs no network access and loads no packages. `build` accepts an
