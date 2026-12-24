@@ -1,0 +1,30 @@
+name: Complete corpus
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  corpus:
+    name: Complete source and native gonol replay
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Runtime and storage availability
+        run: |
+          python3 --version
+          node --version
+          df -h .
+          df -i .
+      - name: Verify and extract every source-derived gonol
+        run: python3 tools/corpus.py extract
+      - name: Replay every gonol through the native codec
+        run: node tools/corpus-inspect.js check
+      - name: Preserve original records
+        run: node tools/gnl.js check

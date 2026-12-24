@@ -1,7 +1,7 @@
 {
   "profile": "hc.gnl/1",
   "authority": "User HC specifications; standalone dependency-free hyperspace-construct.",
-  "filename": "<exact glyphs>.gnl; SPACE is literally \" .gnl\"",
+  "filename": "<exact glyphs>.gnl logical identity; canonical reserved-character escapes in physical names; SPACE remains literally \" .gnl\"",
   "envelope": {
     "bit_order": "most significant first",
     "fields": [
@@ -28,12 +28,14 @@
   },
   "payloads": {
     "literal": "Exact UTF-8 for an atom or hyphen-marked affixiate",
-    "references": "FF then NUL-terminated UTF-8 sibling filenames, in occurrence order"
+    "references": "FF then NUL-terminated UTF-8 catalog file identities, in occurrence order"
   },
   "storage_choices": [
     "FF is a payload tag, not an operation code.",
     "References preserve exact Unicode; no normalization.",
-    "Reject NUL, slash, backslash and lone surrogates in filenames.",
+    "NUL is excluded from this NUL-framed logical-reference profile; lone surrogates are rejected.",
+    "Filesystem-reserved ASCII/control characters and % are reversibly escaped in physical names only.",
+    "One flat catalog has one canonical file per exact spelling, shared across source inventories.",
     "Profile version is directory-scoped; compact records have no embedded version."
   ],
   "radial_relations": {
@@ -51,12 +53,14 @@
       "exact radial-depth relations"
     ],
     "unestablished": [
+      "affixiate operator application",
       "automatic geometric insertion",
       "autocomplete ranking",
       "fully oriented exit placement",
-      "complete corpus",
+      "closed glossary definitions",
       "multiple constructions of one spelling"
-    ]
+    ],
+    "full_corpus": "corpus-profile.json and corpus-manifest.json; original36 remain exact regression fixtures"
   },
   "file_plan": {
     "src/gnl-bits.js": "envelope codec",
@@ -81,6 +85,6 @@
   "hmmm": [
     "14 operation codes unassigned",
     "Explicit recipes do not prove an inflection operator",
-    "Complete Unicode filename portability remains open"
+    "Case-sensitive, Unicode-preserving filesystem required; NUL framing remains bounded."
   ]
 }

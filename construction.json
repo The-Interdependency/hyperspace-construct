@@ -66,7 +66,7 @@
   "rollout": "new HC entry point and an additional link from the existing private fieldbook; prior fieldbook interactions remain available",
   "rollback": "revert the source commit and republish the previous Site version",
   "hmmm": [
-    "complete English corpus and closed glossary",
+    "closed English glossary with a definition for every definition token",
     "semantic interpretation through the full HC construction",
     "complete punctuation and grammar rules",
     "audio and video circles are reserved for later work"
@@ -74,11 +74,12 @@
   "gonol_records": {
     "profile": "English/gnl-profile.json",
     "catalog": "English/",
-    "format": "binary .gnl, one file per exact glyph spelling",
+    "format": "binary .gnl, one canonical file per exact glyph spelling in a flat catalog",
     "seed_count": 36,
     "source": [
       "src/gnl-bits.js",
-      "src/gnl.js"
+      "src/gnl.js",
+      "src/gnl-storage.js"
     ],
     "commands": [
       "node tools/gnl.js build",
@@ -94,6 +95,23 @@
       "geometric consonant insertion and completion ranking",
       "full exit placement",
       "remaining side operations"
-    ]
+    ],
+    "full_corpus": {
+      "profile": "English/corpus-profile.json",
+      "manifest": "English/corpus-manifest.json",
+      "source_scope": "All pinned OEWN2025 records and both complete MorphyNet Englishv1 files; no sampled word list.",
+      "commands": [
+        "python3 tools/corpus.py check",
+        "python3 tools/corpus.py extract",
+        "node tools/corpus-inspect.js check"
+      ],
+      "archive_parts": [
+        "English/gonols.tar.gz.part-001",
+        "English/gonols.tar.gz.part-002",
+        "English/gonols.tar.gz.part-003"
+      ],
+      "joined_local_archive": "English/build/gonols.tar.gz",
+      "scope": "Letter-based word/base and affixiate file construction; applying affixiates as operators is unimplemented."
+    }
   }
 }

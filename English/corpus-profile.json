@@ -1,0 +1,61 @@
+{
+  "profile": "hc.corpus/1",
+  "record_profile": "hc.gnl/1",
+  "sources": {
+    "source/oewn-2025.jsonl.gz": "6def97c3e02a4dac47ea27c3fb77cfec3d63e066bb803d29820221b6a63a6262",
+    "source/morphynet/eng.derivational.v1.tsv": "5920edacc1888b14464fc5cd96beea0a721221d56d1dc0e49de22f4c7c537c50",
+    "source/morphynet/eng.inflectional.v1.tsv": "6295cd9a0e72e260298d8d80dc1e512e5d37ea44617dd2df6fbeef02f50bcc3f"
+  },
+  "source_packaging": "TSV inputs may be stored as .tsv.gz; verification hashes the complete original decompressed bytes.",
+  "words": "Every exact OEWN lemma/listed form and MorphyNet source/target surface, plus every maximal non-whitespace run in those strings and every OEWN definition; original seed words retained.",
+  "headwords": "OEWN headwords and MorphyNet source/lemma fields; these are not asserted to be morphological roots.",
+  "forms": "OEWN listed forms and MorphyNet target forms, preserving exact source strings.",
+  "affixiates": "Every side-qualified MorphyNet derivational affix field, every nonempty post-stem inflection segmentation tail as a suffix, and six original user-specified affixiates. Raw source anomalies are retained and labelled, not treated as validated linguistic operators.",
+  "glyphs": "Every Unicode scalar occurring in the constructed words, affixiates, and exact definition text, plus the original glyphs.",
+  "transport": {
+    "escape": "U+0000..U+001F and ASCII <>:\"/\\|?*% use uppercase %HH; other scalars remain exact",
+    "case": "Preserved; extraction requires case-sensitive Unicode-preserving storage",
+    "original_records": "Original 36 root filenames and bytes are preserved",
+    "catalog": "One flat catalog: <escaped glyphs>.gnl for every glyph, word and affixiate; exact spelling has one file identity regardless of source-list membership",
+    "additional_glyphs": "<escaped glyph>.gnl at catalog root",
+    "words": "<escaped word>.gnl; one-scalar words reuse glyph records, exact word/affixiate overlaps reuse the affixiate record, and run/running/runner retain their original recipes",
+    "affixiates": "<escaped affixiate>.gnl at catalog root; the six original records remain byte-identical",
+    "references": "FF followed by NUL-terminated UTF-8 catalog-root physical paths, never ../ traversal"
+  },
+  "geometry": {
+    "glyph": "literal UTF-8, sides 0/0, radius 0",
+    "word": "ordered glyph references with local depths 1..N and one final radius byte N, except exact affixiate spellings reuse that literal construction; original run/running/runner recipes retained",
+    "affixiate": "literal UTF-8, radius 0, equal-radius glyph interior; suffix sides 0/15, prefix sides 15/0",
+    "selection": "No inferred morphological decomposition or semantic operator",
+    "operation": "Affix application, letter insertion, grammar and inference remain unimplemented; existing explicit word recipes are retained"
+  },
+  "failures": [
+    "NUL in input",
+    "lone surrogate",
+    "non-string or malformed source fields",
+    "word longer than 255 Unicode scalars",
+    "transport path collision",
+    "source hash mismatch",
+    "archive omission or extra record",
+    "different existing output",
+    "symlink or nonregular file"
+  ],
+  "archive": {
+    "file": "gonols.tar.gz",
+    "gzip_mtime": 0,
+    "compression_level": 6,
+    "tar_format": "PAX",
+    "member_mtime": 0,
+    "index": "INDEX.jsonl",
+    "manifest": "MANIFEST.json",
+    "transport": "Ordered gonols.tar.gz.part-001 etc., at most 8 MiB each; external manifest pins each part and the exact concatenated archive; readers consume all parts automatically.",
+    "joined_local_copy": "build/gonols.tar.gz; generated local copy, not a published source artifact"
+  },
+  "default_extraction": "build/gonols",
+  "runtime_packages": [],
+  "hmmm": [
+    "Complete pinned-source coverage does not establish every possible English word or affixiate.",
+    "Definition tokens without independent glossary definitions remain explicit coverage gaps.",
+    "Source morphology is preserved as evidence; it does not supply geometric selection rules."
+  ]
+}

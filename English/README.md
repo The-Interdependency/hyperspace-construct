@@ -1,6 +1,61 @@
-# Initial English gonols
+# English corpus and gonol files
 
-Each binary file is named `<glyphs>.gnl`. This initial set contains 36 files:
+The full inventory is built from every record of two pinned sources: all 73
+Open English WordNet 2025 source files and both complete MorphyNet English v1
+datasets. Sources, definitions, listed forms, source morphology alternatives and
+license notices are included locally in [source/](source/README.md). No network,
+remote dictionary, package installation or learned model is needed to build or
+read the delivered data. This stage constructs gonol files from letters and the
+specified side/radius fields. Applying affixiates as operators is later work.
+
+The complete actual binary files are packaged in three ordered
+`gonols.tar.gz.part-001` through `gonols.tar.gz.part-003` files, with an index
+and a manifest. The commands below read all parts automatically as one archive.
+[corpus-manifest.json](corpus-manifest.json) gives computed counts
+and source identities. [corpus-coverage.json](corpus-coverage.json) separately
+reports source coverage, source anomalies and glossary definition gaps. A file
+existing is not treated as evidence that its meaning has been recovered.
+
+```sh
+python3 tools/corpus.py check
+python3 tools/corpus.py extract
+node tools/corpus-inspect.js check
+node tools/corpus-inspect.js word 'A/C'
+node tools/corpus-inspect.js word running
+node tools/corpus-inspect.js affix -ing
+```
+
+Run these commands from the repository root. Extraction creates one native file
+per gonol under `English/build/gonols`. The Python checker compares every archive
+record with the complete source inventory; the Node checker independently
+resolves every extracted record through HC's native codec. Neither uses a sample.
+Standard-library Python and Node are the only tools required.
+
+Extraction creates 718,027 small gonol files plus index metadata. Allow several
+GiB on a typical Linux filesystem: each small file also consumes filesystem
+storage beyond its few payload bytes.
+
+The archive parts keep publication within transport limits; they do not divide
+or sample the inventory. Each part and the whole archive have recorded byte
+counts and checksums. A local rebuild also writes the joined archive to
+`English/build/gonols.tar.gz`. That ignored cache is not needed for checking or
+extraction from a fresh checkout.
+
+Reserved filename characters are reversibly escaped: `A/C` is stored as
+`A%2FC.gnl`, with the original glyphs retained in its construction. Case and
+Unicode distinctions remain intact. Every exact spelling has one canonical
+`<glyphs>.gnl` file in a flat catalog. If `a-` occurs in both word and affixiate
+inventories, both refer to the same `a-.gnl` construction. Inventory membership
+cannot create a second instruction or change its side fields or radius.
+
+`words.txt`, `headwords.txt`, `forms.txt`, `affixiates.txt` and `glyphs.txt` list
+the corresponding inventories one per line. Headwords and upstream lemma fields
+are not relabeled as independently established roots. Raw source-format anomalies
+remain flagged and traceable; the build does not silently correct or discard them.
+
+## Original records retained
+
+The original 36 files remain byte-identical at the catalog root:
 
 - SPACE and the 26 lowercase letters. SPACE's filename is literally ` .gnl`.
 - `re-.gnl`, `de-.gnl`, `-s.gnl`, `-es.gnl`, `-ing.gnl`, and `-er.gnl`.
@@ -27,4 +82,7 @@ The filesystem CLI requires Node/platform support for `O_NOFOLLOW` and
 the same descriptor, and rejects symlinks and nonregular files. The in-memory
 browser/CommonJS codecs do not require these filesystem flags.
 
-**hmmm:** This is an initial English set, not the complete corpus. General affixiation geometry, completion ranking, additional side operations, and multiple constructions sharing one spelling remain open.
+**hmmm:** Coverage is complete relative to the pinned sources, not every possible
+English expression. Glossary-definition closure, general geometric affixiation,
+completion ranking, additional side operations, and multiple morphological
+constructions of one spelling remain separate completion requirements.

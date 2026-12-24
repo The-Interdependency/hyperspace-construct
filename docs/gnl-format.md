@@ -1,8 +1,9 @@
-# GNL: the first file profile
+# GNL file profile and corpus transport
 
-Each gonol has one file named `<glyphs>.gnl`. This profile implements the first
-HC records and their references. It does not claim a complete English corpus,
-a general inflection engine, or geometric recovery of meaning.
+Each gonol has one logical file named `<glyphs>.gnl`. The binary envelope is
+shared by the original records and the complete pinned-source corpus. Corpus
+coverage is recorded in `English/corpus-manifest.json`; it does not establish
+a general inflection engine or geometric recovery of meaning.
 
 ## Specified construction
 
@@ -69,8 +70,9 @@ References are ordered and may repeat. Resolution uses exact filenames in the
 same catalog. Missing references and cycles are errors. Sequence filenames must
 match the exact spelling of their resolved constituents. Ordinary atoms and
 sequences require the ratified affixable-on-both-sides codes. Invalid UTF-8, empty
-references, missing terminators, and references that escape a single filename
-component are rejected. Reference records carry no per-reference radius bytes.
+references and missing terminators are rejected. Filesystem loaders encode
+reserved characters and confine file access to the declared catalog. Reference
+records carry no per-reference radius bytes.
 
 ### `running.gnl`
 
@@ -112,9 +114,9 @@ with full local radius. The glyph supplies its exact filename key, so the
 compact literal form still reuses the letter definitions. Compound word
 records use the explicit filename-reference payload described above.
 
-## Initial catalog and file identity
+## Original records and full-corpus identity
 
-The first catalog has 36 files:
+The original 36 records remain byte-identical within the full catalog:
 
 - SPACE and `a` through `z`: 27 leaf files.
 - `re-`, `de-`, `-s`, `-es`, `-ing`, and `-er`: six affixiate files.
@@ -124,13 +126,29 @@ SPACE's exact filename is **` .gnl`**, with one leading U+0020 SPACE. A leading
 hyphen is an ordinary filename character: `-ing.gnl` keeps that spelling.
 Consumers using a shell must keep such paths separate from command options.
 
-Names preserve their original code points, case, combining characters, and BOM;
-they are not silently normalized. NUL and path separators cannot be literal
-filename content. Other platforms also restrict characters or conflate names
-that differ by case or Unicode normalization. This initial catalog does not
-settle a naming scheme for every possible Unicode glyph.
+Names preserve their original code points, case, combining characters, and BOM.
+Filesystem-reserved ASCII/control characters and the percent escape marker are
+encoded as canonical uppercase `%HH` in physical names only: logical
+`A/C.gnl` becomes `A%2FC.gnl`, while literal `%2F.gnl` becomes `%252F.gnl`.
+Ordinary names remain unchanged. No case folding or Unicode normalization is
+permitted. The filesystem must preserve these distinctions. NUL remains outside
+this NUL-framed reference profile; neither pinned lexical source contains it.
 
-The CLI requires the catalog directory to declare `hc.gnl/1` in
+The corpus uses one flat catalog of `<escaped glyphs>.gnl` files. Glyph, word
+and affixiate inventories can refer to the same file. A reference `a.gnl`
+always identifies that glyph; a reference `a-.gnl` always identifies the same
+affixiate construction, even when the spelling also appears in a headword list.
+No source-list label creates another construction or another set of instructions.
+Where an affix interior itself contains a hyphen, the side fields distinguish
+that literal glyph from the host-slot marker. Bare `s` and marked `-s` remain
+different spellings and different records, as specified.
+
+`resolve` accepts storage-only `spellingOf` and `glyphReference` adapters for
+the reserved-character filename encoding. Its default retains the original logical-name behavior.
+Filesystem callers must use `gnl-storage.js`, not join logical names directly
+onto paths. The complete corpus's native reader is `tools/corpus-inspect.js`.
+
+The original-record CLI requires the catalog directory to declare `hc.gnl/1` in
 `gnl-profile.json`; it refuses another declared profile. The core decoder
 implements this profile explicitly.
 
@@ -147,7 +165,6 @@ ranking, an exact spatial placement or rotation of an affixiate's exit, or
 semantic inference. The existing five-circle interface remains available;
 these files do not imply new behavior in that interface.
 
-**hmmm:** The remaining operation codes, full spatial exit construction, and
-multiple admissible constructions for the same spelling remain open. The current
-single-body file profile does not yet represent those alternatives, and must not
-silently overwrite one with another.
+**hmmm:** This stage builds letter-based word and affixiate records. Operator
+application, the remaining operation codes, full spatial exit construction,
+and multiple admissible morphological constructions remain later work.

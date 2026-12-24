@@ -6,24 +6,45 @@ The-Interdependency/skill-lib MSDMD collector at
 in `generator-identity.json`. These are development records; the application
 never loads them and requires no metadata tooling to run.
 
+Generation uses Python 3.12, the toolkit's pinned `docstring-parser==0.18.0`
+for native Python docstrings, and the recorded TypeScript reader. The parser is
+installed only in the external development tooling environment; it is not an
+HC dependency or needed for corpus build, check, extraction or native replay.
+
 Generation calls `msdmd.collect.collect` with the repository root,
 `repo='The-Interdependency/hyperspace-construct'`, `snapshot_identity=True`,
-`required_sources=['src/model.js', 'web/app.js', 'src/gnl-bits.js']`, and
-`generated_outputs=['docs/hc_msdmd.ts', 'docs/hc_msdmd.mmd']`.
+`required_sources=['src/model.js', 'web/app.js', 'src/gnl-bits.js', 'tools/corpus.py']`,
+and `max_file_bytes=16777216`. The `generated_outputs` exclusions are:
+
+```python
+[
+    'docs/hc_msdmd.ts', 'docs/hc_msdmd.mmd',
+    'English/words.txt', 'English/headwords.txt', 'English/forms.txt',
+    'English/affixiates.txt', 'English/glyphs.txt',
+    'English/corpus-coverage.json', 'English/corpus-index.jsonl.gz',
+    'English/gonols.tar.gz.part-001', 'English/gonols.tar.gz.part-002',
+    'English/gonols.tar.gz.part-003',
+]
+```
+
+The corpus manifest remains included and binds these derived artifacts to their
+source identities, exact counts and checksums. The ignored `English/build/`
+directory holds local extraction and caches, outside the repository snapshot.
 The generated outputs are excluded from their own source snapshot to avoid a
 circular identity. `render_typescript` uses import path `./msdmd-collection`;
 `msdmd.visualize.render_mermaid` creates the companion graph. Generation rejects
 error diagnostics and verifies helper compatibility. A second collection and
 render must match both files byte for byte.
 
-The pinned TypeScript reader marks `src/gnl.js` and `tools/gnl.js` as partial
+The pinned TypeScript reader marks `src/gnl.js`, `src/gnl-storage.js`,
+`tools/gnl.js` and `tools/corpus-inspect.js` as partial
 because it treats their literal CommonJS `require()` calls as dynamic module
 loading. Their native declarations and these warnings remain in the collection.
 Generation additionally checks that each file has at least one native
 `symbol-declaration` fact in the `typescript.source-metadata` namespace; this
-checks discovery without claiming complete extraction. Neither file is admitted
+checks discovery without claiming complete extraction. These files are not admitted
 as a fully supported required source or fact. Direct runtime checks are recorded
-in `gnl-validation.md`.
+in `gnl-validation.md` and `corpus-validation.md`.
 
 Native metadata records declarations and coverage. It does not prove runtime
 behavior. The separate validation record describes the exercised behavior.

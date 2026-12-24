@@ -1,0 +1,883 @@
+{
+  "derivational_affix_markup": [
+    {
+      "line": 694,
+      "fields": [
+        "gather",
+        "together",
+        "V",
+        "R",
+        "to#Etymology_2",
+        "prefix"
+      ]
+    },
+    {
+      "line": 138570,
+      "fields": [
+        "lid#Verb",
+        "unlid",
+        "V",
+        "V",
+        "un#Etymology_2",
+        "prefix"
+      ]
+    },
+    {
+      "line": 187624,
+      "fields": [
+        "lightable",
+        "unlightable",
+        "J",
+        "J",
+        "un#Etymology_1",
+        "prefix"
+      ]
+    },
+    {
+      "line": 193848,
+      "fields": [
+        "methasone",
+        "β-methasone",
+        "N",
+        "N",
+        "&amp;beta;",
+        "prefix"
+      ]
+    }
+  ],
+  "inflection_nonletter_tail": [
+    {
+      "line": 222127,
+      "fields": [
+        "\"softly",
+        " softly\"",
+        "\"|",
+        "\"softly|\""
+      ]
+    },
+    {
+      "line": 433665,
+      "fields": [
+        "HIV-",
+        "HIV-",
+        "ADJ",
+        "HIV-|-"
+      ]
+    },
+    {
+      "line": 498622,
+      "fields": [
+        "brevi-",
+        "brevi-",
+        "ADJ",
+        "brevi-|-"
+      ]
+    },
+    {
+      "line": 514212,
+      "fields": [
+        "A-",
+        "A-",
+        "N|SG",
+        "A-|-"
+      ]
+    },
+    {
+      "line": 627759,
+      "fields": [
+        "anilino-",
+        "anilino-",
+        "N|SG",
+        "anilino-|-"
+      ]
+    },
+    {
+      "line": 644536,
+      "fields": [
+        "methylpentan-",
+        "methylpentan-",
+        "N|SG",
+        "methylpentan-|-"
+      ]
+    },
+    {
+      "line": 644547,
+      "fields": [
+        "tricosan-",
+        "tricosan-",
+        "N|SG",
+        "tricosan-|-"
+      ]
+    },
+    {
+      "line": 644551,
+      "fields": [
+        "penten-",
+        "penten-",
+        "N|SG",
+        "penten-|-"
+      ]
+    },
+    {
+      "line": 648856,
+      "fields": [
+        "carbamido-",
+        "carbamido-",
+        "N|SG",
+        "carbamido-|-"
+      ]
+    }
+  ],
+  "surface_markup": {
+    "eng.derivational.v1.tsv": [
+      {
+        "line": 5579,
+        "fields": [
+          "set#Verb",
+          "outset",
+          "N",
+          "N",
+          "out",
+          "prefix"
+        ]
+      },
+      {
+        "line": 6161,
+        "fields": [
+          "dose#Noun",
+          "overdose",
+          "N",
+          "N",
+          "over",
+          "prefix"
+        ]
+      },
+      {
+        "line": 6162,
+        "fields": [
+          "dose#verb",
+          "overdose",
+          "V",
+          "V",
+          "over",
+          "prefix"
+        ]
+      },
+      {
+        "line": 23305,
+        "fields": [
+          "grime#Verb",
+          "begrime",
+          "V",
+          "V",
+          "be",
+          "prefix"
+        ]
+      },
+      {
+        "line": 23344,
+        "fields": [
+          "spangle#Verb",
+          "bespangle",
+          "V",
+          "V",
+          "be",
+          "prefix"
+        ]
+      },
+      {
+        "line": 36343,
+        "fields": [
+          "hood#Verb",
+          "unhood",
+          "V",
+          "V",
+          "un",
+          "prefix"
+        ]
+      },
+      {
+        "line": 59217,
+        "fields": [
+          "fare#Etymology_1",
+          "infare",
+          "N",
+          "N",
+          "in",
+          "prefix"
+        ]
+      },
+      {
+        "line": 76755,
+        "fields": [
+          "swink#Verb",
+          "beswink",
+          "V",
+          "V",
+          "be",
+          "prefix"
+        ]
+      },
+      {
+        "line": 80065,
+        "fields": [
+          "swink#Verb",
+          "forswink",
+          "V",
+          "V",
+          "for",
+          "prefix"
+        ]
+      },
+      {
+        "line": 92493,
+        "fields": [
+          "hallow#Etymology_2",
+          "unhallow",
+          "V",
+          "V",
+          "un",
+          "prefix"
+        ]
+      },
+      {
+        "line": 104096,
+        "fields": [
+          "hallow#Etymology_2",
+          "behallow",
+          "V",
+          "V",
+          "be",
+          "prefix"
+        ]
+      },
+      {
+        "line": 116386,
+        "fields": [
+          "daw#Etymology_2",
+          "adaw",
+          "V",
+          "V",
+          "a",
+          "prefix"
+        ]
+      },
+      {
+        "line": 138570,
+        "fields": [
+          "lid#Verb",
+          "unlid",
+          "V",
+          "V",
+          "un#Etymology_2",
+          "prefix"
+        ]
+      },
+      {
+        "line": 177114,
+        "fields": [
+          "hallow#Etymology_2",
+          "rehallow",
+          "V",
+          "V",
+          "re",
+          "prefix"
+        ]
+      },
+      {
+        "line": 197429,
+        "fields": [
+          "smoke#Verb",
+          "asmoke",
+          "J",
+          "J",
+          "a",
+          "prefix"
+        ]
+      }
+    ],
+    "eng.inflectional.v1.tsv": [
+      {
+        "line": 383571,
+        "fields": [
+          "D&amp;D",
+          "D&amp;D",
+          "ADJ",
+          "-"
+        ]
+      },
+      {
+        "line": 383576,
+        "fields": [
+          "R&amp;F",
+          "R&amp;F",
+          "ADJ",
+          "-"
+        ]
+      },
+      {
+        "line": 391378,
+        "fields": [
+          "p&amp;p",
+          "p&amp;p",
+          "ADJ",
+          "-"
+        ]
+      },
+      {
+        "line": 414303,
+        "fields": [
+          "b&amp;",
+          "b&amp;",
+          "ADJ",
+          "-"
+        ]
+      },
+      {
+        "line": 431879,
+        "fields": [
+          "c&amp;b",
+          "c&amp;b",
+          "ADJ",
+          "-"
+        ]
+      },
+      {
+        "line": 456683,
+        "fields": [
+          "C&amp;I",
+          "C&amp;I",
+          "ADJ",
+          "-"
+        ]
+      },
+      {
+        "line": 458020,
+        "fields": [
+          "A&amp;P",
+          "A&amp;P",
+          "ADJ",
+          "-"
+        ]
+      },
+      {
+        "line": 486712,
+        "fields": [
+          "B&amp;M",
+          "B&amp;M",
+          "ADJ",
+          "-"
+        ]
+      },
+      {
+        "line": 493557,
+        "fields": [
+          "O&amp;O",
+          "O&amp;O",
+          "ADJ",
+          "-"
+        ]
+      },
+      {
+        "line": 500048,
+        "fields": [
+          "L&amp;W",
+          "L&amp;W",
+          "ADJ",
+          "-"
+        ]
+      },
+      {
+        "line": 500049,
+        "fields": [
+          "A&amp;O",
+          "A&amp;O",
+          "ADJ",
+          "-"
+        ]
+      },
+      {
+        "line": 502819,
+        "fields": [
+          "E&amp;G",
+          "E&amp;G",
+          "ADJ",
+          "-"
+        ]
+      },
+      {
+        "line": 511452,
+        "fields": [
+          "R&amp;D",
+          "R&amp;D",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 512630,
+        "fields": [
+          "G&amp;T",
+          "G&amp;T",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 513285,
+        "fields": [
+          "B&amp;B",
+          "B&amp;B",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 514932,
+        "fields": [
+          "S&amp;H",
+          "S&amp;H",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 515163,
+        "fields": [
+          "R&amp;O",
+          "R&amp;O",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 515185,
+        "fields": [
+          "B&amp;H",
+          "B&amp;H",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 515198,
+        "fields": [
+          "D&amp;D",
+          "D&amp;D",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 515230,
+        "fields": [
+          "A&amp;B",
+          "A&amp;B",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 515238,
+        "fields": [
+          "S&amp;S",
+          "S&amp;S",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 515239,
+        "fields": [
+          "S&amp;O",
+          "S&amp;O",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 515286,
+        "fields": [
+          "EH&amp;S",
+          "EH&amp;S",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 515648,
+        "fields": [
+          "O&amp;S",
+          "O&amp;S",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 515847,
+        "fields": [
+          "B&amp;E",
+          "B&amp;E",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 517289,
+        "fields": [
+          "AD&amp;D",
+          "AD&amp;D",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 519644,
+        "fields": [
+          "S&amp;M",
+          "S&amp;M",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 519677,
+        "fields": [
+          "T&amp;G",
+          "T&amp;G",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 520878,
+        "fields": [
+          "M&amp;M",
+          "M&amp;M",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 523672,
+        "fields": [
+          "S&amp;A",
+          "S&amp;A",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 524181,
+        "fields": [
+          "R&amp;R",
+          "R&amp;R",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 526601,
+        "fields": [
+          "p&amp;p",
+          "p&amp;p",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 534029,
+        "fields": [
+          "F&amp;M",
+          "F&amp;M",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 534302,
+        "fields": [
+          "U&amp;O",
+          "U&amp;O",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 535150,
+        "fields": [
+          "RD&amp;D",
+          "RD&amp;D",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 535383,
+        "fields": [
+          "PB&amp;J",
+          "PB&amp;J",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 536432,
+        "fields": [
+          "Q&amp;A",
+          "Q&amp;A",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 537918,
+        "fields": [
+          "E&amp;O",
+          "E&amp;O",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 541833,
+        "fields": [
+          "&amp;lit",
+          "&amp;lit",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 542430,
+        "fields": [
+          "H&amp;P",
+          "H&amp;P",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 544455,
+        "fields": [
+          "D&amp;C",
+          "D&amp;C",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 554221,
+        "fields": [
+          "S&amp;L",
+          "S&amp;L",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 561167,
+        "fields": [
+          "H&amp;C",
+          "H&amp;C",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 561892,
+        "fields": [
+          "PP&amp;H",
+          "PP&amp;H",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 572299,
+        "fields": [
+          "T&amp;A",
+          "T&amp;A",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 592554,
+        "fields": [
+          "AA&amp;A",
+          "AA&amp;A",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 596936,
+        "fields": [
+          "P&amp;H",
+          "P&amp;H",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 600838,
+        "fields": [
+          "K&amp;R",
+          "K&amp;R",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 600921,
+        "fields": [
+          "A&amp;P",
+          "A&amp;P",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 607233,
+        "fields": [
+          "crunk&amp;B",
+          "crunk&amp;B",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 622879,
+        "fields": [
+          "C&amp;W",
+          "C&amp;W",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 622997,
+        "fields": [
+          "M&amp;G",
+          "M&amp;G",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 629512,
+        "fields": [
+          "S&amp;W",
+          "S&amp;W",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 630079,
+        "fields": [
+          "P&amp;DC",
+          "P&amp;DC",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 635108,
+        "fields": [
+          "SF&amp;F",
+          "SF&amp;F",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 640034,
+        "fields": [
+          "E&amp;E",
+          "E&amp;E",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 640426,
+        "fields": [
+          "M&amp;E",
+          "M&amp;E",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 644519,
+        "fields": [
+          "FP&amp;A",
+          "FP&amp;A",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 645564,
+        "fields": [
+          "RDT&amp;E",
+          "RDT&amp;E",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 646040,
+        "fields": [
+          "M&amp;V",
+          "M&amp;V",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 648466,
+        "fields": [
+          "H&amp;H",
+          "H&amp;H",
+          "N;SG",
+          "-"
+        ]
+      },
+      {
+        "line": 648563,
+        "fields": [
+          "E&amp;G",
+          "E&amp;G",
+          "N;SG",
+          "-"
+        ]
+      }
+    ]
+  },
+  "surface_boundary_whitespace": {
+    "eng.derivational.v1.tsv": [],
+    "eng.inflectional.v1.tsv": [
+      {
+        "line": 222127,
+        "fields": [
+          "\"softly",
+          " softly\"",
+          "\"|",
+          "\"softly|\""
+        ]
+      },
+      {
+        "line": 222128,
+        "fields": [
+          "\"softly",
+          " softly\"",
+          "comparable",
+          "-"
+        ]
+      }
+    ]
+  }
+}

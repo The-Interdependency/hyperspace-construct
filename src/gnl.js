@@ -1,13 +1,13 @@
 /*
  * HC .gnl payloads and reference resolution. Literal payloads are UTF-8.
- * A reference payload starts with FF, followed by NUL-terminated UTF-8 sibling
- * filenames. FF is a storage tag, not an attachment-operation code.
+ * A reference payload starts with FF, followed by NUL-terminated UTF-8 catalog
+ * file identities. FF is a storage tag, not an attachment-operation code.
  * Resolution constructs an ordered graph with exact local halving depths. It
  * supplies no angles, translations, inflection rules, or linguistic inference.
  */
 // === CONTRACTS ===
 // id: gnl_scalar_identity
-//   summary: Preserve exact Unicode scalar strings and sibling filenames without normalization or BOM removal.
+//   summary: Preserve exact Unicode scalar strings and catalog file identities without normalization or BOM removal.
 // id: gnl_references
 //   summary: Resolve actual referenced files once per definition while retaining ordered and repeated occurrence edges; missing files and cycles fail.
 // id: gnl_radial_relations
@@ -38,11 +38,11 @@
     return value;
   }
 
-  /** Exact glyph spelling is the filename; no escaping or normalization occurs. */
+  /** Exact logical name. Filesystem transport escapes reserved characters. */
   function filename(glyphs) {
     scalarText(glyphs, 'Glyphs');
-    if (!glyphs.length || /[\0/\\]/u.test(glyphs)) {
-      throw new TypeError('Glyphs must form one nonempty filename component without NUL, slash or backslash.');
+    if (!glyphs.length || glyphs.includes('\0')) {
+      throw new TypeError('Glyphs must be nonempty and cannot contain NUL in the NUL-framed reference profile.');
     }
     return glyphs + '.gnl';
   }
@@ -50,7 +50,7 @@
   function reference(value) {
     scalarText(value, 'Reference');
     if (!value.endsWith('.gnl') || filename(value.slice(0, -4)) !== value) {
-      throw new TypeError('A reference must be an exact sibling <glyphs>.gnl filename.');
+      throw new TypeError('A reference must be an exact catalog <glyphs>.gnl file identity.');
     }
     return value;
   }
@@ -116,7 +116,7 @@
     return { ...result, kind: 'references', references };
   }
 
-  function definition(name, record) {
+  function definition(name, record, spellingOf, glyphReference) {
     for (const side of ['left', 'right']) {
       if (record[side] !== 0 && record[side] !== 15) {
         throw new Error(name + ': operation code ' + record[side].toString(2).padStart(4, '0') + ' on the ' + side + ' side has no assigned construction semantics.');
@@ -132,7 +132,7 @@
       }
       return Object.freeze({ ...result, kind: 'sequence', references: Object.freeze(record.references.slice()) });
     }
-    if (filename(record.glyphs) !== name) throw new Error(name + ': literal spelling does not match its filename.');
+    if (record.glyphs !== spellingOf(name)) throw new Error(name + ': literal spelling does not match its filename.');
     if (record.radius !== 0) throw new Error(name + ': a canonical atom or affix requires radius depth zero.');
     const glyphs = Array.from(record.glyphs);
     if (glyphs.length === 1) {
@@ -141,18 +141,15 @@
       }
       return Object.freeze({ ...result, kind: 'atom', glyphs: record.glyphs, references: Object.freeze([]) });
     }
-    const leading = glyphs[0] === '-', trailing = glyphs[glyphs.length - 1] === '-';
-    if (leading === trailing) {
-      throw new Error(name + ': a multi-glyph literal must have one leading or trailing affix host-slot dash.');
-    }
-    const expectedLeft = leading ? 0 : 15, expectedRight = leading ? 15 : 0;
-    if (record.left !== expectedLeft || record.right !== expectedRight) {
+    const leading = record.left === 0 && record.right === 15;
+    const trailing = record.left === 15 && record.right === 0;
+    if ((!leading && !trailing) || (leading && glyphs[0] !== '-') || (trailing && glyphs[glyphs.length - 1] !== '-')) {
       throw new Error(name + ': affix side codes disagree with its host-slot dash.');
     }
     const interior = leading ? glyphs.slice(1) : glyphs.slice(0, -1);
     return Object.freeze({
       ...result, kind: 'affix', glyphs: record.glyphs, hostSide: leading ? 'left' : 'right',
-      references: Object.freeze(interior.map(filename))
+      references: Object.freeze(interior.map(glyphReference))
     });
   }
 
@@ -162,9 +159,12 @@
    * an occurrence inside that definition; root-to-edge paths retain reuse at
    * multiple scales. Only local halving depths are supplied by this layer.
    */
-  function resolve(rootFilename, loadFn) {
+  function resolve(rootFilename, loadFn, transport = {}) {
     reference(rootFilename);
     if (typeof loadFn !== 'function') throw new TypeError('A synchronous gonol file loader is required.');
+    const spellingOf = transport.spellingOf || (name => name.slice(0, -4));
+    const glyphReference = transport.glyphReference || filename;
+    if (typeof spellingOf !== 'function' || typeof glyphReference !== 'function') throw new TypeError('Transport name adapters must be functions.');
     const definitions = Object.create(null), states = Object.create(null), spellings = Object.create(null), edges = [];
 
     function enter(name) {
@@ -173,7 +173,7 @@
       catch (error) { throw new Error('Cannot load ' + name + ': ' + (error && error.message ? error.message : String(error))); }
       if (bytes === null || bytes === undefined) throw new Error('Missing gonol file: ' + name);
       if (!(bytes instanceof Uint8Array)) throw new TypeError(name + ': the loader must return Uint8Array file bytes synchronously.');
-      definitions[name] = definition(name, decode(bytes));
+      definitions[name] = definition(name, decode(bytes), spellingOf, glyphReference);
       states[name] = 1;
       return { filename: name, next: 0 };
     }
@@ -188,7 +188,7 @@
         else if (current.kind === 'affix') {
           spellings[frame.filename] = current.hostSide === 'left' ? current.glyphs.slice(1) : current.glyphs.slice(0, -1);
         } else {
-          const expected = frame.filename.slice(0, -4);
+          const expected = spellingOf(frame.filename);
           let spelling = '';
           for (const child of current.references) {
             if (spelling.length + spellings[child].length > expected.length) {

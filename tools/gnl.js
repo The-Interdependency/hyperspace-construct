@@ -5,23 +5,19 @@ const fs = require('node:fs');
 const path = require('node:path');
 const G = require('../src/gnl.js');
 const Bits = require('../src/gnl-bits.js');
+const Storage = require('../src/gnl-storage.js');
 const defaultDirectory = path.resolve(__dirname, '../English');
 
 function profileAt(directory) {
   const profile = JSON.parse(fs.readFileSync(path.join(directory, 'gnl-profile.json'), 'utf8'));
   if (profile.profile !== 'hc.gnl/1') throw Error('Unsupported GNL directory profile.');
+  Storage.assertCaseSensitive(directory);
   return profile;
 }
 function loadFrom(directory) {
   return file => {
     if (typeof file !== 'string' || !file.endsWith('.gnl') || G.filename(file.slice(0, -4)) !== file) throw Error('Invalid sibling reference: ' + file);
-    const location = path.join(directory, file);
-    if (!Number.isInteger(fs.constants.O_NOFOLLOW) || fs.constants.O_NOFOLLOW === 0 || !Number.isInteger(fs.constants.O_NONBLOCK) || fs.constants.O_NONBLOCK === 0) throw Error('This filesystem loader requires O_NOFOLLOW and O_NONBLOCK support.');
-    const descriptor = fs.openSync(location, fs.constants.O_RDONLY | fs.constants.O_NOFOLLOW | fs.constants.O_NONBLOCK);
-    try {
-      if (!fs.fstatSync(descriptor).isFile()) throw Error('Gonol must be a regular local file: ' + file);
-      return new Uint8Array(fs.readFileSync(descriptor));
-    } finally { fs.closeSync(descriptor); }
+    return Storage.read(directory, file);
   };
 }
 function same(a, b) { return a.length === b.length && a.every((v, i) => v === b[i]); }
@@ -55,7 +51,7 @@ function seedRecords(directory) {
 function build(directory) {
   const records = seedRecords(directory), existing = loadFrom(directory), pending = [];
   for (const [file, bytes] of records) {
-    const location = path.join(directory, file);
+    const location = Storage.pathFor(directory, file);
     if (fs.lstatSync(location, {throwIfNoEntry: false})) {
       if (!same(existing(file), bytes)) throw Error('Existing gonol differs; refusing overwrite: ' + file);
     } else pending.push([location, bytes]);
@@ -67,13 +63,13 @@ function build(directory) {
 function check(directory) {
   const expected = seedRecords(directory), load = loadFrom(directory);
   for (const [file, bytes] of expected) if (!same(load(file), bytes)) throw Error('Seed bytes differ: ' + file);
-  const files = fs.readdirSync(directory).filter(name => name.endsWith('.gnl')).sort();
+  const files = fs.readdirSync(directory).filter(name => name.endsWith('.gnl')).map(Storage.decodeName).sort();
   let byteCount = 0;
   for (const file of files) { const bytes = load(file); byteCount += bytes.length; G.resolve(file, load); }
   return {profile: 'hc.gnl/1', files: files.length, seedFiles: expected.size, bytes: byteCount, result: 'PASS'};
 }
 function inspect(location) {
-  const directory = path.dirname(location), file = path.basename(location);
+  const directory = path.dirname(location), file = Storage.decodeName(path.basename(location));
   profileAt(directory);
   const load = loadFrom(directory), bytes = load(file);
   const record = G.decode(bytes), graph = G.resolve(file, name => name === file ? bytes : load(name));
