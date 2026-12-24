@@ -16,9 +16,12 @@ function loadFrom(directory) {
   return file => {
     if (typeof file !== 'string' || !file.endsWith('.gnl') || G.filename(file.slice(0, -4)) !== file) throw Error('Invalid sibling reference: ' + file);
     const location = path.join(directory, file);
-    const stat = fs.lstatSync(location);
-    if (!stat.isFile() || stat.isSymbolicLink()) throw Error('Gonol must be a regular local file: ' + file);
-    return new Uint8Array(fs.readFileSync(location));
+    if (!Number.isInteger(fs.constants.O_NOFOLLOW) || fs.constants.O_NOFOLLOW === 0 || !Number.isInteger(fs.constants.O_NONBLOCK) || fs.constants.O_NONBLOCK === 0) throw Error('This filesystem loader requires O_NOFOLLOW and O_NONBLOCK support.');
+    const descriptor = fs.openSync(location, fs.constants.O_RDONLY | fs.constants.O_NOFOLLOW | fs.constants.O_NONBLOCK);
+    try {
+      if (!fs.fstatSync(descriptor).isFile()) throw Error('Gonol must be a regular local file: ' + file);
+      return new Uint8Array(fs.readFileSync(descriptor));
+    } finally { fs.closeSync(descriptor); }
   };
 }
 function same(a, b) { return a.length === b.length && a.every((v, i) => v === b[i]); }
@@ -73,7 +76,7 @@ function inspect(location) {
   const directory = path.dirname(location), file = path.basename(location);
   profileAt(directory);
   const load = loadFrom(directory), bytes = load(file);
-  const record = G.decode(bytes), graph = G.resolve(file, load);
+  const record = G.decode(bytes), graph = G.resolve(file, name => name === file ? bytes : load(name));
   return {
     file, byteCount: bytes.length, hex: Array.from(bytes, b => b.toString(16).padStart(2, '0')).join(' ').toUpperCase(),
     leftBits: record.left.toString(2).padStart(4, '0'), rightBits: record.right.toString(2).padStart(4, '0'),

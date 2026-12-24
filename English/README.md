@@ -22,4 +22,9 @@ node tools/gnl.js build
 
 `build` reads the explicit [seed inputs](seed.json), validates their reference closure, and creates missing files. It accepts byte-identical existing files and refuses to overwrite a different gonol. `check` reads the actual binary files and rejects broken references or cycles.
 
+The filesystem CLI requires Node/platform support for `O_NOFOLLOW` and
+`O_NONBLOCK` (verified on Linux). It opens each gonol once, validates and reads
+the same descriptor, and rejects symlinks and nonregular files. The in-memory
+browser/CommonJS codecs do not require these filesystem flags.
+
 **hmmm:** This is an initial English set, not the complete corpus. General affixiation geometry, completion ranking, additional side operations, and multiple constructions sharing one spelling remain open.

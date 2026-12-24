@@ -32,6 +32,12 @@ construction or linguistic inference.
   sides. Construction admission now enforces their specified `0000`/`0000`
   sides; the lower-level binary codec still preserves every four-bit value.
 - Directory-profile validation now applies to `build`, `check`, and `inspect`.
+- GitHub CodeQL identified a path-check/read race in the filesystem loader.
+  The loader now opens once with `O_NOFOLLOW` and `O_NONBLOCK`, validates the
+  open descriptor with `fstat`, reads that same descriptor, and closes it in
+  `finally`. A path replacement after validation cannot redirect that read.
+  Direct checks reject symbolic links, directories, and FIFOs; platforms lacking
+  these flags fail explicitly. The core in-memory codecs are unaffected.
 
 The focused rechecks passed, and no remaining source-review finding was found
 within this scope. The checks used scratch harnesses and temporary catalogs;

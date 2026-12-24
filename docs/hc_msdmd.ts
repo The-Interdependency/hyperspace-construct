@@ -45,7 +45,7 @@ export default defineMsdmdCollectionV2({
   },
   "declarations": [
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#block/CONTRACTS/gnl_envelope_ownership",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#block/CONTRACTS/gnl_envelope_ownership",
       "block": "CONTRACTS",
       "fields": {
         "summary": "Encode and decode return fresh byte arrays without modifying or retaining the caller's byte array."
@@ -60,12 +60,12 @@ export default defineMsdmdCollectionV2({
           "pointer": "block:CONTRACTS/id:gnl_envelope_ownership"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared"
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#block/CONTRACTS/gnl_envelope_roundtrip",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#block/CONTRACTS/gnl_envelope_roundtrip",
       "block": "CONTRACTS",
       "fields": {
         "summary": "Preserve both operation nibbles, every payload byte and the one radius-depth byte through exact packing and unpacking."
@@ -80,12 +80,12 @@ export default defineMsdmdCollectionV2({
           "pointer": "block:CONTRACTS/id:gnl_envelope_roundtrip"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared"
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#block/CONTRACTS/gnl_radius_depth",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#block/CONTRACTS/gnl_radius_depth",
       "block": "CONTRACTS",
       "fields": {
         "summary": "Radius depth zero is full scale and each unsigned-byte increment halves that scale."
@@ -100,12 +100,12 @@ export default defineMsdmdCollectionV2({
           "pointer": "block:CONTRACTS/id:gnl_radius_depth"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared"
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#block/CONTRACTS/gnl_radial_relations",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#block/CONTRACTS/gnl_radial_relations",
       "block": "CONTRACTS",
       "fields": {
         "summary": "Atom and affix definitions have radius depth zero; affix members share local depth zero; sequence members have depths one through the stored terminal depth."
@@ -120,12 +120,12 @@ export default defineMsdmdCollectionV2({
           "pointer": "block:CONTRACTS/id:gnl_radial_relations"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared"
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#block/CONTRACTS/gnl_references",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#block/CONTRACTS/gnl_references",
       "block": "CONTRACTS",
       "fields": {
         "summary": "Resolve actual referenced files once per definition while retaining ordered and repeated occurrence edges; missing files and cycles fail."
@@ -140,12 +140,12 @@ export default defineMsdmdCollectionV2({
           "pointer": "block:CONTRACTS/id:gnl_references"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared"
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#block/CONTRACTS/gnl_scalar_identity",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#block/CONTRACTS/gnl_scalar_identity",
       "block": "CONTRACTS",
       "fields": {
         "summary": "Preserve exact Unicode scalar strings and sibling filenames without normalization or BOM removal."
@@ -160,12 +160,12 @@ export default defineMsdmdCollectionV2({
           "pointer": "block:CONTRACTS/id:gnl_scalar_identity"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared"
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#block/CONTRACTS/atomic_mutation",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#block/CONTRACTS/atomic_mutation",
       "block": "CONTRACTS",
       "fields": {
         "summary": "Invalid text, context, definition or nested-frame input leaves the previous workspace unchanged."
@@ -180,12 +180,12 @@ export default defineMsdmdCollectionV2({
           "pointer": "block:CONTRACTS/id:atomic_mutation"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared"
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#block/CONTRACTS/nested_frames",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#block/CONTRACTS/nested_frames",
       "block": "CONTRACTS",
       "fields": {
         "summary": "Every nested frame has exactly one parent circle; imports reject missing attachments and cycles."
@@ -200,12 +200,12 @@ export default defineMsdmdCollectionV2({
           "pointer": "block:CONTRACTS/id:nested_frames"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared"
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#block/CONTRACTS/retained_closure",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#block/CONTRACTS/retained_closure",
       "block": "CONTRACTS",
       "fields": {
         "summary": "Closing changes the local geometric scale only; point identities, interiors and child attachments survive reopening."
@@ -220,12 +220,12 @@ export default defineMsdmdCollectionV2({
           "pointer": "block:CONTRACTS/id:retained_closure"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared"
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#block/CONTRACTS/source_distinctions",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#block/CONTRACTS/source_distinctions",
       "block": "CONTRACTS",
       "fields": {
         "summary": "Original code points, order and case are retained; characters outside the carrier remain explicitly unplaced."
@@ -240,12 +240,12 @@ export default defineMsdmdCollectionV2({
           "pointer": "block:CONTRACTS/id:source_distinctions"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared"
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#block/CONTRACTS/validated_import",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#block/CONTRACTS/validated_import",
       "block": "CONTRACTS",
       "fields": {
         "summary": "Validate before replacing current state; failed imports leave it intact."
@@ -260,12 +260,12 @@ export default defineMsdmdCollectionV2({
           "pointer": "block:CONTRACTS/id:validated_import"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared"
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#block/CONTRACTS/whole_fold",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#block/CONTRACTS/whole_fold",
       "block": "CONTRACTS",
       "fields": {
         "summary": "Apply native foldScale to all glyphs, definition interiors and nested attachments."
@@ -280,7 +280,7 @@ export default defineMsdmdCollectionV2({
           "pointer": "block:CONTRACTS/id:whole_fold"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared"
     }
@@ -298,7 +298,7 @@ export default defineMsdmdCollectionV2({
           "pointer": "document"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "status": "ambiguous"
     },
@@ -315,7 +315,7 @@ export default defineMsdmdCollectionV2({
           "start_line": 19
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "status": "dynamic-unresolved"
     },
@@ -325,14 +325,14 @@ export default defineMsdmdCollectionV2({
       "reader_id": "typescript-compiler",
       "severity": "warning",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 4,
           "start_line": 4
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "status": "dynamic-unresolved"
     },
@@ -342,14 +342,14 @@ export default defineMsdmdCollectionV2({
       "reader_id": "typescript-compiler",
       "severity": "warning",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 5,
           "start_line": 5
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "status": "dynamic-unresolved"
     },
@@ -359,14 +359,14 @@ export default defineMsdmdCollectionV2({
       "reader_id": "typescript-compiler",
       "severity": "warning",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 6,
           "start_line": 6
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "status": "dynamic-unresolved"
     },
@@ -376,14 +376,14 @@ export default defineMsdmdCollectionV2({
       "reader_id": "typescript-compiler",
       "severity": "warning",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 7,
           "start_line": 7
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "status": "dynamic-unresolved"
     }
@@ -552,13 +552,13 @@ export default defineMsdmdCollectionV2({
       "status": "unsupported"
     },
     {
-      "content_sha256": "292624d756e2bf1918effc3d8bb315300c2a011d1103e532575f4e0c3de483cd",
+      "content_sha256": "76f580e190195e3506b0450c13189464d9de0532652ff4a8d3235722e112631c",
       "entry_kind": "file",
       "file": "English/README.md",
       "reader_ids": [
         "markdown-frontmatter"
       ],
-      "size": 1758,
+      "size": 2051,
       "status": "supported"
     },
     {
@@ -884,13 +884,13 @@ export default defineMsdmdCollectionV2({
       "status": "supported"
     },
     {
-      "content_sha256": "2638800b43ac6859da58c78902ebf1e82d381d4066a7cfcd2bf2c201d33592f0",
+      "content_sha256": "69fbed52b207bdcefe87cab42fee4552a917283de4dc3070bb3d3ed3875fb40a",
       "entry_kind": "file",
       "file": "docs/gnl-validation.md",
       "reader_ids": [
         "markdown-frontmatter"
       ],
-      "size": 2428,
+      "size": 2889,
       "status": "supported"
     },
     {
@@ -982,13 +982,13 @@ export default defineMsdmdCollectionV2({
       "status": "supported"
     },
     {
-      "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+      "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
       "entry_kind": "file",
       "file": "tools/gnl.js",
       "reader_ids": [
         "typescript-compiler"
       ],
-      "size": 5323,
+      "size": 5743,
       "status": "partial"
     },
     {
@@ -1012,206 +1012,206 @@ export default defineMsdmdCollectionV2({
   ],
   "edges": [
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/JsonPrimitive%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/JsonPrimitive%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/JsonValue%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/JsonValue%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdBlockName%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdBlockName%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollection%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollection%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclaration%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclaration%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdge%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdge%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdFieldMap%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdFieldMap%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGap%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGap%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollection%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollection%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollectionV2%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollectionV2%230"
     },
     {
-      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+      "from": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
       "kind": "exports",
       "standing": "syntactically-observed",
       "target_resolution": "external-or-unresolved",
-      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/mergeMsdmdFactChunks%230"
+      "to": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/mergeMsdmdFactChunks%230"
     }
   ],
   "facts": mergeMsdmdFactChunks(
   [
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/.gitignore#subject/path-rule/rule%3A1/fact/ignore-rule/lines%3A1-1/.DS_Store",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/.gitignore#subject/path-rule/rule%3A1/fact/ignore-rule/lines%3A1-1/.DS_Store",
       "convention": {
         "dialect": "gitignore",
         "namespace": "git.ignore",
@@ -1244,17 +1244,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 1
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/.gitignore#subject/path-rule/rule%3A1",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/.gitignore#subject/path-rule/rule%3A1",
         "identity": "rule:1",
         "scope": "path-rule"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/.gitignore#subject/path-rule/rule%3A2/fact/ignore-rule/lines%3A2-2/%2A.tmp",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/.gitignore#subject/path-rule/rule%3A2/fact/ignore-rule/lines%3A2-2/%2A.tmp",
       "convention": {
         "dialect": "gitignore",
         "namespace": "git.ignore",
@@ -1287,17 +1287,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 2
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/.gitignore#subject/path-rule/rule%3A2",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/.gitignore#subject/path-rule/rule%3A2",
         "identity": "rule:2",
         "scope": "path-rule"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/.gitignore#subject/path-rule/rule%3A3/fact/ignore-rule/lines%3A3-3/.qa%2F",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/.gitignore#subject/path-rule/rule%3A3/fact/ignore-rule/lines%3A3-3/.qa%2F",
       "convention": {
         "dialect": "gitignore",
         "namespace": "git.ignore",
@@ -1330,17 +1330,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 3
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/.gitignore#subject/path-rule/rule%3A3",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/.gitignore#subject/path-rule/rule%3A3",
         "identity": "rule:3",
         "scope": "path-rule"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/English/gnl-profile.json#subject/document/English%2Fgnl-profile.json/fact/structured-document/lines%3A%3F-%3F",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/English/gnl-profile.json#subject/document/English%2Fgnl-profile.json/fact/structured-document/lines%3A%3F-%3F",
       "convention": {
         "dialect": "json",
         "namespace": "json.document",
@@ -1451,17 +1451,17 @@ export default defineMsdmdCollectionV2({
           "pointer": ""
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/English/gnl-profile.json#subject/document/English%2Fgnl-profile.json",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/English/gnl-profile.json#subject/document/English%2Fgnl-profile.json",
         "identity": "English/gnl-profile.json",
         "scope": "document"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/English/seed.json#subject/document/English%2Fseed.json/fact/structured-document/lines%3A%3F-%3F",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/English/seed.json#subject/document/English%2Fseed.json/fact/structured-document/lines%3A%3F-%3F",
       "convention": {
         "dialect": "json",
         "namespace": "json.document",
@@ -1553,17 +1553,17 @@ export default defineMsdmdCollectionV2({
           "pointer": ""
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/English/seed.json#subject/document/English%2Fseed.json",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/English/seed.json#subject/document/English%2Fseed.json",
         "identity": "English/seed.json",
         "scope": "document"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/LICENSE#subject/document/LICENSE/fact/license-declaration/document",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/LICENSE#subject/document/LICENSE/fact/license-declaration/document",
       "convention": {
         "dialect": "license-text",
         "namespace": "license.text",
@@ -1594,17 +1594,17 @@ export default defineMsdmdCollectionV2({
           "pointer": "document"
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "derived",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/LICENSE#subject/document/LICENSE",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/LICENSE#subject/document/LICENSE",
         "identity": "LICENSE",
         "scope": "document"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/construction.json#subject/document/construction.json/fact/structured-document/lines%3A%3F-%3F",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/construction.json#subject/document/construction.json/fact/structured-document/lines%3A%3F-%3F",
       "convention": {
         "dialect": "json",
         "namespace": "json.document",
@@ -1731,17 +1731,17 @@ export default defineMsdmdCollectionV2({
           "pointer": ""
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/construction.json#subject/document/construction.json",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/construction.json#subject/document/construction.json",
         "identity": "construction.json",
         "scope": "document"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/generator-identity.json#subject/document/docs%2Fgenerator-identity.json/fact/structured-document/lines%3A%3F-%3F",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/generator-identity.json#subject/document/docs%2Fgenerator-identity.json/fact/structured-document/lines%3A%3F-%3F",
       "convention": {
         "dialect": "json",
         "namespace": "json.document",
@@ -1793,17 +1793,17 @@ export default defineMsdmdCollectionV2({
           "pointer": ""
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/generator-identity.json#subject/document/docs%2Fgenerator-identity.json",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/generator-identity.json#subject/document/docs%2Fgenerator-identity.json",
         "identity": "docs/generator-identity.json",
         "scope": "document"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/file/calls_definitions%5B1%5D/fact/composition-ratio/lines%3A1-1/calls_definitions",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/file/calls_definitions%5B1%5D/fact/composition-ratio/lines%3A1-1/calls_definitions",
       "convention": {
         "dialect": "line-comment://",
         "namespace": "msdmd.ratios-line",
@@ -1834,17 +1834,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 1
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/file/calls_definitions%5B1%5D",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/file/calls_definitions%5B1%5D",
         "identity": "calls_definitions[1]",
         "scope": "file"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/file/calls_definitions%5B2%5D/fact/composition-ratio/lines%3A266-266/calls_definitions",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/file/calls_definitions%5B2%5D/fact/composition-ratio/lines%3A266-266/calls_definitions",
       "convention": {
         "dialect": "line-comment://",
         "namespace": "msdmd.ratios-line",
@@ -1875,17 +1875,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 266
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/file/calls_definitions%5B2%5D",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/file/calls_definitions%5B2%5D",
         "identity": "calls_definitions[2]",
         "scope": "file"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/file/imports_exports%5B1%5D/fact/composition-ratio/lines%3A1-1/imports_exports",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/file/imports_exports%5B1%5D/fact/composition-ratio/lines%3A1-1/imports_exports",
       "convention": {
         "dialect": "line-comment://",
         "namespace": "msdmd.ratios-line",
@@ -1916,17 +1916,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 1
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/file/imports_exports%5B1%5D",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/file/imports_exports%5B1%5D",
         "identity": "imports_exports[1]",
         "scope": "file"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/file/imports_exports%5B2%5D/fact/composition-ratio/lines%3A266-266/imports_exports",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/file/imports_exports%5B2%5D/fact/composition-ratio/lines%3A266-266/imports_exports",
       "convention": {
         "dialect": "line-comment://",
         "namespace": "msdmd.ratios-line",
@@ -1957,17 +1957,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 266
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/file/imports_exports%5B2%5D",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/file/imports_exports%5B2%5D",
         "identity": "imports_exports[2]",
         "scope": "file"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/file/loc_comments%5B1%5D/fact/composition-ratio/lines%3A1-1/loc_comments",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/file/loc_comments%5B1%5D/fact/composition-ratio/lines%3A1-1/loc_comments",
       "convention": {
         "dialect": "line-comment://",
         "namespace": "msdmd.ratios-line",
@@ -1998,17 +1998,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 1
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/file/loc_comments%5B1%5D",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/file/loc_comments%5B1%5D",
         "identity": "loc_comments[1]",
         "scope": "file"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/file/loc_comments%5B2%5D/fact/composition-ratio/lines%3A266-266/loc_comments",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/file/loc_comments%5B2%5D/fact/composition-ratio/lines%3A266-266/loc_comments",
       "convention": {
         "dialect": "line-comment://",
         "namespace": "msdmd.ratios-line",
@@ -2039,17 +2039,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 266
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/file/loc_comments%5B2%5D",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/file/loc_comments%5B2%5D",
         "identity": "loc_comments[2]",
         "scope": "file"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A1-1/0",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A1-1/0",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2083,17 +2083,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 1
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
         "identity": "docs/msdmd-collection.ts",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A13-18/2",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A13-18/2",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2127,17 +2127,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 13
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
         "identity": "docs/msdmd-collection.ts",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A2-11/1",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A2-11/1",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2171,17 +2171,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 2
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
         "identity": "docs/msdmd-collection.ts",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A253-253/7",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A253-253/7",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2215,17 +2215,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 253
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
         "identity": "docs/msdmd-collection.ts",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A258-258/8",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A258-258/8",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2259,17 +2259,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 258
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
         "identity": "docs/msdmd-collection.ts",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A262-262/9",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A262-262/9",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2303,17 +2303,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 262
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
         "identity": "docs/msdmd-collection.ts",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A266-266/10",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A266-266/10",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2347,17 +2347,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 266
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
         "identity": "docs/msdmd-collection.ts",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A39-39/3",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A39-39/3",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2391,17 +2391,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 39
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
         "identity": "docs/msdmd-collection.ts",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A61-61/4",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A61-61/4",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2435,17 +2435,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 61
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
         "identity": "docs/msdmd-collection.ts",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A72-72/5",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts/fact/comment/lines%3A72-72/5",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2479,17 +2479,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 72
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/module/docs%2Fmsdmd-collection.ts",
         "identity": "docs/msdmd-collection.ts",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/JsonPrimitive%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/JsonPrimitive%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2528,17 +2528,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 21
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/JsonPrimitive%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/JsonPrimitive%230",
         "identity": "JsonPrimitive#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/JsonValue%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/JsonValue%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2577,17 +2577,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 22
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/JsonValue%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/JsonValue%230",
         "identity": "JsonValue#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2626,17 +2626,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 19
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230",
         "identity": "MSDMD_COLLECTION_HELPER_VERSION#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230/fact/documentation/0",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230/fact/documentation/0",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -2671,17 +2671,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 2
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230",
         "identity": "MSDMD_COLLECTION_HELPER_VERSION#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230/fact/documentation/1",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230/fact/documentation/1",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -2716,17 +2716,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 13
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MSDMD_COLLECTION_HELPER_VERSION%230",
         "identity": "MSDMD_COLLECTION_HELPER_VERSION#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdBlockName%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdBlockName%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2765,17 +2765,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 24
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdBlockName%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdBlockName%230",
         "identity": "MsdmdBlockName#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollection%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollection%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2814,17 +2814,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 76
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollection%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollection%230",
         "identity": "MsdmdCollection#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2863,17 +2863,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 62
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1%230",
         "identity": "MsdmdCollectionV1#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1%230/fact/documentation/3",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1%230/fact/documentation/3",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -2908,17 +2908,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 61
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1%230",
         "identity": "MsdmdCollectionV1#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.declarations%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.declarations%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -2957,17 +2957,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 65
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.declarations%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.declarations%230",
         "identity": "MsdmdCollectionV1.declarations#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.edges%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.edges%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3006,17 +3006,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 67
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.edges%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.edges%230",
         "identity": "MsdmdCollectionV1.edges#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.gaps%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.gaps%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3055,17 +3055,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 66
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.gaps%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.gaps%230",
         "identity": "MsdmdCollectionV1.gaps#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.generated_at%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.generated_at%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3104,17 +3104,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 68
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.generated_at%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.generated_at%230",
         "identity": "MsdmdCollectionV1.generated_at#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.repo%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.repo%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3153,17 +3153,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 64
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.repo%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.repo%230",
         "identity": "MsdmdCollectionV1.repo#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.schema_version%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.schema_version%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3202,17 +3202,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 63
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.schema_version%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.schema_version%230",
         "identity": "MsdmdCollectionV1.schema_version#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.source_commit%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.source_commit%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3251,17 +3251,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 69
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.source_commit%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV1.source_commit%230",
         "identity": "MsdmdCollectionV1.source_commit#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3300,17 +3300,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 209
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2%230",
         "identity": "MsdmdCollectionV2#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.capabilities%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.capabilities%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3349,17 +3349,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 212
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.capabilities%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.capabilities%230",
         "identity": "MsdmdCollectionV2.capabilities#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.conflicts%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.conflicts%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3398,17 +3398,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 233
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.conflicts%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.conflicts%230",
         "identity": "MsdmdCollectionV2.conflicts#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3447,17 +3447,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 235
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage%230",
         "identity": "MsdmdCollectionV2.coverage#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.block_adoption%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.block_adoption%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3496,17 +3496,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 247
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.block_adoption%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.block_adoption%230",
         "identity": "MsdmdCollectionV2.coverage.block_adoption#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.denominator%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.denominator%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3545,17 +3545,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 236
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.denominator%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.denominator%230",
         "identity": "MsdmdCollectionV2.coverage.denominator#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.denominator.count%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.denominator.count%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3594,17 +3594,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 236
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.denominator.count%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.denominator.count%230",
         "identity": "MsdmdCollectionV2.coverage.denominator.count#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.denominator.kind%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.denominator.kind%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3643,17 +3643,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 236
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.denominator.kind%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.denominator.kind%230",
         "identity": "MsdmdCollectionV2.coverage.denominator.kind#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.excluded_files%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.excluded_files%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3692,17 +3692,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 243
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.excluded_files%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.excluded_files%230",
         "identity": "MsdmdCollectionV2.coverage.excluded_files#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.excluded_subtrees%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.excluded_subtrees%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3741,17 +3741,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 237
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.excluded_subtrees%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.excluded_subtrees%230",
         "identity": "MsdmdCollectionV2.coverage.excluded_subtrees#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.information_availability%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.information_availability%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3790,17 +3790,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 248
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.information_availability%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.information_availability%230",
         "identity": "MsdmdCollectionV2.coverage.information_availability#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.invalid_files%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.invalid_files%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3839,17 +3839,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 242
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.invalid_files%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.invalid_files%230",
         "identity": "MsdmdCollectionV2.coverage.invalid_files#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.native_facts%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.native_facts%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3888,17 +3888,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 245
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.native_facts%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.native_facts%230",
         "identity": "MsdmdCollectionV2.coverage.native_facts#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.partial_files%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.partial_files%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3937,17 +3937,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 240
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.partial_files%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.partial_files%230",
         "identity": "MsdmdCollectionV2.coverage.partial_files#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.required_sources%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.required_sources%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -3986,17 +3986,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 238
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.required_sources%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.required_sources%230",
         "identity": "MsdmdCollectionV2.coverage.required_sources#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.supplemental_declarations%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.supplemental_declarations%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4035,17 +4035,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 246
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.supplemental_declarations%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.supplemental_declarations%230",
         "identity": "MsdmdCollectionV2.coverage.supplemental_declarations#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.supported_files%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.supported_files%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4084,17 +4084,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 239
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.supported_files%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.supported_files%230",
         "identity": "MsdmdCollectionV2.coverage.supported_files#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.unreadable_files%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.unreadable_files%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4133,17 +4133,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 244
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.unreadable_files%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.unreadable_files%230",
         "identity": "MsdmdCollectionV2.coverage.unreadable_files#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.unsupported_files%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.unsupported_files%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4182,17 +4182,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 241
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.unsupported_files%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.unsupported_files%230",
         "identity": "MsdmdCollectionV2.coverage.unsupported_files#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.verified_behavior%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.verified_behavior%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4231,17 +4231,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 249
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.verified_behavior%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.coverage.verified_behavior%230",
         "identity": "MsdmdCollectionV2.coverage.verified_behavior#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.declarations%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.declarations%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4280,17 +4280,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 229
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.declarations%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.declarations%230",
         "identity": "MsdmdCollectionV2.declarations#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.diagnostics%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.diagnostics%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4329,17 +4329,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 234
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.diagnostics%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.diagnostics%230",
         "identity": "MsdmdCollectionV2.diagnostics#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.discovery%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.discovery%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4378,17 +4378,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 228
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.discovery%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.discovery%230",
         "identity": "MsdmdCollectionV2.discovery#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.edges%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.edges%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4427,11 +4427,11 @@ export default defineMsdmdCollectionV2({
           "start_line": 232
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.edges%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.edges%230",
         "identity": "MsdmdCollectionV2.edges#0",
         "scope": "symbol"
       }
@@ -4439,7 +4439,7 @@ export default defineMsdmdCollectionV2({
   ],
   [
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.facts%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.facts%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4478,17 +4478,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 230
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.facts%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.facts%230",
         "identity": "MsdmdCollectionV2.facts#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.gaps%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.gaps%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4527,17 +4527,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 231
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.gaps%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.gaps%230",
         "identity": "MsdmdCollectionV2.gaps#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.reader_manifests%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.reader_manifests%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4576,17 +4576,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 226
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.reader_manifests%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.reader_manifests%230",
         "identity": "MsdmdCollectionV2.reader_manifests#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.reader_runs%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.reader_runs%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4625,17 +4625,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 227
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.reader_runs%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.reader_runs%230",
         "identity": "MsdmdCollectionV2.reader_runs#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.repo%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.repo%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4674,17 +4674,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 213
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.repo%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.repo%230",
         "identity": "MsdmdCollectionV2.repo#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.requirements%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.requirements%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4723,17 +4723,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 225
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.requirements%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.requirements%230",
         "identity": "MsdmdCollectionV2.requirements#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.schema%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.schema%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4772,17 +4772,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 210
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.schema%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.schema%230",
         "identity": "MsdmdCollectionV2.schema#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.schema_version%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.schema_version%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4821,17 +4821,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 211
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.schema_version%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.schema_version%230",
         "identity": "MsdmdCollectionV2.schema_version#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4870,17 +4870,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 214
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source%230",
         "identity": "MsdmdCollectionV2.source#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.dirty_worktree%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.dirty_worktree%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4919,17 +4919,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 218
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.dirty_worktree%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.dirty_worktree%230",
         "identity": "MsdmdCollectionV2.source.dirty_worktree#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.exclusion_accounting%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.exclusion_accounting%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -4968,17 +4968,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 222
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.exclusion_accounting%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.exclusion_accounting%230",
         "identity": "MsdmdCollectionV2.source.exclusion_accounting#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.git_head%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.git_head%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5017,17 +5017,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 217
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.git_head%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.git_head%230",
         "identity": "MsdmdCollectionV2.source.git_head#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.repository%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.repository%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5066,17 +5066,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 215
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.repository%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.repository%230",
         "identity": "MsdmdCollectionV2.source.repository#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.revision%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.revision%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5115,17 +5115,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 216
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.revision%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.revision%230",
         "identity": "MsdmdCollectionV2.source.revision#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.revision_kind%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.revision_kind%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5164,17 +5164,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 221
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.revision_kind%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.revision_kind%230",
         "identity": "MsdmdCollectionV2.source.revision_kind#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.scope%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.scope%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5213,17 +5213,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 223
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.scope%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.scope%230",
         "identity": "MsdmdCollectionV2.source.scope#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.snapshot_complete%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.snapshot_complete%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5262,17 +5262,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 220
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.snapshot_complete%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.snapshot_complete%230",
         "identity": "MsdmdCollectionV2.source.snapshot_complete#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.snapshot_sha256%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.snapshot_sha256%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5311,17 +5311,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 219
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.snapshot_sha256%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdCollectionV2.source.snapshot_sha256%230",
         "identity": "MsdmdCollectionV2.source.snapshot_sha256#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5360,17 +5360,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 195
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict%230",
         "identity": "MsdmdConflict#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.identity%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.identity%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5409,17 +5409,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 198
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.identity%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.identity%230",
         "identity": "MsdmdConflict.identity#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.kind%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.kind%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5458,17 +5458,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 196
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.kind%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.kind%230",
         "identity": "MsdmdConflict.kind#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.reason%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.reason%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5507,17 +5507,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 200
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.reason%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.reason%230",
         "identity": "MsdmdConflict.reason#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.status%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.status%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5556,17 +5556,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 197
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.status%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.status%230",
         "identity": "MsdmdConflict.status#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.witnesses%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.witnesses%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5605,17 +5605,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 199
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.witnesses%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdConflict.witnesses%230",
         "identity": "MsdmdConflict.witnesses#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclaration%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclaration%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5654,17 +5654,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 73
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclaration%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclaration%230",
         "identity": "MsdmdDeclaration#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclaration%230/fact/documentation/4",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclaration%230/fact/documentation/4",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -5699,17 +5699,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 72
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclaration%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclaration%230",
         "identity": "MsdmdDeclaration#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5748,17 +5748,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 40
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1%230",
         "identity": "MsdmdDeclarationV1#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1%230/fact/documentation/2",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1%230/fact/documentation/2",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -5793,17 +5793,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 39
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1%230",
         "identity": "MsdmdDeclarationV1#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.block%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.block%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5842,17 +5842,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 42
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.block%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.block%230",
         "identity": "MsdmdDeclarationV1.block#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.fields%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.fields%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5891,17 +5891,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 44
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.fields%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.fields%230",
         "identity": "MsdmdDeclarationV1.fields#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.file%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.file%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5940,17 +5940,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 41
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.file%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.file%230",
         "identity": "MsdmdDeclarationV1.file#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.id%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.id%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -5989,17 +5989,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 43
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.id%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV1.id%230",
         "identity": "MsdmdDeclarationV1.id#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6038,17 +6038,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 90
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2%230",
         "identity": "MsdmdDeclarationV2#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.address%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.address%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6087,17 +6087,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 91
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.address%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.address%230",
         "identity": "MsdmdDeclarationV2.address#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.block%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.block%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6136,17 +6136,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 96
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.block%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.block%230",
         "identity": "MsdmdDeclarationV2.block#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.fields%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.fields%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6185,17 +6185,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 98
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.fields%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.fields%230",
         "identity": "MsdmdDeclarationV2.fields#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.file%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.file%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6234,17 +6234,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 95
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.file%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.file%230",
         "identity": "MsdmdDeclarationV2.file#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.id%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.id%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6283,17 +6283,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 97
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.id%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.id%230",
         "identity": "MsdmdDeclarationV2.id#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.origin%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.origin%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6332,17 +6332,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 92
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.origin%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.origin%230",
         "identity": "MsdmdDeclarationV2.origin#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.source%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.source%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6381,17 +6381,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 94
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.source%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.source%230",
         "identity": "MsdmdDeclarationV2.source#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.standing%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.standing%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6430,17 +6430,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 93
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.standing%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDeclarationV2.standing%230",
         "identity": "MsdmdDeclarationV2.standing#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6479,17 +6479,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 185
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic%230",
         "identity": "MsdmdDiagnostic#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.candidates%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.candidates%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6528,17 +6528,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 192
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.candidates%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.candidates%230",
         "identity": "MsdmdDiagnostic.candidates#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.code%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.code%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6577,17 +6577,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 186
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.code%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.code%230",
         "identity": "MsdmdDiagnostic.code#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.message%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.message%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6626,17 +6626,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 189
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.message%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.message%230",
         "identity": "MsdmdDiagnostic.message#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.reader_id%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.reader_id%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6675,17 +6675,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 191
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.reader_id%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.reader_id%230",
         "identity": "MsdmdDiagnostic.reader_id#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.severity%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.severity%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6724,17 +6724,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 187
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.severity%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.severity%230",
         "identity": "MsdmdDiagnostic.severity#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.source%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.source%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6773,17 +6773,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 190
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.source%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.source%230",
         "identity": "MsdmdDiagnostic.source#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.status%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.status%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6822,17 +6822,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 188
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.status%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiagnostic.status%230",
         "identity": "MsdmdDiagnostic.status#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry%230/fact/comment/lines%3A170-170/6",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry%230/fact/comment/lines%3A170-170/6",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6866,17 +6866,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 170
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry%230",
         "identity": "MsdmdDiscoveryEntry#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6915,17 +6915,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 162
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry%230",
         "identity": "MsdmdDiscoveryEntry#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.commit%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.commit%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -6964,17 +6964,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 171
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.commit%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.commit%230",
         "identity": "MsdmdDiscoveryEntry.commit#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.commit%230/fact/documentation/5",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.commit%230/fact/documentation/5",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -7009,17 +7009,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 170
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.commit%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.commit%230",
         "identity": "MsdmdDiscoveryEntry.commit#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.content_sha256%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.content_sha256%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7058,17 +7058,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 166
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.content_sha256%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.content_sha256%230",
         "identity": "MsdmdDiscoveryEntry.content_sha256#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.entry_kind%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.entry_kind%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7107,17 +7107,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 167
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.entry_kind%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.entry_kind%230",
         "identity": "MsdmdDiscoveryEntry.entry_kind#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.file%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.file%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7156,17 +7156,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 163
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.file%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.file%230",
         "identity": "MsdmdDiscoveryEntry.file#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.reader_ids%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.reader_ids%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7205,17 +7205,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 165
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.reader_ids%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.reader_ids%230",
         "identity": "MsdmdDiscoveryEntry.reader_ids#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.reason%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.reason%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7254,17 +7254,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 169
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.reason%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.reason%230",
         "identity": "MsdmdDiscoveryEntry.reason#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.size%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.size%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7303,17 +7303,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 168
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.size%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.size%230",
         "identity": "MsdmdDiscoveryEntry.size#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.status%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.status%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7352,17 +7352,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 164
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.status%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdDiscoveryEntry.status%230",
         "identity": "MsdmdDiscoveryEntry.status#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdge%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdge%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7401,17 +7401,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 75
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdge%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdge%230",
         "identity": "MsdmdEdge#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7450,17 +7450,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 53
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1%230",
         "identity": "MsdmdEdgeV1#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.from%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.from%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7499,17 +7499,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 54
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.from%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.from%230",
         "identity": "MsdmdEdgeV1.from#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.kind%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.kind%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7548,11 +7548,11 @@ export default defineMsdmdCollectionV2({
           "start_line": 56
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.kind%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.kind%230",
         "identity": "MsdmdEdgeV1.kind#0",
         "scope": "symbol"
       }
@@ -7560,7 +7560,7 @@ export default defineMsdmdCollectionV2({
   ],
   [
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.source_block%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.source_block%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7599,17 +7599,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 57
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.source_block%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.source_block%230",
         "identity": "MsdmdEdgeV1.source_block#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.source_id%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.source_id%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7648,17 +7648,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 58
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.source_id%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.source_id%230",
         "identity": "MsdmdEdgeV1.source_id#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.to%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.to%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7697,17 +7697,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 55
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.to%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV1.to%230",
         "identity": "MsdmdEdgeV1.to#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7746,17 +7746,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 174
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2%230",
         "identity": "MsdmdEdgeV2#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.from%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.from%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7795,17 +7795,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 175
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.from%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.from%230",
         "identity": "MsdmdEdgeV2.from#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.kind%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.kind%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7844,17 +7844,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 177
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.kind%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.kind%230",
         "identity": "MsdmdEdgeV2.kind#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.source_block%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.source_block%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7893,17 +7893,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 180
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.source_block%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.source_block%230",
         "identity": "MsdmdEdgeV2.source_block#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.source_entry_id%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.source_entry_id%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7942,17 +7942,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 182
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.source_entry_id%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.source_entry_id%230",
         "identity": "MsdmdEdgeV2.source_entry_id#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.source_id%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.source_id%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -7991,17 +7991,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 181
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.source_id%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.source_id%230",
         "identity": "MsdmdEdgeV2.source_id#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.standing%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.standing%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8040,17 +8040,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 178
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.standing%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.standing%230",
         "identity": "MsdmdEdgeV2.standing#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.target_resolution%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.target_resolution%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8089,17 +8089,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 179
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.target_resolution%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.target_resolution%230",
         "identity": "MsdmdEdgeV2.target_resolution#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.to%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.to%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8138,17 +8138,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 176
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.to%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdEdgeV2.to%230",
         "identity": "MsdmdEdgeV2.to#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdFieldMap%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdFieldMap%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8187,17 +8187,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 37
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdFieldMap%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdFieldMap%230",
         "identity": "MsdmdFieldMap#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGap%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGap%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8236,17 +8236,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 74
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGap%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGap%230",
         "identity": "MsdmdGap#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8285,17 +8285,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 47
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1%230",
         "identity": "MsdmdGapV1#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1.file%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1.file%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8334,17 +8334,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 48
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1.file%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1.file%230",
         "identity": "MsdmdGapV1.file#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1.missing%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1.missing%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8383,17 +8383,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 49
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1.missing%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1.missing%230",
         "identity": "MsdmdGapV1.missing#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1.reason%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1.reason%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8432,17 +8432,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 50
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1.reason%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV1.reason%230",
         "identity": "MsdmdGapV1.reason#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8481,17 +8481,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 203
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2%230",
         "identity": "MsdmdGapV2#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2.file%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2.file%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8530,17 +8530,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 204
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2.file%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2.file%230",
         "identity": "MsdmdGapV2.file#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2.kind%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2.kind%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8579,17 +8579,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 206
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2.kind%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2.kind%230",
         "identity": "MsdmdGapV2.kind#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2.missing%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2.missing%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8628,17 +8628,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 205
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2.missing%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdGapV2.missing%230",
         "identity": "MsdmdGapV2.missing#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8677,17 +8677,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 101
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact%230",
         "identity": "MsdmdNativeFact#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.address%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.address%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8726,17 +8726,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 102
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.address%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.address%230",
         "identity": "MsdmdNativeFact.address#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8775,17 +8775,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 111
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention%230",
         "identity": "MsdmdNativeFact.convention#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention.dialect%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention.dialect%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8824,17 +8824,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 114
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention.dialect%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention.dialect%230",
         "identity": "MsdmdNativeFact.convention.dialect#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention.namespace%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention.namespace%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8873,17 +8873,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 112
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention.namespace%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention.namespace%230",
         "identity": "MsdmdNativeFact.convention.namespace#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention.version%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention.version%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8922,17 +8922,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 113
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention.version%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.convention.version%230",
         "identity": "MsdmdNativeFact.convention.version#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -8971,17 +8971,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 121
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction%230",
         "identity": "MsdmdNativeFact.extraction#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.configuration_sha256%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.configuration_sha256%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9020,17 +9020,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 125
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.configuration_sha256%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.configuration_sha256%230",
         "identity": "MsdmdNativeFact.extraction.configuration_sha256#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.implementation_sha256%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.implementation_sha256%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9069,17 +9069,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 126
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.implementation_sha256%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.implementation_sha256%230",
         "identity": "MsdmdNativeFact.extraction.implementation_sha256#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.reader_id%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.reader_id%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9118,17 +9118,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 122
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.reader_id%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.reader_id%230",
         "identity": "MsdmdNativeFact.extraction.reader_id#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.reader_version%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.reader_version%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9167,17 +9167,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 123
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.reader_version%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.reader_version%230",
         "identity": "MsdmdNativeFact.extraction.reader_version#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.support%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.support%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9216,17 +9216,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 124
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.support%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.extraction.support%230",
         "identity": "MsdmdNativeFact.extraction.support#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.kind%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.kind%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9265,17 +9265,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 104
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.kind%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.kind%230",
         "identity": "MsdmdNativeFact.kind#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.native%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.native%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9314,17 +9314,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 116
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.native%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.native%230",
         "identity": "MsdmdNativeFact.native#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.native.id%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.native.id%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9363,17 +9363,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 117
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.native.id%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.native.id%230",
         "identity": "MsdmdNativeFact.native.id#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.native.value%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.native.value%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9412,17 +9412,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 118
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.native.value%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.native.value%230",
         "identity": "MsdmdNativeFact.native.value#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.origin%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.origin%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9461,17 +9461,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 103
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.origin%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.origin%230",
         "identity": "MsdmdNativeFact.origin#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9510,17 +9510,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 128
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection%230",
         "identity": "MsdmdNativeFact.projection#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.canonical_field%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.canonical_field%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9559,17 +9559,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 130
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.canonical_field%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.canonical_field%230",
         "identity": "MsdmdNativeFact.projection.canonical_field#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.loss%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.loss%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9608,17 +9608,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 132
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.loss%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.loss%230",
         "identity": "MsdmdNativeFact.projection.loss#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.mapping_version%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.mapping_version%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9657,17 +9657,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 129
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.mapping_version%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.mapping_version%230",
         "identity": "MsdmdNativeFact.projection.mapping_version#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.relation%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.relation%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9706,17 +9706,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 131
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.relation%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.projection.relation%230",
         "identity": "MsdmdNativeFact.projection.relation#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.source%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.source%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9755,17 +9755,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 105
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.source%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.source%230",
         "identity": "MsdmdNativeFact.source#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.standing%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.standing%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9804,17 +9804,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 120
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.standing%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.standing%230",
         "identity": "MsdmdNativeFact.standing#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9853,17 +9853,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 106
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject%230",
         "identity": "MsdmdNativeFact.subject#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject.address%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject.address%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9902,17 +9902,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 107
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject.address%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject.address%230",
         "identity": "MsdmdNativeFact.subject.address#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject.identity%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject.identity%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -9951,17 +9951,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 109
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject.identity%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject.identity%230",
         "identity": "MsdmdNativeFact.subject.identity#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject.scope%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject.scope%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10000,17 +10000,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 108
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject.scope%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdNativeFact.subject.scope%230",
         "identity": "MsdmdNativeFact.subject.scope#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10049,17 +10049,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 136
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest%230",
         "identity": "MsdmdReaderManifest#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.convention%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.convention%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10098,17 +10098,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 141
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.convention%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.convention%230",
         "identity": "MsdmdReaderManifest.convention#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.dependencies%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.dependencies%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10147,17 +10147,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 140
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.dependencies%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.dependencies%230",
         "identity": "MsdmdReaderManifest.dependencies#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.detection%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.detection%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10196,17 +10196,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 145
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.detection%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.detection%230",
         "identity": "MsdmdReaderManifest.detection#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.entry_point%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.entry_point%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10245,17 +10245,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 139
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.entry_point%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.entry_point%230",
         "identity": "MsdmdReaderManifest.entry_point#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.execution_policy%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.execution_policy%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10294,17 +10294,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 148
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.execution_policy%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.execution_policy%230",
         "identity": "MsdmdReaderManifest.execution_policy#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.feature_subset%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.feature_subset%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10343,17 +10343,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 144
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.feature_subset%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.feature_subset%230",
         "identity": "MsdmdReaderManifest.feature_subset#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.known_limitations%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.known_limitations%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10392,17 +10392,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 150
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.known_limitations%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.known_limitations%230",
         "identity": "MsdmdReaderManifest.known_limitations#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.reader_id%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.reader_id%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10441,17 +10441,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 137
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.reader_id%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.reader_id%230",
         "identity": "MsdmdReaderManifest.reader_id#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.scope_attachment%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.scope_attachment%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10490,17 +10490,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 146
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.scope_attachment%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.scope_attachment%230",
         "identity": "MsdmdReaderManifest.scope_attachment#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.specification%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.specification%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10539,17 +10539,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 142
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.specification%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.specification%230",
         "identity": "MsdmdReaderManifest.specification#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.support%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.support%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10588,17 +10588,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 149
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.support%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.support%230",
         "identity": "MsdmdReaderManifest.support#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.supported_versions%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.supported_versions%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10637,17 +10637,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 143
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.supported_versions%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.supported_versions%230",
         "identity": "MsdmdReaderManifest.supported_versions#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.unknown_field_policy%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.unknown_field_policy%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10686,11 +10686,11 @@ export default defineMsdmdCollectionV2({
           "start_line": 147
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.unknown_field_policy%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.unknown_field_policy%230",
         "identity": "MsdmdReaderManifest.unknown_field_policy#0",
         "scope": "symbol"
       }
@@ -10698,7 +10698,7 @@ export default defineMsdmdCollectionV2({
   ],
   [
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.version%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.version%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10737,17 +10737,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 138
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.version%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderManifest.version%230",
         "identity": "MsdmdReaderManifest.version#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10786,17 +10786,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 153
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun%230",
         "identity": "MsdmdReaderRun#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.facts_emitted%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.facts_emitted%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10835,17 +10835,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 159
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.facts_emitted%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.facts_emitted%230",
         "identity": "MsdmdReaderRun.facts_emitted#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.files_matched%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.files_matched%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10884,17 +10884,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 158
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.files_matched%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.files_matched%230",
         "identity": "MsdmdReaderRun.files_matched#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.reader_id%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.reader_id%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10933,17 +10933,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 154
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.reader_id%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.reader_id%230",
         "identity": "MsdmdReaderRun.reader_id#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.reader_version%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.reader_version%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -10982,17 +10982,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 155
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.reader_version%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.reader_version%230",
         "identity": "MsdmdReaderRun.reader_version#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.status%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.status%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11031,17 +11031,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 157
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.status%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.status%230",
         "identity": "MsdmdReaderRun.status#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.support%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.support%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11080,17 +11080,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 156
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.support%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdReaderRun.support%230",
         "identity": "MsdmdReaderRun.support#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11129,17 +11129,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 78
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation%230",
         "identity": "MsdmdSourceLocation#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.end_byte%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.end_byte%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11178,17 +11178,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 80
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.end_byte%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.end_byte%230",
         "identity": "MsdmdSourceLocation.end_byte#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.end_line%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.end_line%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11227,17 +11227,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 80
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.end_line%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.end_line%230",
         "identity": "MsdmdSourceLocation.end_line#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.pointer%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.pointer%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11276,17 +11276,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 79
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.pointer%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.pointer%230",
         "identity": "MsdmdSourceLocation.pointer#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.span%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.span%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11325,17 +11325,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 80
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.span%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.span%230",
         "identity": "MsdmdSourceLocation.span#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.start_byte%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.start_byte%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11374,17 +11374,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 80
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.start_byte%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.start_byte%230",
         "identity": "MsdmdSourceLocation.start_byte#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.start_line%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.start_line%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11423,17 +11423,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 80
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.start_line%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceLocation.start_line%230",
         "identity": "MsdmdSourceLocation.start_line#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11472,17 +11472,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 82
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference%230",
         "identity": "MsdmdSourceReference#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.content_sha256%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.content_sha256%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11521,17 +11521,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 86
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.content_sha256%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.content_sha256%230",
         "identity": "MsdmdSourceReference.content_sha256#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.file%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.file%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11570,17 +11570,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 85
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.file%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.file%230",
         "identity": "MsdmdSourceReference.file#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.location%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.location%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11619,17 +11619,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 87
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.location%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.location%230",
         "identity": "MsdmdSourceReference.location#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.repository%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.repository%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11668,17 +11668,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 83
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.repository%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.repository%230",
         "identity": "MsdmdSourceReference.repository#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.revision%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.revision%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11717,17 +11717,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 84
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.revision%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/MsdmdSourceReference.revision%230",
         "identity": "MsdmdSourceReference.revision#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollection%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollection%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11774,17 +11774,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 254
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollection%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollection%230",
         "identity": "defineMsdmdCollection#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollection%230/fact/documentation/6",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollection%230/fact/documentation/6",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -11819,17 +11819,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 253
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollection%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollection%230",
         "identity": "defineMsdmdCollection#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollectionV2%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollectionV2%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11876,17 +11876,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 259
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollectionV2%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollectionV2%230",
         "identity": "defineMsdmdCollectionV2#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollectionV2%230/fact/documentation/7",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollectionV2%230/fact/documentation/7",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -11921,17 +11921,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 258
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollectionV2%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/defineMsdmdCollectionV2%230",
         "identity": "defineMsdmdCollectionV2#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/mergeMsdmdFactChunks%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/mergeMsdmdFactChunks%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -11978,17 +11978,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 263
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/mergeMsdmdFactChunks%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/mergeMsdmdFactChunks%230",
         "identity": "mergeMsdmdFactChunks#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/mergeMsdmdFactChunks%230/fact/documentation/8",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/mergeMsdmdFactChunks%230/fact/documentation/8",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -12023,17 +12023,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 262
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/msdmd-collection.ts#subject/symbol/mergeMsdmdFactChunks%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/msdmd-collection.ts#subject/symbol/mergeMsdmdFactChunks%230",
         "identity": "mergeMsdmdFactChunks#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/work-graph.json#subject/document/docs%2Fwork-graph.json/fact/structured-document/lines%3A%3F-%3F",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/work-graph.json#subject/document/docs%2Fwork-graph.json/fact/structured-document/lines%3A%3F-%3F",
       "convention": {
         "dialect": "json",
         "namespace": "json.document",
@@ -12077,17 +12077,17 @@ export default defineMsdmdCollectionV2({
           "pointer": ""
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/docs/work-graph.json#subject/document/docs%2Fwork-graph.json",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/docs/work-graph.json#subject/document/docs%2Fwork-graph.json",
         "identity": "docs/work-graph.json",
         "scope": "document"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A1-7/0",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A1-7/0",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12121,17 +12121,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 1
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
         "identity": "src/gnl-bits.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A10-10/3",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A10-10/3",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12165,17 +12165,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 10
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
         "identity": "src/gnl-bits.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A11-11/4",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A11-11/4",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12209,17 +12209,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 11
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
         "identity": "src/gnl-bits.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A12-12/5",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A12-12/5",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12253,17 +12253,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 12
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
         "identity": "src/gnl-bits.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A13-13/6",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A13-13/6",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12297,17 +12297,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 13
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
         "identity": "src/gnl-bits.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A14-14/7",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A14-14/7",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12341,17 +12341,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 14
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
         "identity": "src/gnl-bits.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A15-15/8",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A15-15/8",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12385,17 +12385,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 15
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
         "identity": "src/gnl-bits.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A38-38/9",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A38-38/9",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12429,17 +12429,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 38
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
         "identity": "src/gnl-bits.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A58-61/10",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A58-61/10",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12473,17 +12473,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 58
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
         "identity": "src/gnl-bits.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A78-78/11",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A78-78/11",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12517,17 +12517,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 78
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
         "identity": "src/gnl-bits.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A8-8/1",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A8-8/1",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12561,17 +12561,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 8
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
         "identity": "src/gnl-bits.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A9-9/2",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js/fact/comment/lines%3A9-9/2",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12605,17 +12605,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 9
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/module/src%2Fgnl-bits.js",
         "identity": "src/gnl-bits.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/api%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/api%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12654,17 +12654,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 18
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/api%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/api%230",
         "identity": "api#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/byteArray%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/byteArray%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12718,17 +12718,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 31
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/byteArray%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/byteArray%230",
         "identity": "byteArray#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/decode%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/decode%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12775,17 +12775,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 62
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/decode%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/decode%230",
         "identity": "decode#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/decode%230/fact/documentation/1",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/decode%230/fact/documentation/1",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -12820,17 +12820,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 58
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/decode%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/decode%230",
         "identity": "decode#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/decode.i%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/decode.i%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12869,17 +12869,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 67
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/decode.i%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/decode.i%230",
         "identity": "decode.i#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/decode.payload%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/decode.payload%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12918,17 +12918,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 66
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/decode.payload%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/decode.payload%230",
         "identity": "decode.payload#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/decode.size%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/decode.size%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -12967,17 +12967,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 65
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/decode.size%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/decode.size%230",
         "identity": "decode.size#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13024,17 +13024,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 39
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode%230",
         "identity": "encode#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode%230/fact/documentation/0",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode%230/fact/documentation/0",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -13069,17 +13069,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 38
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode%230",
         "identity": "encode#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode.depth%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode.depth%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13118,17 +13118,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode.depth%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode.depth%230",
         "identity": "encode.depth#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode.i%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode.i%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13167,17 +13167,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 49
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode.i%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode.i%230",
         "identity": "encode.i#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode.left%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode.left%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13216,17 +13216,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 43
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode.left%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode.left%230",
         "identity": "encode.left#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode.payload%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode.payload%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13265,17 +13265,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 46
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode.payload%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode.payload%230",
         "identity": "encode.payload#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode.result%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode.result%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13314,17 +13314,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 47
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode.result%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode.result%230",
         "identity": "encode.result#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode.right%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode.right%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13363,17 +13363,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 44
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/encode.right%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/encode.right%230",
         "identity": "encode.right#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/radius%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/radius%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13420,17 +13420,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 79
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/radius%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/radius%230",
         "identity": "radius#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/radius%230/fact/documentation/2",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/radius%230/fact/documentation/2",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -13465,17 +13465,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 78
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/radius%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/radius%230",
         "identity": "radius#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/unsigned%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/unsigned%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13536,17 +13536,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 24
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl-bits.js#subject/symbol/unsigned%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl-bits.js#subject/symbol/unsigned%230",
         "identity": "unsigned#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A1-7/0",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A1-7/0",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13580,17 +13580,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 1
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A10-10/3",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A10-10/3",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13624,17 +13624,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 10
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A11-11/4",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A11-11/4",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13668,17 +13668,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 11
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A12-12/5",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A12-12/5",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13712,17 +13712,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 12
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A13-13/6",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A13-13/6",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13756,17 +13756,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 13
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A14-14/7",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A14-14/7",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13800,11 +13800,11 @@ export default defineMsdmdCollectionV2({
           "start_line": 14
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
@@ -13812,7 +13812,7 @@ export default defineMsdmdCollectionV2({
   ],
   [
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A15-15/8",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A15-15/8",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13846,17 +13846,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 15
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A159-164/13",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A159-164/13",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13890,17 +13890,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 159
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A41-41/9",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A41-41/9",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13934,17 +13934,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 41
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A70-70/10",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A70-70/10",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -13978,17 +13978,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 70
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A77-77/11",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A77-77/11",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14022,17 +14022,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 77
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A8-8/1",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A8-8/1",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14066,17 +14066,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 8
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A9-9/2",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A9-9/2",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14110,17 +14110,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 9
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A95-95/12",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js/fact/comment/lines%3A95-95/12",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14154,17 +14154,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 95
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/module/src%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/module/src%2Fgnl.js",
         "identity": "src/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/api%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/api%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14203,17 +14203,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 20
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/api%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/api%230",
         "identity": "api#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/bits%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/bits%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14252,17 +14252,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 19
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/bits%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/bits%230",
         "identity": "bits#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/commonJS%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/commonJS%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14301,17 +14301,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 18
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/commonJS%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/commonJS%230",
         "identity": "commonJS#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14358,17 +14358,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 96
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode%230",
         "identity": "decode#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode%230/fact/documentation/3",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode%230/fact/documentation/3",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -14403,17 +14403,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 95
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode%230",
         "identity": "decode#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.envelope%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.envelope%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14452,17 +14452,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 97
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.envelope%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.envelope%230",
         "identity": "decode.envelope#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.glyphs%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.glyphs%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14501,17 +14501,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 101
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.glyphs%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.glyphs%230",
         "identity": "decode.glyphs#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.i%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.i%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14550,17 +14550,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 107
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.i%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.i%230",
         "identity": "decode.i#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.payload%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.payload%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14599,17 +14599,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 97
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.payload%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.payload%230",
         "identity": "decode.payload#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.references%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.references%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14648,17 +14648,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 105
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.references%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.references%230",
         "identity": "decode.references#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.result%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.result%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14697,17 +14697,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 98
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.result%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.result%230",
         "identity": "decode.result#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.start%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.start%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14746,17 +14746,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 106
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decode.start%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decode.start%230",
         "identity": "decode.start#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decoder%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decoder%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14795,17 +14795,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 27
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/decoder%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/decoder%230",
         "identity": "decoder#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14859,17 +14859,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 119
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition%230",
         "identity": "definition#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.expectedLeft%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.expectedLeft%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14908,17 +14908,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 148
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.expectedLeft%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.expectedLeft%230",
         "identity": "definition.expectedLeft#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.expectedRight%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.expectedRight%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -14957,17 +14957,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 148
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.expectedRight%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.expectedRight%230",
         "identity": "definition.expectedRight#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.glyphs%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.glyphs%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15006,17 +15006,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 137
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.glyphs%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.glyphs%230",
         "identity": "definition.glyphs#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.interior%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.interior%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15055,17 +15055,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 152
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.interior%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.interior%230",
         "identity": "definition.interior#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.leading%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.leading%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15104,17 +15104,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 144
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.leading%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.leading%230",
         "identity": "definition.leading#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.result%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.result%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15153,17 +15153,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 125
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.result%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.result%230",
         "identity": "definition.result#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.side%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.side%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15202,17 +15202,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 120
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.side%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.side%230",
         "identity": "definition.side#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.trailing%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.trailing%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15251,17 +15251,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 144
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/definition.trailing%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/definition.trailing%230",
         "identity": "definition.trailing#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeLiteral%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeLiteral%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15308,17 +15308,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 71
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeLiteral%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeLiteral%230",
         "identity": "encodeLiteral#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeLiteral%230/fact/documentation/1",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeLiteral%230/fact/documentation/1",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -15353,17 +15353,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 70
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeLiteral%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeLiteral%230",
         "identity": "encodeLiteral#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeReferences%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeReferences%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15410,17 +15410,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 78
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeReferences%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeReferences%230",
         "identity": "encodeReferences#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeReferences%230/fact/documentation/2",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeReferences%230/fact/documentation/2",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -15455,17 +15455,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 77
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeReferences%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeReferences%230",
         "identity": "encodeReferences#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeReferences.names%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeReferences.names%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15504,17 +15504,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 83
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeReferences.names%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeReferences.names%230",
         "identity": "encodeReferences.names#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeReferences.offset%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeReferences.offset%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15553,17 +15553,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 87
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeReferences.offset%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeReferences.offset%230",
         "identity": "encodeReferences.offset#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeReferences.payload%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeReferences.payload%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15602,17 +15602,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 85
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeReferences.payload%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeReferences.payload%230",
         "identity": "encodeReferences.payload#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeReferences.size%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeReferences.size%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15651,17 +15651,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 84
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encodeReferences.size%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encodeReferences.size%230",
         "identity": "encodeReferences.size#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encoder%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encoder%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15700,17 +15700,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 26
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/encoder%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/encoder%230",
         "identity": "encoder#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/filename%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/filename%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15757,17 +15757,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 42
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/filename%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/filename%230",
         "identity": "filename#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/filename%230/fact/documentation/0",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/filename%230/fact/documentation/0",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -15802,17 +15802,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 41
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/filename%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/filename%230",
         "identity": "filename#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/inputRecord%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/inputRecord%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15859,17 +15859,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 58
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/inputRecord%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/inputRecord%230",
         "identity": "inputRecord#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/own%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/own%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15908,17 +15908,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 28
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/own%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/own%230",
         "identity": "own#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/reference%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/reference%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -15965,17 +15965,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 50
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/reference%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/reference%230",
         "identity": "reference#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve%230/fact/comment/lines%3A185-185/14",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve%230/fact/comment/lines%3A185-185/14",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16009,17 +16009,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 185
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve%230",
         "identity": "resolve#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve%230/fact/comment/lines%3A186-186/15",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve%230/fact/comment/lines%3A186-186/15",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16053,17 +16053,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 186
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve%230",
         "identity": "resolve#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16117,17 +16117,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 165
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve%230",
         "identity": "resolve#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve%230/fact/documentation/4",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve%230/fact/documentation/4",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -16162,17 +16162,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 159
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve%230",
         "identity": "resolve#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.child%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.child%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16211,17 +16211,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 193
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.child%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.child%230",
         "identity": "resolve.child#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.child%231/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.child%231/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16260,17 +16260,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 206
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.child%231",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.child%231",
         "identity": "resolve.child#1",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.current%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.current%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16309,17 +16309,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 183
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.current%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.current%230",
         "identity": "resolve.current#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.definitions%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.definitions%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16358,17 +16358,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 168
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.definitions%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.definitions%230",
         "identity": "resolve.definitions#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.edges%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.edges%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16407,17 +16407,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 168
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.edges%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.edges%230",
         "identity": "resolve.edges#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.enter%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.enter%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16464,17 +16464,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 170
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.enter%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.enter%230",
         "identity": "resolve.enter#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.enter.bytes%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.enter.bytes%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16513,17 +16513,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 171
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.enter.bytes%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.enter.bytes%230",
         "identity": "resolve.enter.bytes#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.enter.error%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.enter.error%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16562,17 +16562,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 173
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.enter.error%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.enter.error%230",
         "identity": "resolve.enter.error#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.expected%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.expected%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16611,17 +16611,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 191
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.expected%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.expected%230",
         "identity": "resolve.expected#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.frame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.frame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16660,17 +16660,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 183
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.frame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.frame%230",
         "identity": "resolve.frame#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.index%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.index%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16709,17 +16709,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 206
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.index%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.index%230",
         "identity": "resolve.index#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.spelling%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.spelling%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16758,17 +16758,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 192
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.spelling%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.spelling%230",
         "identity": "resolve.spelling#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.spellings%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.spellings%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16807,17 +16807,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 168
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.spellings%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.spellings%230",
         "identity": "resolve.spellings#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.stack%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.stack%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16856,17 +16856,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 181
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.stack%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.stack%230",
         "identity": "resolve.stack#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.states%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.states%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16905,17 +16905,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 168
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/resolve.states%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/resolve.states%230",
         "identity": "resolve.states#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/scalarText%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/scalarText%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -16969,11 +16969,11 @@ export default defineMsdmdCollectionV2({
           "start_line": 30
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/scalarText%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/scalarText%230",
         "identity": "scalarText#0",
         "scope": "symbol"
       }
@@ -16981,7 +16981,7 @@ export default defineMsdmdCollectionV2({
   ],
   [
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/scalarText.glyph%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/scalarText.glyph%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17020,17 +17020,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 32
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/scalarText.glyph%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/scalarText.glyph%230",
         "identity": "scalarText.glyph#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/scalarText.point%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/scalarText.point%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17069,17 +17069,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 33
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/scalarText.point%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/scalarText.point%230",
         "identity": "scalarText.point#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/utf8%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/utf8%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17133,17 +17133,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 65
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/utf8%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/utf8%230",
         "identity": "utf8#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/utf8._%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/utf8._%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17182,17 +17182,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 67
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/gnl.js#subject/symbol/utf8._%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/gnl.js#subject/symbol/utf8._%230",
         "identity": "utf8._#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A1-8/0",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A1-8/0",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17226,17 +17226,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 1
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A10-10/2",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A10-10/2",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17270,17 +17270,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 10
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A109-109/12",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A109-109/12",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17314,17 +17314,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 109
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A11-11/3",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A11-11/3",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17358,17 +17358,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 11
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A12-12/4",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A12-12/4",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17402,17 +17402,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 12
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A13-13/5",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A13-13/5",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17446,17 +17446,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 13
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A14-14/6",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A14-14/6",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17490,17 +17490,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 14
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A15-15/7",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A15-15/7",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17534,17 +17534,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 15
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A16-16/8",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A16-16/8",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17578,17 +17578,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 16
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A17-17/9",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A17-17/9",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17622,17 +17622,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 17
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A173-173/13",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A173-173/13",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17666,17 +17666,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 173
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A176-176/14",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A176-176/14",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17710,17 +17710,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 176
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A18-18/10",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A18-18/10",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17754,17 +17754,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 18
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A187-191/15",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A187-191/15",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17798,17 +17798,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 187
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A229-229/19",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A229-229/19",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17842,17 +17842,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 229
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A80-80/11",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A80-80/11",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17886,17 +17886,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 80
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A9-9/1",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js/fact/comment/lines%3A9-9/1",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17930,17 +17930,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 9
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/module/src%2Fmodel.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/module/src%2Fmodel.js",
         "identity": "src/model.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/CIRCLES%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/CIRCLES%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -17979,17 +17979,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 26
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/CIRCLES%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/CIRCLES%230",
         "identity": "CIRCLES#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/FOLD_SCALE%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/FOLD_SCALE%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18028,17 +18028,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 41
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/FOLD_SCALE%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/FOLD_SCALE%230",
         "identity": "FOLD_SCALE#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/IDS%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/IDS%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18077,17 +18077,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 33
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/IDS%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/IDS%230",
         "identity": "IDS#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/LIMITS%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/LIMITS%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18126,17 +18126,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 40
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/LIMITS%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/LIMITS%230",
         "identity": "LIMITS#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/addDefinition%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/addDefinition%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18204,17 +18204,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 132
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/addDefinition%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/addDefinition%230",
         "identity": "addDefinition#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/addDefinition.counter%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/addDefinition.counter%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18253,17 +18253,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 137
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/addDefinition.counter%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/addDefinition.counter%230",
         "identity": "addDefinition.counter#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/addDefinition.definitionId%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/addDefinition.definitionId%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18302,17 +18302,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 137
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/addDefinition.definitionId%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/addDefinition.definitionId%230",
         "identity": "addDefinition.definitionId#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/addDefinition.frame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/addDefinition.frame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18351,17 +18351,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 133
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/addDefinition.frame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/addDefinition.frame%230",
         "identity": "addDefinition.frame#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/angleAt%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/angleAt%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18400,17 +18400,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 153
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/angleAt%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/angleAt%230",
         "identity": "angleAt#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/api%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/api%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18449,17 +18449,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 21
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/api%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/api%230",
         "identity": "api#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/ascii%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/ascii%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18498,17 +18498,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 34
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/ascii%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/ascii%230",
         "identity": "ascii#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/circleId%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/circleId%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18555,17 +18555,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 62
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/circleId%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/circleId%230",
         "identity": "circleId#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18619,17 +18619,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 177
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow%230",
         "identity": "contextWindow#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow%230/fact/documentation/3",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow%230/fact/documentation/3",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -18664,17 +18664,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 176
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow%230",
         "identity": "contextWindow#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow.end%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow.end%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18713,17 +18713,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 181
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow.end%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow.end%230",
         "identity": "contextWindow.end#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow.frame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow.frame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18762,17 +18762,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 178
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow.frame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow.frame%230",
         "identity": "contextWindow.frame#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow.glyphs%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow.glyphs%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18811,17 +18811,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 178
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow.glyphs%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow.glyphs%230",
         "identity": "contextWindow.glyphs#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow.start%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow.start%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18860,17 +18860,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 180
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow.start%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow.start%230",
         "identity": "contextWindow.start#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow.total%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow.total%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18909,17 +18909,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 178
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow.total%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow.total%230",
         "identity": "contextWindow.total#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow.width%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow.width%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -18958,17 +18958,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 179
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/contextWindow.width%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/contextWindow.width%230",
         "identity": "contextWindow.width#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/cpLength%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/cpLength%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19007,17 +19007,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 44
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/cpLength%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/cpLength%230",
         "identity": "cpLength#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/create%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/create%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19064,17 +19064,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 81
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/create%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/create%230",
         "identity": "create#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/create%230/fact/documentation/0",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/create%230/fact/documentation/0",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -19109,17 +19109,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 80
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/create%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/create%230",
         "identity": "create#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/create.frames%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/create.frames%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19158,17 +19158,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 83
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/create.frames%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/create.frames%230",
         "identity": "create.frames#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/exportWorkspace%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/exportWorkspace%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19215,17 +19215,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 295
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/exportWorkspace%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/exportWorkspace%230",
         "identity": "exportWorkspace#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/fail%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/fail%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19264,17 +19264,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 43
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/fail%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/fail%230",
         "identity": "fail#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/finite%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/finite%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19342,17 +19342,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 58
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/finite%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/finite%230",
         "identity": "finite#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/frameId%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/frameId%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19399,17 +19399,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 66
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/frameId%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/frameId%230",
         "identity": "frameId#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/freshFrame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/freshFrame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19477,17 +19477,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 74
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/freshFrame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/freshFrame%230",
         "identity": "freshFrame#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/freshFrame.circles%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/freshFrame.circles%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19526,17 +19526,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 75
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/freshFrame.circles%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/freshFrame.circles%230",
         "identity": "freshFrame.circles#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry%230/fact/comment/lines%3A199-199/16",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry%230/fact/comment/lines%3A199-199/16",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19570,17 +19570,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 199
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry%230",
         "identity": "geometry#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry%230/fact/comment/lines%3A210-210/17",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry%230/fact/comment/lines%3A210-210/17",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19614,17 +19614,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 210
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry%230",
         "identity": "geometry#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry%230/fact/comment/lines%3A211-211/18",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry%230/fact/comment/lines%3A211-211/18",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19658,17 +19658,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 211
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry%230",
         "identity": "geometry#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19729,17 +19729,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 192
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry%230",
         "identity": "geometry#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry%230/fact/documentation/4",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry%230/fact/documentation/4",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -19774,17 +19774,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 187
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry%230",
         "identity": "geometry#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.attachments%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.attachments%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19823,17 +19823,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 218
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.attachments%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.attachments%230",
         "identity": "geometry.attachments#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.carriers%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.carriers%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19872,17 +19872,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 194
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.carriers%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.carriers%230",
         "identity": "geometry.carriers#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.content%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.content%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19921,17 +19921,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 194
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.content%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.content%230",
         "identity": "geometry.content#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.interiors%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.interiors%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -19970,17 +19970,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 194
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.interiors%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.interiors%230",
         "identity": "geometry.interiors#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.links%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.links%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20019,17 +20019,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 194
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.links%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.links%230",
         "identity": "geometry.links#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.local%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.local%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20068,17 +20068,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 214
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.local%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.local%230",
         "identity": "geometry.local#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.position%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.position%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20117,17 +20117,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 208
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.position%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.position%230",
         "identity": "geometry.position#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.source%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.source%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20166,11 +20166,11 @@ export default defineMsdmdCollectionV2({
           "start_line": 194
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.source%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.source%230",
         "identity": "geometry.source#0",
         "scope": "symbol"
       }
@@ -20178,7 +20178,7 @@ export default defineMsdmdCollectionV2({
   ],
   [
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.termPoints%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.termPoints%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20217,17 +20217,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 212
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.termPoints%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.termPoints%230",
         "identity": "geometry.termPoints#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.textPoints%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.textPoints%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20266,17 +20266,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 213
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.textPoints%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.textPoints%230",
         "identity": "geometry.textPoints#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.window%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.window%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20315,17 +20315,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 195
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/geometry.window%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/geometry.window%230",
         "identity": "geometry.window#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/getCircle%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/getCircle%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20386,17 +20386,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 93
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/getCircle%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/getCircle%230",
         "identity": "getCircle#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/getCircle.frame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/getCircle.frame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20435,17 +20435,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 95
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/getCircle.frame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/getCircle.frame%230",
         "identity": "getCircle.frame#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/getFrame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/getFrame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20499,17 +20499,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 87
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/getFrame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/getFrame%230",
         "identity": "getFrame#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace%230/fact/comment/lines%3A310-310/20",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace%230/fact/comment/lines%3A310-310/20",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20543,17 +20543,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 310
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace%230",
         "identity": "importWorkspace#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20600,17 +20600,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 299
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace%230",
         "identity": "importWorkspace#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace._%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace._%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20649,17 +20649,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 308
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace._%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace._%230",
         "identity": "importWorkspace._#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.frame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.frame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20698,17 +20698,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 313
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.frame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.frame%230",
         "identity": "importWorkspace.frame#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.frames%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.frames%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20747,17 +20747,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 311
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.frames%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.frames%230",
         "identity": "importWorkspace.frames#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.glyph%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.glyph%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20796,17 +20796,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 302
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.glyph%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.glyph%230",
         "identity": "importWorkspace.glyph#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.old%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.old%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20845,17 +20845,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 313
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.old%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.old%230",
         "identity": "importWorkspace.old#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.point%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.point%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20894,17 +20894,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 303
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.point%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.point%230",
         "identity": "importWorkspace.point#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.raw%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.raw%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20943,17 +20943,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 307
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.raw%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.raw%230",
         "identity": "importWorkspace.raw#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.utf8Bytes%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.utf8Bytes%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -20992,17 +20992,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 301
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/importWorkspace.utf8Bytes%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/importWorkspace.utf8Bytes%230",
         "identity": "importWorkspace.utf8Bytes#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/inspectText%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/inspectText%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21056,17 +21056,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 174
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/inspectText%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/inspectText%230",
         "identity": "inspectText#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/inspectText%230/fact/documentation/2",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/inspectText%230/fact/documentation/2",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -21101,17 +21101,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 173
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/inspectText%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/inspectText%230",
         "identity": "inspectText#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/inventories%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/inventories%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21150,17 +21150,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 35
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/inventories%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/inventories%230",
         "identity": "inventories#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/keys%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/keys%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21221,17 +21221,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 47
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/keys%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/keys%230",
         "identity": "keys#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/keys.actual%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/keys.actual%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21270,17 +21270,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 49
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/keys.actual%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/keys.actual%230",
         "identity": "keys.actual#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/kind%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/kind%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21327,17 +21327,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 143
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/kind%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/kind%230",
         "identity": "kind#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/nest%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/nest%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21412,17 +21412,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 110
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/nest%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/nest%230",
         "identity": "nest#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/nest%230/fact/documentation/1",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/nest%230/fact/documentation/1",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -21457,17 +21457,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 109
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/nest%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/nest%230",
         "identity": "nest#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/nest.child%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/nest.child%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21506,17 +21506,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 118
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/nest.child%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/nest.child%230",
         "identity": "nest.child#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/nest.counter%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/nest.counter%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21555,17 +21555,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 115
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/nest.counter%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/nest.counter%230",
         "identity": "nest.counter#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/nest.id%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/nest.id%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21604,17 +21604,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 115
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/nest.id%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/nest.id%230",
         "identity": "nest.id#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/nextNumber%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/nextNumber%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21661,17 +21661,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 70
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/nextNumber%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/nextNumber%230",
         "identity": "nextNumber#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21725,17 +21725,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 158
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences%230",
         "identity": "occurrences#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.bearing%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.bearing%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21774,17 +21774,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 162
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.bearing%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.bearing%230",
         "identity": "occurrences.bearing#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.found%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.found%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21823,17 +21823,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 164
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.found%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.found%230",
         "identity": "occurrences.found#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.inventory%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.inventory%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21872,17 +21872,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 162
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.inventory%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.inventory%230",
         "identity": "occurrences.inventory#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.key%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.key%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21921,17 +21921,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 163
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.key%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.key%230",
         "identity": "occurrences.key#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.normalized%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.normalized%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -21970,17 +21970,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 161
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.normalized%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.normalized%230",
         "identity": "occurrences.normalized#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.occurrence%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.occurrence%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22019,17 +22019,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 168
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.occurrence%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.occurrence%230",
         "identity": "occurrences.occurrence#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.offset%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.offset%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22068,17 +22068,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 159
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.offset%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.offset%230",
         "identity": "occurrences.offset#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.position%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.position%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22117,17 +22117,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 167
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/occurrences.position%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/occurrences.position%230",
         "identity": "occurrences.position#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/own%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/own%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22166,17 +22166,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 42
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/own%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/own%230",
         "identity": "own#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/pointAt%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/pointAt%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22237,17 +22237,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 154
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/pointAt%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/pointAt%230",
         "identity": "pointAt#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/pointAt.angle%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/pointAt.angle%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22286,17 +22286,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 155
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/pointAt.angle%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/pointAt.angle%230",
         "identity": "pointAt.angle#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/record%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/record%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22335,17 +22335,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/record%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/record%230",
         "identity": "record#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/sequence%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/sequence%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22399,17 +22399,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 184
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/sequence%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/sequence%230",
         "identity": "sequence#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/setContext%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/setContext%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22470,17 +22470,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 124
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/setContext%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/setContext%230",
         "identity": "setContext#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/setContext.center%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/setContext.center%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22519,17 +22519,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 127
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/setContext.center%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/setContext.center%230",
         "identity": "setContext.center#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/setContext.frame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/setContext.frame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22568,17 +22568,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 125
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/setContext.frame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/setContext.frame%230",
         "identity": "setContext.frame#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/setContext.scale%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/setContext.scale%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22617,17 +22617,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 128
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/setContext.scale%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/setContext.scale%230",
         "identity": "setContext.scale#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/setText%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/setText%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22688,17 +22688,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 98
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/setText%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/setText%230",
         "identity": "setText#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/setText.frame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/setText.frame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22737,17 +22737,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 99
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/setText.frame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/setText.frame%230",
         "identity": "setText.frame#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/textValue%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/textValue%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22815,17 +22815,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 52
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/textValue%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/textValue%230",
         "identity": "textValue#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/toggleCircle%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/toggleCircle%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22886,17 +22886,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 104
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/toggleCircle%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/toggleCircle%230",
         "identity": "toggleCircle#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -22943,17 +22943,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 230
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate%230",
         "identity": "validate#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate%230/fact/documentation/5",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate%230/fact/documentation/5",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.documentation-comment",
@@ -22988,17 +22988,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 229
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "declared",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate%230",
         "identity": "validate#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.circle%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.circle%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23037,17 +23037,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 266
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.circle%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.circle%230",
         "identity": "validate.circle#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.definitions%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.definitions%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23086,17 +23086,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 240
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.definitions%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.definitions%230",
         "identity": "validate.definitions#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.edge%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.edge%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23135,17 +23135,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 280
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.edge%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.edge%230",
         "identity": "validate.edge#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.frame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.frame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23184,17 +23184,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 244
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.frame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.frame%230",
         "identity": "validate.frame#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.highestId%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.highestId%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23233,17 +23233,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 239
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.highestId%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.highestId%230",
         "identity": "validate.highestId#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.incoming%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.incoming%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23282,17 +23282,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 240
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.incoming%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.incoming%230",
         "identity": "validate.incoming#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.names%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.names%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23331,17 +23331,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 235
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.names%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.names%230",
         "identity": "validate.names#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.parent%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.parent%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23380,17 +23380,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 280
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.parent%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.parent%230",
         "identity": "validate.parent#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.unique%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.unique%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23429,17 +23429,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 268
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.unique%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.unique%230",
         "identity": "validate.unique#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.visit%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.visit%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23493,17 +23493,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 285
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.visit%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.visit%230",
         "identity": "validate.visit#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.visit.path%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.visit.path%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23542,17 +23542,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 288
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.visit.path%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.visit.path%230",
         "identity": "validate.visit.path#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.visited%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.visited%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23591,11 +23591,11 @@ export default defineMsdmdCollectionV2({
           "start_line": 284
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/src/model.js#subject/symbol/validate.visited%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/src/model.js#subject/symbol/validate.visited%230",
         "identity": "validate.visited#0",
         "scope": "symbol"
       }
@@ -23603,7 +23603,7 @@ export default defineMsdmdCollectionV2({
   ],
   [
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/module/tools%2Fgnl.js/fact/comment/lines%3A3-3/0",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/module/tools%2Fgnl.js/fact/comment/lines%3A3-3/0",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23630,24 +23630,24 @@ export default defineMsdmdCollectionV2({
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 3,
           "start_line": 3
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/module/tools%2Fgnl.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/module/tools%2Fgnl.js",
         "identity": "tools/gnl.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/Bits%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/Bits%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23679,24 +23679,24 @@ export default defineMsdmdCollectionV2({
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 7,
           "start_line": 7
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/Bits%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/Bits%230",
         "identity": "Bits#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/G%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/G%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23728,24 +23728,24 @@ export default defineMsdmdCollectionV2({
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 6,
           "start_line": 6
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/G%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/G%230",
         "identity": "G#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/build%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/build%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23764,7 +23764,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 63,
+          "end_line": 66,
           "exported": false,
           "identity": "build#0",
           "kind": "FunctionDeclaration",
@@ -23780,29 +23780,29 @@ export default defineMsdmdCollectionV2({
           ],
           "qualified_name": "build",
           "returns": null,
-          "start_line": 52
+          "start_line": 55
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 63,
-          "start_line": 52
+          "end_line": 66,
+          "start_line": 55
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/build%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/build%230",
         "identity": "build#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/build.existing%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/build.existing%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23821,7 +23821,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 53,
+          "end_line": 56,
           "exported": false,
           "identity": "build.existing#0",
           "kind": "VariableDeclaration",
@@ -23829,29 +23829,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "build.existing",
           "returns": null,
-          "start_line": 53
+          "start_line": 56
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 53,
-          "start_line": 53
+          "end_line": 56,
+          "start_line": 56
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/build.existing%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/build.existing%230",
         "identity": "build.existing#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/build.location%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/build.location%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23870,7 +23870,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 55,
+          "end_line": 58,
           "exported": false,
           "identity": "build.location#0",
           "kind": "VariableDeclaration",
@@ -23878,29 +23878,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "build.location",
           "returns": null,
-          "start_line": 55
+          "start_line": 58
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 55,
-          "start_line": 55
+          "end_line": 58,
+          "start_line": 58
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/build.location%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/build.location%230",
         "identity": "build.location#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/build.pending%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/build.pending%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23919,7 +23919,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 53,
+          "end_line": 56,
           "exported": false,
           "identity": "build.pending#0",
           "kind": "VariableDeclaration",
@@ -23927,29 +23927,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "build.pending",
           "returns": null,
-          "start_line": 53
+          "start_line": 56
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 53,
-          "start_line": 53
+          "end_line": 56,
+          "start_line": 56
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/build.pending%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/build.pending%230",
         "identity": "build.pending#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/build.records%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/build.records%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -23968,7 +23968,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 53,
+          "end_line": 56,
           "exported": false,
           "identity": "build.records#0",
           "kind": "VariableDeclaration",
@@ -23976,29 +23976,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "build.records",
           "returns": null,
-          "start_line": 53
+          "start_line": 56
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 53,
-          "start_line": 53
+          "end_line": 56,
+          "start_line": 56
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/build.records%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/build.records%230",
         "identity": "build.records#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/build.result%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/build.result%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24017,7 +24017,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 61,
+          "end_line": 64,
           "exported": false,
           "identity": "build.result#0",
           "kind": "VariableDeclaration",
@@ -24025,29 +24025,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "build.result",
           "returns": null,
-          "start_line": 61
+          "start_line": 64
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 61,
-          "start_line": 61
+          "end_line": 64,
+          "start_line": 64
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/build.result%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/build.result%230",
         "identity": "build.result#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24066,7 +24066,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 71,
+          "end_line": 74,
           "exported": false,
           "identity": "check#0",
           "kind": "FunctionDeclaration",
@@ -24082,29 +24082,29 @@ export default defineMsdmdCollectionV2({
           ],
           "qualified_name": "check",
           "returns": null,
-          "start_line": 64
+          "start_line": 67
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 71,
-          "start_line": 64
+          "end_line": 74,
+          "start_line": 67
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check%230",
         "identity": "check#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check.byteCount%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check.byteCount%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24123,7 +24123,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 68,
+          "end_line": 71,
           "exported": false,
           "identity": "check.byteCount#0",
           "kind": "VariableDeclaration",
@@ -24131,29 +24131,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "check.byteCount",
           "returns": null,
-          "start_line": 68
+          "start_line": 71
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 68,
-          "start_line": 68
+          "end_line": 71,
+          "start_line": 71
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check.byteCount%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check.byteCount%230",
         "identity": "check.byteCount#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check.bytes%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check.bytes%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24172,7 +24172,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 69,
+          "end_line": 72,
           "exported": false,
           "identity": "check.bytes#0",
           "kind": "VariableDeclaration",
@@ -24180,29 +24180,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "check.bytes",
           "returns": null,
-          "start_line": 69
+          "start_line": 72
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 69,
-          "start_line": 69
+          "end_line": 72,
+          "start_line": 72
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check.bytes%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check.bytes%230",
         "identity": "check.bytes#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check.expected%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check.expected%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24221,7 +24221,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 65,
+          "end_line": 68,
           "exported": false,
           "identity": "check.expected#0",
           "kind": "VariableDeclaration",
@@ -24229,29 +24229,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "check.expected",
           "returns": null,
-          "start_line": 65
+          "start_line": 68
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 65,
-          "start_line": 65
+          "end_line": 68,
+          "start_line": 68
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check.expected%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check.expected%230",
         "identity": "check.expected#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check.file%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check.file%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24270,7 +24270,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 69,
+          "end_line": 72,
           "exported": false,
           "identity": "check.file#0",
           "kind": "VariableDeclaration",
@@ -24278,29 +24278,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "check.file",
           "returns": null,
-          "start_line": 69
+          "start_line": 72
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 69,
-          "start_line": 69
+          "end_line": 72,
+          "start_line": 72
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check.file%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check.file%230",
         "identity": "check.file#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check.files%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check.files%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24319,7 +24319,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 67,
+          "end_line": 70,
           "exported": false,
           "identity": "check.files#0",
           "kind": "VariableDeclaration",
@@ -24327,29 +24327,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "check.files",
           "returns": null,
-          "start_line": 67
+          "start_line": 70
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 67,
-          "start_line": 67
+          "end_line": 70,
+          "start_line": 70
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check.files%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check.files%230",
         "identity": "check.files#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check.load%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check.load%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24368,7 +24368,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 65,
+          "end_line": 68,
           "exported": false,
           "identity": "check.load#0",
           "kind": "VariableDeclaration",
@@ -24376,29 +24376,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "check.load",
           "returns": null,
-          "start_line": 65
+          "start_line": 68
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 65,
-          "start_line": 65
+          "end_line": 68,
+          "start_line": 68
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/check.load%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/check.load%230",
         "identity": "check.load#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/defaultDirectory%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/defaultDirectory%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24430,24 +24430,24 @@ export default defineMsdmdCollectionV2({
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 8,
           "start_line": 8
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/defaultDirectory%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/defaultDirectory%230",
         "identity": "defaultDirectory#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/error%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/error%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24466,7 +24466,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 96,
+          "end_line": 99,
           "exported": false,
           "identity": "error#0",
           "kind": "VariableDeclaration",
@@ -24474,29 +24474,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "error",
           "returns": null,
-          "start_line": 96
+          "start_line": 99
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 96,
-          "start_line": 96
+          "end_line": 99,
+          "start_line": 99
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/error%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/error%230",
         "identity": "error#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/fs%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/fs%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24528,24 +24528,24 @@ export default defineMsdmdCollectionV2({
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 4,
           "start_line": 4
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/fs%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/fs%230",
         "identity": "fs#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24564,7 +24564,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 85,
+          "end_line": 88,
           "exported": false,
           "identity": "inspect#0",
           "kind": "FunctionDeclaration",
@@ -24580,29 +24580,29 @@ export default defineMsdmdCollectionV2({
           ],
           "qualified_name": "inspect",
           "returns": null,
-          "start_line": 72
+          "start_line": 75
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 85,
-          "start_line": 72
+          "end_line": 88,
+          "start_line": 75
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect%230",
         "identity": "inspect#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect.bytes%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect.bytes%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24621,7 +24621,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 75,
+          "end_line": 78,
           "exported": false,
           "identity": "inspect.bytes#0",
           "kind": "VariableDeclaration",
@@ -24629,29 +24629,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "inspect.bytes",
           "returns": null,
-          "start_line": 75
+          "start_line": 78
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 75,
-          "start_line": 75
+          "end_line": 78,
+          "start_line": 78
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect.bytes%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect.bytes%230",
         "identity": "inspect.bytes#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect.directory%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect.directory%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24670,7 +24670,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 73,
+          "end_line": 76,
           "exported": false,
           "identity": "inspect.directory#0",
           "kind": "VariableDeclaration",
@@ -24678,29 +24678,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "inspect.directory",
           "returns": null,
-          "start_line": 73
+          "start_line": 76
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 73,
-          "start_line": 73
+          "end_line": 76,
+          "start_line": 76
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect.directory%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect.directory%230",
         "identity": "inspect.directory#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect.file%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect.file%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24719,7 +24719,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 73,
+          "end_line": 76,
           "exported": false,
           "identity": "inspect.file#0",
           "kind": "VariableDeclaration",
@@ -24727,29 +24727,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "inspect.file",
           "returns": null,
-          "start_line": 73
+          "start_line": 76
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 73,
-          "start_line": 73
+          "end_line": 76,
+          "start_line": 76
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect.file%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect.file%230",
         "identity": "inspect.file#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect.graph%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect.graph%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24768,7 +24768,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 76,
+          "end_line": 79,
           "exported": false,
           "identity": "inspect.graph#0",
           "kind": "VariableDeclaration",
@@ -24776,29 +24776,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "inspect.graph",
           "returns": null,
-          "start_line": 76
+          "start_line": 79
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 76,
-          "start_line": 76
+          "end_line": 79,
+          "start_line": 79
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect.graph%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect.graph%230",
         "identity": "inspect.graph#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect.load%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect.load%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24817,7 +24817,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 75,
+          "end_line": 78,
           "exported": false,
           "identity": "inspect.load#0",
           "kind": "VariableDeclaration",
@@ -24825,29 +24825,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "inspect.load",
           "returns": null,
-          "start_line": 75
+          "start_line": 78
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 75,
-          "start_line": 75
+          "end_line": 78,
+          "start_line": 78
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect.load%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect.load%230",
         "identity": "inspect.load#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect.record%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect.record%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24866,7 +24866,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 76,
+          "end_line": 79,
           "exported": false,
           "identity": "inspect.record#0",
           "kind": "VariableDeclaration",
@@ -24874,29 +24874,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "inspect.record",
           "returns": null,
-          "start_line": 76
+          "start_line": 79
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 76,
-          "start_line": 76
+          "end_line": 79,
+          "start_line": 79
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/inspect.record%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/inspect.record%230",
         "identity": "inspect.record#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/loadFrom%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/loadFrom%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24915,7 +24915,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 23,
+          "end_line": 26,
           "exported": false,
           "identity": "loadFrom#0",
           "kind": "FunctionDeclaration",
@@ -24936,24 +24936,73 @@ export default defineMsdmdCollectionV2({
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 23,
+          "end_line": 26,
           "start_line": 15
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/loadFrom%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/loadFrom%230",
         "identity": "loadFrom#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/loadFrom.location%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/loadFrom.descriptor%230/fact/declaration",
+      "convention": {
+        "dialect": "typescript-compiler-jsdoc",
+        "namespace": "typescript.source-metadata",
+        "version": "5.8.3"
+      },
+      "extraction": {
+        "configuration_sha256": "5083f18dba5c3d9c8876867a49b7340a54c4e12aa2f6f757868b9b5c1fe4328e",
+        "implementation_sha256": "715764e2dd9656898c01284c2884abb283d270a0a8c65a4f08c71b74c5830ca6",
+        "reader_id": "typescript-compiler",
+        "reader_version": "2.0.0",
+        "support": "implemented-and-tested"
+      },
+      "kind": "symbol-declaration",
+      "native": {
+        "id": "loadFrom.descriptor",
+        "value": {
+          "anonymous": false,
+          "decorators": [],
+          "end_line": 20,
+          "exported": false,
+          "identity": "loadFrom.descriptor#0",
+          "kind": "VariableDeclaration",
+          "name": "descriptor",
+          "parameters": [],
+          "qualified_name": "loadFrom.descriptor",
+          "returns": null,
+          "start_line": 20
+        }
+      },
+      "origin": "native",
+      "source": {
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
+        "file": "tools/gnl.js",
+        "location": {
+          "end_line": 20,
+          "start_line": 20
+        },
+        "repository": "The-Interdependency/hyperspace-construct",
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
+      },
+      "standing": "syntactically-observed",
+      "subject": {
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/loadFrom.descriptor%230",
+        "identity": "loadFrom.descriptor#0",
+        "scope": "symbol"
+      }
+    },
+    {
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/loadFrom.location%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -24985,73 +25034,24 @@ export default defineMsdmdCollectionV2({
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 18,
           "start_line": 18
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/loadFrom.location%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/loadFrom.location%230",
         "identity": "loadFrom.location#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/loadFrom.stat%230/fact/declaration",
-      "convention": {
-        "dialect": "typescript-compiler-jsdoc",
-        "namespace": "typescript.source-metadata",
-        "version": "5.8.3"
-      },
-      "extraction": {
-        "configuration_sha256": "5083f18dba5c3d9c8876867a49b7340a54c4e12aa2f6f757868b9b5c1fe4328e",
-        "implementation_sha256": "715764e2dd9656898c01284c2884abb283d270a0a8c65a4f08c71b74c5830ca6",
-        "reader_id": "typescript-compiler",
-        "reader_version": "2.0.0",
-        "support": "implemented-and-tested"
-      },
-      "kind": "symbol-declaration",
-      "native": {
-        "id": "loadFrom.stat",
-        "value": {
-          "anonymous": false,
-          "decorators": [],
-          "end_line": 19,
-          "exported": false,
-          "identity": "loadFrom.stat#0",
-          "kind": "VariableDeclaration",
-          "name": "stat",
-          "parameters": [],
-          "qualified_name": "loadFrom.stat",
-          "returns": null,
-          "start_line": 19
-        }
-      },
-      "origin": "native",
-      "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
-        "file": "tools/gnl.js",
-        "location": {
-          "end_line": 19,
-          "start_line": 19
-        },
-        "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
-      },
-      "standing": "syntactically-observed",
-      "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/loadFrom.stat%230",
-        "identity": "loadFrom.stat#0",
-        "scope": "symbol"
-      }
-    },
-    {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/main%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/main%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25070,7 +25070,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 95,
+          "end_line": 98,
           "exported": false,
           "identity": "main#0",
           "kind": "FunctionDeclaration",
@@ -25078,29 +25078,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "main",
           "returns": null,
-          "start_line": 86
+          "start_line": 89
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 95,
-          "start_line": 86
+          "end_line": 98,
+          "start_line": 89
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/main%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/main%230",
         "identity": "main#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/main.result%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/main.result%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25119,7 +25119,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 89,
+          "end_line": 92,
           "exported": false,
           "identity": "main.result#0",
           "kind": "VariableDeclaration",
@@ -25127,29 +25127,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "main.result",
           "returns": null,
-          "start_line": 89
+          "start_line": 92
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 89,
-          "start_line": 89
+          "end_line": 92,
+          "start_line": 92
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/main.result%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/main.result%230",
         "identity": "main.result#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/path%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/path%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25181,24 +25181,24 @@ export default defineMsdmdCollectionV2({
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 5,
           "start_line": 5
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/path%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/path%230",
         "identity": "path#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/profileAt%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/profileAt%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25238,24 +25238,24 @@ export default defineMsdmdCollectionV2({
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 14,
           "start_line": 10
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/profileAt%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/profileAt%230",
         "identity": "profileAt#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/profileAt.profile%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/profileAt.profile%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25287,24 +25287,24 @@ export default defineMsdmdCollectionV2({
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
           "end_line": 11,
           "start_line": 11
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/profileAt.profile%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/profileAt.profile%230",
         "identity": "profileAt.profile#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/same%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/same%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25323,7 +25323,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 24,
+          "end_line": 27,
           "exported": false,
           "identity": "same#0",
           "kind": "FunctionDeclaration",
@@ -25346,29 +25346,29 @@ export default defineMsdmdCollectionV2({
           ],
           "qualified_name": "same",
           "returns": null,
-          "start_line": 24
+          "start_line": 27
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 24,
-          "start_line": 24
+          "end_line": 27,
+          "start_line": 27
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/same%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/same%230",
         "identity": "same#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords%230/fact/comment/lines%3A45-45/1",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords%230/fact/comment/lines%3A48-48/1",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25386,33 +25386,33 @@ export default defineMsdmdCollectionV2({
         "id": "1",
         "value": {
           "attachment": "lexically-enclosing-symbol",
-          "end_line": 45,
+          "end_line": 48,
           "identity": "seedRecords#0",
           "owner": "seedRecords",
-          "start_line": 45,
+          "start_line": 48,
           "text": "// Resolve every candidate before any file is written. The declared seed is closed."
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 45,
-          "start_line": 45
+          "end_line": 48,
+          "start_line": 48
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords%230",
         "identity": "seedRecords#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25431,7 +25431,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 51,
+          "end_line": 54,
           "exported": false,
           "identity": "seedRecords#0",
           "kind": "FunctionDeclaration",
@@ -25447,29 +25447,29 @@ export default defineMsdmdCollectionV2({
           ],
           "qualified_name": "seedRecords",
           "returns": null,
-          "start_line": 25
+          "start_line": 28
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 51,
-          "start_line": 25
+          "end_line": 54,
+          "start_line": 28
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords%230",
         "identity": "seedRecords#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.add%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.add%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25488,7 +25488,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 34,
+          "end_line": 37,
           "exported": false,
           "identity": "seedRecords.add#0",
           "kind": "FunctionDeclaration",
@@ -25511,29 +25511,29 @@ export default defineMsdmdCollectionV2({
           ],
           "qualified_name": "seedRecords.add",
           "returns": null,
-          "start_line": 30
+          "start_line": 33
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 34,
-          "start_line": 30
+          "end_line": 37,
+          "start_line": 33
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.add%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.add%230",
         "identity": "seedRecords.add#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.add.file%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.add.file%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25552,7 +25552,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 31,
+          "end_line": 34,
           "exported": false,
           "identity": "seedRecords.add.file#0",
           "kind": "VariableDeclaration",
@@ -25560,29 +25560,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "seedRecords.add.file",
           "returns": null,
-          "start_line": 31
+          "start_line": 34
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 31,
-          "start_line": 31
+          "end_line": 34,
+          "start_line": 34
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.add.file%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.add.file%230",
         "identity": "seedRecords.add.file#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.file%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.file%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25601,7 +25601,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 46,
+          "end_line": 49,
           "exported": false,
           "identity": "seedRecords.file#0",
           "kind": "VariableDeclaration",
@@ -25609,29 +25609,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "seedRecords.file",
           "returns": null,
-          "start_line": 46
+          "start_line": 49
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 46,
-          "start_line": 46
+          "end_line": 49,
+          "start_line": 49
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.file%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.file%230",
         "identity": "seedRecords.file#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.glyphs%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.glyphs%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25650,7 +25650,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 35,
+          "end_line": 38,
           "exported": false,
           "identity": "seedRecords.glyphs#0",
           "kind": "VariableDeclaration",
@@ -25658,29 +25658,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "seedRecords.glyphs",
           "returns": null,
-          "start_line": 35
+          "start_line": 38
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 35,
-          "start_line": 35
+          "end_line": 38,
+          "start_line": 38
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.glyphs%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.glyphs%230",
         "identity": "seedRecords.glyphs#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.glyphs%231/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.glyphs%231/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25699,7 +25699,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 39,
+          "end_line": 42,
           "exported": false,
           "identity": "seedRecords.glyphs#1",
           "kind": "VariableDeclaration",
@@ -25707,29 +25707,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "seedRecords.glyphs",
           "returns": null,
-          "start_line": 39
+          "start_line": 42
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 39,
-          "start_line": 39
+          "end_line": 42,
+          "start_line": 42
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.glyphs%231",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.glyphs%231",
         "identity": "seedRecords.glyphs#1",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.item%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.item%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25748,7 +25748,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 44,
+          "end_line": 47,
           "exported": false,
           "identity": "seedRecords.item#0",
           "kind": "VariableDeclaration",
@@ -25756,29 +25756,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "seedRecords.item",
           "returns": null,
-          "start_line": 44
+          "start_line": 47
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 44,
-          "start_line": 44
+          "end_line": 47,
+          "start_line": 47
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.item%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.item%230",
         "identity": "seedRecords.item#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.prefix%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.prefix%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25797,7 +25797,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 40,
+          "end_line": 43,
           "exported": false,
           "identity": "seedRecords.prefix#0",
           "kind": "VariableDeclaration",
@@ -25805,29 +25805,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "seedRecords.prefix",
           "returns": null,
-          "start_line": 40
+          "start_line": 43
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 40,
-          "start_line": 40
+          "end_line": 43,
+          "start_line": 43
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.prefix%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.prefix%230",
         "identity": "seedRecords.prefix#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.records%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.records%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25846,7 +25846,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 29,
+          "end_line": 32,
           "exported": false,
           "identity": "seedRecords.records#0",
           "kind": "VariableDeclaration",
@@ -25854,29 +25854,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "seedRecords.records",
           "returns": null,
-          "start_line": 29
+          "start_line": 32
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 29,
-          "start_line": 29
+          "end_line": 32,
+          "start_line": 32
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.records%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.records%230",
         "identity": "seedRecords.records#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.seed%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.seed%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25895,7 +25895,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 27,
+          "end_line": 30,
           "exported": false,
           "identity": "seedRecords.seed#0",
           "kind": "VariableDeclaration",
@@ -25903,29 +25903,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "seedRecords.seed",
           "returns": null,
-          "start_line": 27
+          "start_line": 30
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 27,
-          "start_line": 27
+          "end_line": 30,
+          "start_line": 30
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.seed%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.seed%230",
         "identity": "seedRecords.seed#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.suffix%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.suffix%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -25944,7 +25944,7 @@ export default defineMsdmdCollectionV2({
         "value": {
           "anonymous": false,
           "decorators": [],
-          "end_line": 40,
+          "end_line": 43,
           "exported": false,
           "identity": "seedRecords.suffix#0",
           "kind": "VariableDeclaration",
@@ -25952,29 +25952,29 @@ export default defineMsdmdCollectionV2({
           "parameters": [],
           "qualified_name": "seedRecords.suffix",
           "returns": null,
-          "start_line": 40
+          "start_line": 43
         }
       },
       "origin": "native",
       "source": {
-        "content_sha256": "55ec3a4528277f5eea6e0b4956d843b6b4572e0db05478cbc84427071832eca3",
+        "content_sha256": "02d3f00cccaa879a649064c857ab853f0720859816828ff367e40a44e3e0789b",
         "file": "tools/gnl.js",
         "location": {
-          "end_line": 40,
-          "start_line": 40
+          "end_line": 43,
+          "start_line": 43
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/tools/gnl.js#subject/symbol/seedRecords.suffix%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/tools/gnl.js#subject/symbol/seedRecords.suffix%230",
         "identity": "seedRecords.suffix#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A1-2/0",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A1-2/0",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26008,17 +26008,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 1
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js",
         "identity": "web/app.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A3-3/1",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A3-3/1",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26052,17 +26052,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 3
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js",
         "identity": "web/app.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A4-4/2",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A4-4/2",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26096,17 +26096,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 4
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js",
         "identity": "web/app.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A5-5/3",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A5-5/3",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26140,17 +26140,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 5
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js",
         "identity": "web/app.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A6-6/4",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A6-6/4",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26184,17 +26184,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 6
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js",
         "identity": "web/app.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A7-7/5",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A7-7/5",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26228,17 +26228,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 7
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js",
         "identity": "web/app.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A8-8/6",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js/fact/comment/lines%3A8-8/6",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26272,17 +26272,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 8
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/module/web%2Fapp.js",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/module/web%2Fapp.js",
         "identity": "web/app.js",
         "scope": "module"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/%24%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/%24%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26321,17 +26321,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 10
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/%24%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/%24%230",
         "identity": "$#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/C%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/C%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26370,17 +26370,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 12
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/C%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/C%230",
         "identity": "C#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/KEY%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/KEY%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26419,17 +26419,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 10
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/KEY%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/KEY%230",
         "identity": "KEY#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/L%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/L%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26468,17 +26468,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 12
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/L%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/L%230",
         "identity": "L#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/M%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/M%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26517,17 +26517,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 10
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/M%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/M%230",
         "identity": "M#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/NS%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/NS%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26566,17 +26566,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 10
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/NS%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/NS%230",
         "identity": "NS#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/a%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/a%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26615,17 +26615,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 50
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/a%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/a%230",
         "identity": "a#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/blob%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/blob%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26664,17 +26664,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 50
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/blob%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/blob%230",
         "identity": "blob#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/current%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/current%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26713,17 +26713,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 21
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/current%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/current%230",
         "identity": "current#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/currentFrame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/currentFrame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26762,11 +26762,11 @@ export default defineMsdmdCollectionV2({
           "start_line": 14
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/currentFrame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/currentFrame%230",
         "identity": "currentFrame#0",
         "scope": "symbol"
       }
@@ -26774,7 +26774,7 @@ export default defineMsdmdCollectionV2({
   ],
   [
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/descriptions%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/descriptions%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26813,17 +26813,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 13
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/descriptions%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/descriptions%230",
         "identity": "descriptions#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drafts%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drafts%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26862,17 +26862,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 14
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drafts%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drafts%230",
         "identity": "drafts#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26933,17 +26933,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 28
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame%230",
         "identity": "drawFrame#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.a%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.a%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -26982,17 +26982,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 33
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.a%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.a%230",
         "identity": "drawFrame.a#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.a%231/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.a%231/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27031,17 +27031,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 34
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.a%231",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.a%231",
         "identity": "drawFrame.a#1",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.a%232/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.a%232/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27080,17 +27080,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 35
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.a%232",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.a%232",
         "identity": "drawFrame.a#2",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.a%233/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.a%233/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27129,17 +27129,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 36
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.a%233",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.a%233",
         "identity": "drawFrame.a#3",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.a%234/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.a%234/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27178,17 +27178,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 36
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.a%234",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.a%234",
         "identity": "drawFrame.a#4",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.active%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.active%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27227,17 +27227,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 30
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.active%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.active%230",
         "identity": "drawFrame.active#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.b%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.b%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27276,17 +27276,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 33
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.b%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.b%230",
         "identity": "drawFrame.b#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.b%231/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.b%231/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27325,17 +27325,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 36
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.b%231",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.b%231",
         "identity": "drawFrame.b#1",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.badge%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.badge%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27374,17 +27374,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 38
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.badge%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.badge%230",
         "identity": "drawFrame.badge#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.c%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.c%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27423,17 +27423,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 30
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.c%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.c%230",
         "identity": "drawFrame.c#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.child%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.child%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27472,17 +27472,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 38
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.child%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.child%230",
         "identity": "drawFrame.child#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.factor%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.factor%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27521,17 +27521,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 38
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.factor%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.factor%230",
         "identity": "drawFrame.factor#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.frame%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.frame%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27570,17 +27570,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 29
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.frame%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.frame%230",
         "identity": "drawFrame.frame#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.g%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.g%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27619,17 +27619,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 35
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.g%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.g%230",
         "identity": "drawFrame.g#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.geo%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.geo%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27668,17 +27668,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 30
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.geo%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.geo%230",
         "identity": "drawFrame.geo#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.group%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.group%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27717,17 +27717,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 31
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.group%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.group%230",
         "identity": "drawFrame.group#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.index%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.index%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27766,17 +27766,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 33
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.index%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.index%230",
         "identity": "drawFrame.index#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.inner%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.inner%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27815,17 +27815,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 36
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.inner%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.inner%230",
         "identity": "drawFrame.inner#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.l%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.l%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27864,17 +27864,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 30
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.l%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.l%230",
         "identity": "drawFrame.l#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.n%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.n%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27913,17 +27913,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 36
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.n%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.n%230",
         "identity": "drawFrame.n#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.nested%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.nested%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -27962,17 +27962,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 38
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.nested%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.nested%230",
         "identity": "drawFrame.nested#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.order%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.order%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28011,17 +28011,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 29
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.order%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.order%230",
         "identity": "drawFrame.order#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.origin%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.origin%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28060,17 +28060,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 31
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.origin%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.origin%230",
         "identity": "drawFrame.origin#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.p%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.p%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28109,17 +28109,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 38
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.p%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.p%230",
         "identity": "drawFrame.p#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.points%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.points%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28158,17 +28158,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 36
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.points%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.points%230",
         "identity": "drawFrame.points#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.space%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.space%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28207,17 +28207,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 34
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.space%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.space%230",
         "identity": "drawFrame.space#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.visible%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.visible%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28256,17 +28256,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 35
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/drawFrame.visible%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/drawFrame.visible%230",
         "identity": "drawFrame.visible#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/e%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/e%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28305,17 +28305,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 18
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/e%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/e%230",
         "identity": "e#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/e%231/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/e%231/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28354,17 +28354,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 50
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/e%231",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/e%231",
         "identity": "e#1",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/enter%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/enter%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28411,17 +28411,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 23
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/enter%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/enter%230",
         "identity": "enter#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/error%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/error%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28460,17 +28460,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 51
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/error%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/error%230",
         "identity": "error#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/file%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/file%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28509,17 +28509,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 51
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/file%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/file%230",
         "identity": "file#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/focus%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/focus%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28566,17 +28566,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 22
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/focus%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/focus%230",
         "identity": "focus#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/glyph%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/glyph%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28623,17 +28623,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 24
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/glyph%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/glyph%230",
         "identity": "glyph#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/label%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/label%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28715,17 +28715,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 27
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/label%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/label%230",
         "identity": "label#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/line%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/line%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28800,17 +28800,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 26
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/line%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/line%230",
         "identity": "line#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/message%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/message%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28864,17 +28864,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 17
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/message%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/message%230",
         "identity": "message#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/node%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/node%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28935,17 +28935,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 15
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/node%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/node%230",
         "identity": "node#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/node.n%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/node.n%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -28984,17 +28984,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 15
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/node.n%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/node.n%230",
         "identity": "node.n#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/perform%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/perform%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29041,17 +29041,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 20
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/perform%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/perform%230",
         "identity": "perform#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/perform.e%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/perform.e%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29090,17 +29090,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 20
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/perform.e%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/perform.e%230",
         "identity": "perform.e#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/render%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/render%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29139,17 +29139,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 47
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/render%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/render%230",
         "identity": "render#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderBreadcrumbs%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderBreadcrumbs%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29188,17 +29188,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 43
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderBreadcrumbs%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderBreadcrumbs%230",
         "identity": "renderBreadcrumbs#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderBreadcrumbs.b%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderBreadcrumbs.b%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29237,17 +29237,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 43
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderBreadcrumbs.b%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderBreadcrumbs.b%230",
         "identity": "renderBreadcrumbs.b#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderBreadcrumbs.chain%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderBreadcrumbs.chain%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29286,17 +29286,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 43
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderBreadcrumbs.chain%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderBreadcrumbs.chain%230",
         "identity": "renderBreadcrumbs.chain#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderBreadcrumbs.f%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderBreadcrumbs.f%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29335,17 +29335,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 43
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderBreadcrumbs.f%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderBreadcrumbs.f%230",
         "identity": "renderBreadcrumbs.f#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderBreadcrumbs.n%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderBreadcrumbs.n%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29384,17 +29384,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 43
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderBreadcrumbs.n%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderBreadcrumbs.n%230",
         "identity": "renderBreadcrumbs.n#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderCircleControls%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderCircleControls%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29433,17 +29433,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 44
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderCircleControls%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderCircleControls%230",
         "identity": "renderCircleControls#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderCircleControls.b%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderCircleControls.b%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29482,17 +29482,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 44
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderCircleControls.b%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderCircleControls.b%230",
         "identity": "renderCircleControls.b#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderCircleControls.close%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderCircleControls.close%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29531,17 +29531,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 44
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderCircleControls.close%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderCircleControls.close%230",
         "identity": "renderCircleControls.close#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderCircleControls.closed%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderCircleControls.closed%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29580,17 +29580,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 44
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderCircleControls.closed%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderCircleControls.closed%230",
         "identity": "renderCircleControls.closed#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderCircleControls.host%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderCircleControls.host%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29629,17 +29629,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 44
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderCircleControls.host%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderCircleControls.host%230",
         "identity": "renderCircleControls.host#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderCircleControls.wrap%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderCircleControls.wrap%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29678,17 +29678,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 44
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderCircleControls.wrap%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderCircleControls.wrap%230",
         "identity": "renderCircleControls.wrap#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29727,17 +29727,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails%230",
         "identity": "renderDetails#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.article%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.article%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29776,17 +29776,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.article%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.article%230",
         "identity": "renderDetails.article#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.b%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.b%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29825,17 +29825,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.b%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.b%230",
         "identity": "renderDetails.b#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.b%231/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.b%231/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29874,17 +29874,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.b%231",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.b%231",
         "identity": "renderDetails.b#1",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.c%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.c%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29923,17 +29923,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.c%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.c%230",
         "identity": "renderDetails.c#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.child%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.child%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -29972,17 +29972,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.child%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.child%230",
         "identity": "renderDetails.child#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.children%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.children%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30021,17 +30021,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.children%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.children%230",
         "identity": "renderDetails.children#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.defs%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.defs%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30070,11 +30070,11 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.defs%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.defs%230",
         "identity": "renderDetails.defs#0",
         "scope": "symbol"
       }
@@ -30082,7 +30082,7 @@ export default defineMsdmdCollectionV2({
   ],
   [
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.f%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.f%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30121,17 +30121,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.f%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.f%230",
         "identity": "renderDetails.f#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.geo%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.geo%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30170,17 +30170,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.geo%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.geo%230",
         "identity": "renderDetails.geo#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.ids%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.ids%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30219,17 +30219,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.ids%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.ids%230",
         "identity": "renderDetails.ids#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.w%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.w%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30268,17 +30268,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 45
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderDetails.w%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderDetails.w%230",
         "identity": "renderDetails.w#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderGeometry%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderGeometry%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30317,17 +30317,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 42
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderGeometry%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderGeometry%230",
         "identity": "renderGeometry#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderGeometry.l%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderGeometry.l%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30366,17 +30366,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 42
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderGeometry.l%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderGeometry.l%230",
         "identity": "renderGeometry.l#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderGeometry.s%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderGeometry.s%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30415,17 +30415,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 42
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderGeometry.s%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderGeometry.s%230",
         "identity": "renderGeometry.s#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderSource%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderSource%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30464,17 +30464,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 46
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderSource%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderSource%230",
         "identity": "renderSource#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderSource.f%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderSource.f%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30513,17 +30513,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 46
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderSource.f%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderSource.f%230",
         "identity": "renderSource.f#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderSource.points%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderSource.points%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30562,17 +30562,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 46
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderSource.points%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderSource.points%230",
         "identity": "renderSource.points#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderSource.unplaced%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderSource.unplaced%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30611,17 +30611,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 46
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/renderSource.unplaced%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/renderSource.unplaced%230",
         "identity": "renderSource.unplaced#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/replacement%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/replacement%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30660,17 +30660,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 51
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/replacement%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/replacement%230",
         "identity": "replacement#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/save%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/save%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30709,17 +30709,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 19
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/save%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/save%230",
         "identity": "save#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/save.e%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/save.e%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30758,17 +30758,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 19
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/save.e%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/save.e%230",
         "identity": "save.e#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/saved%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/saved%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30807,17 +30807,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 18
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/saved%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/saved%230",
         "identity": "saved#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/selectedCircle%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/selectedCircle%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30856,17 +30856,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 14
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/selectedCircle%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/selectedCircle%230",
         "identity": "selectedCircle#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/storageAllowed%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/storageAllowed%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30905,17 +30905,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 14
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/storageAllowed%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/storageAllowed%230",
         "identity": "storageAllowed#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/svg%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/svg%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -30976,17 +30976,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 16
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/svg%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/svg%230",
         "identity": "svg#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/svg.n%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/svg.n%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -31025,17 +31025,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 16
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/svg.n%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/svg.n%230",
         "identity": "svg.n#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/url%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/url%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -31074,17 +31074,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 50
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/url%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/url%230",
         "identity": "url#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/workspace%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/workspace%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -31123,17 +31123,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 14
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/workspace%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/workspace%230",
         "identity": "workspace#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/xy%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/xy%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -31187,17 +31187,17 @@ export default defineMsdmdCollectionV2({
           "start_line": 25
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/xy%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/xy%230",
         "identity": "xy#0",
         "scope": "symbol"
       }
     },
     {
-      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/zoom%230/fact/declaration",
+      "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/zoom%230/fact/declaration",
       "convention": {
         "dialect": "typescript-compiler-jsdoc",
         "namespace": "typescript.source-metadata",
@@ -31236,11 +31236,11 @@ export default defineMsdmdCollectionV2({
           "start_line": 14
         },
         "repository": "The-Interdependency/hyperspace-construct",
-        "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3"
+        "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf"
       },
       "standing": "syntactically-observed",
       "subject": {
-        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3Ab8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3/web/app.js#subject/symbol/zoom%230",
+        "address": "msdmd://The-Interdependency%2Fhyperspace-construct@snapshot%3A239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf/web/app.js#subject/symbol/zoom%230",
         "identity": "zoom#0",
         "scope": "symbol"
       }
@@ -31963,10 +31963,10 @@ export default defineMsdmdCollectionV2({
     "exclusion_accounting": "configured-patterns",
     "git_head": "hmmm",
     "repository": "The-Interdependency/hyperspace-construct",
-    "revision": "snapshot:b8bd1be6602d57dc8e9859af10fd3dbefee52b1e176e7cabf36aabe57f1c3fa3",
+    "revision": "snapshot:239bb3f513a241f4041f2d4a64e77238e94f154a0de65b0f9ab4d499067f6bdf",
     "revision_kind": "content-snapshot",
     "scope": "configured in-scope files; excluded subtrees are reported without traversing",
     "snapshot_complete": true,
-    "snapshot_sha256": "72f52e677613e9c5deffc3c237c4edaf993a44741b2b2464f7fcb977589d71f8"
+    "snapshot_sha256": "35af2425192d625c25f5c22621b014e3dc57a5963fa74777efd2d2f470d40015"
   }
 });
