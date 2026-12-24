@@ -90,7 +90,7 @@ def manifest_bytes(files):
             "language_filter": "None; the full scalar range is not English-specific",
             "glyph_boundary": "Filenames retain glyphs; records enumerate scalars, not font glyphs or all combining sequences",
             "ascii_safe_scope": "Printable ASCII U+0020..U+007E, including SPACE; not a guarantee of safety in every application",
-            "corpus_boundary": "Independent of English/glyphs.txt; no words, gonols, radii, side fields, or operators are changed",
+            "corpus_boundary": "Independent of the gonol catalog; no words, gonols, radii, side fields, or operators are changed",
         },
         "jsonl": {
             "record_type": "JSON string decoding to exactly one scalar",

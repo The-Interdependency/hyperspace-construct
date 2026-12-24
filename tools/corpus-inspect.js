@@ -23,8 +23,8 @@ function identity(kind, glyphs) {
     if (Array.from(glyphs).length !== 1) throw Error('A glyph must be one Unicode scalar.');
     return name;
   }
-  if (['word', 'affix'].includes(kind)) return name;
-  throw Error('Choose word, affix, or glyph.');
+  if (['word', 'root', 'affix'].includes(kind)) return name;
+  throw Error('Choose root, word, affix, or glyph.');
 }
 
 function loader(directory, cacheShared = false) {
@@ -53,7 +53,7 @@ function check(directory = defaultDirectory) {
   const expected = new Map();
   const manifest = JSON.parse(Buffer.from(S.readPhysical(directory, 'MANIFEST.json')).toString('utf8'));
   const indexBytes = Buffer.from(S.readPhysical(directory, 'INDEX.jsonl'));
-  if (manifest.profile !== 'hc.corpus/1' || indexBytes.length !== manifest.index.bytes || crypto.createHash('sha256').update(indexBytes).digest('hex') !== manifest.index.sha256) throw Error('Corpus index does not match its manifest.');
+  if (manifest.profile !== 'hc.corpus/2' || indexBytes.length !== manifest.index.bytes || crypto.createHash('sha256').update(indexBytes).digest('hex') !== manifest.index.sha256) throw Error('Corpus index does not match its manifest.');
   for (const line of indexBytes.toString('utf8').split('\n')) {
     if (!line) continue;
     const row = JSON.parse(line);
@@ -87,15 +87,15 @@ function check(directory = defaultDirectory) {
     counts[entry.kind] += 1;
   }
   for (const id of expected.keys()) if (!actual.has(id)) throw Error('Indexed corpus file is missing: ' + id);
-  return {result: 'PASS', files: actual.size, counts, scope: 'Exact index/file bijection and every full radial reference construction. Run corpus.py check to bind this index to all source records.'};
+  return {result: 'PASS', files: actual.size, counts, scope: 'Exact index/file bijection and every full radial reference construction. Run corpus.py check to bind this index to the complete pinned spelling inventories.'};
 }
 
 function main() {
   const args = process.argv.slice(2);
   let result;
   if (args[0] === 'check' && args.length <= 2) result = check(args[1] && path.resolve(args[1]));
-  else if (['word', 'affix', 'glyph'].includes(args[0]) && args.length >= 2 && args.length <= 3) result = inspect(args[0], args[1], args[2] && path.resolve(args[2]));
-  else throw Error('Usage: node tools/corpus-inspect.js check [directory] | word|affix|glyph <glyphs> [directory]');
+  else if (['root', 'word', 'affix', 'glyph'].includes(args[0]) && args.length >= 2 && args.length <= 3) result = inspect(args[0], args[1], args[2] && path.resolve(args[2]));
+  else throw Error('Usage: node tools/corpus-inspect.js check [directory] | root|word|affix|glyph <glyphs> [directory]');
   process.stdout.write(JSON.stringify(result, null, 2) + '\n');
 }
 if (require.main === module) { try { main(); } catch (error) { process.stderr.write(error.message + '\n'); process.exitCode = 1; } }

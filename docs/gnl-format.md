@@ -1,13 +1,15 @@
 # GNL file profile and corpus transport
 
 Each gonol has one logical file named `<glyphs>.gnl`. The binary envelope is
-shared by the original records and the complete pinned-source corpus. Corpus
-coverage is recorded in `English/corpus-manifest.json`; it does not establish
-a general inflection engine or geometric recovery of meaning.
+shared by the original records and the root/affixiate construction catalog.
+`English/corpus-manifest.json` records the exact catalog inventory. Word
+spellings remain in `English/words.txt`; construction bases come from
+`English/roots.txt`, and affixiates from `English/affixiates.txt`. The files
+contain construction data, not glossary definitions.
 
 ## Specified construction
 
-The user specified these meanings:
+The user specified these fields and relations:
 
 - Characters use UTF-8.
 - A four-bit field at each side describes that side's behavior: `0000` means
@@ -29,8 +31,8 @@ The user specified these meanings:
 In this first profile, a sequential word's ordered reference occurrences have
 local depths 1 through N, and its one final radius byte records N. Affixiate
 reference occurrences have local depth zero, and the affixiate's radius byte is
-zero. A leaf character also has depth zero. Referenced definitions retain their
-interiors; reusing a definition does not merge its distinct occurrences.
+zero. A leaf character also has depth zero. Referenced records retain their
+interiors; reusing a record does not merge its distinct occurrences.
 
 ## Binary envelope
 
@@ -111,12 +113,12 @@ and right behavior fifteen packs into these **six bytes**:
 The seeded `-ing.gnl` uses this original six-byte form. Each interior UTF-8
 glyph resolves to its existing single-glyph file (`i.gnl`, `n.gnl`, `g.gnl`)
 with full local radius. The glyph supplies its exact filename key, so the
-compact literal form still reuses the letter definitions. Compound word
+compact literal form still reuses the letter records. Compound word
 records use the explicit filename-reference payload described above.
 
-## Original records and full-corpus identity
+## Original records and catalog identity
 
-The original 36 records remain byte-identical within the full catalog:
+The original 36 records remain byte-identical within the root/affixiate catalog:
 
 - SPACE and `a` through `z`: 27 leaf files.
 - `re-`, `de-`, `-s`, `-es`, `-ing`, and `-er`: six affixiate files.
@@ -132,16 +134,23 @@ encoded as canonical uppercase `%HH` in physical names only: logical
 `A/C.gnl` becomes `A%2FC.gnl`, while literal `%2F.gnl` becomes `%252F.gnl`.
 Ordinary names remain unchanged. No case folding or Unicode normalization is
 permitted. The filesystem must preserve these distinctions. NUL remains outside
-this NUL-framed reference profile; neither pinned lexical source contains it.
+this NUL-framed reference profile; the pinned construction lists contain no NUL.
+The separate complete character inventories include NUL as data without
+extending this `.gnl` profile.
 
-The corpus uses one flat catalog of `<escaped glyphs>.gnl` files. Glyph, word
-and affixiate inventories can refer to the same file. A reference `a.gnl`
+The corpus uses one flat catalog of `<escaped glyphs>.gnl` files. Required glyphs,
+roots, and affixiates can share a file. A reference `a.gnl`
 always identifies that glyph; a reference `a-.gnl` always identifies the same
-affixiate construction, even when the spelling also appears in a headword list.
+affixiate construction, even when the spelling also appears in `roots.txt`.
 No source-list label creates another construction or another set of instructions.
 Where an affix interior itself contains a hyphen, the side fields distinguish
 that literal glyph from the host-slot marker. Bare `s` and marked `-s` remain
 different spellings and different records, as specified.
+
+The root list names source headword/lemma spellings as construction bases; it
+does not claim etymological irreducibility. A spelling appearing only in
+`words.txt` is retained in that inventory without requiring a gonol. The catalog
+contains 474,102 records, including 210 required glyphs.
 
 `resolve` accepts storage-only `spellingOf` and `glyphReference` adapters for
 the reserved-character filename encoding. Its default retains the original logical-name behavior.
@@ -156,15 +165,19 @@ The writer refuses to overwrite an existing file whose bytes differ. Existing
 references are resolved from the catalog supplied to the reader; a pinned
 repository revision identifies a particular catalog version.
 
-## Evidence boundary
+## Construction and operator boundary
 
 Successful binary round trips and reference resolution establish that the files
 retain the specified fields, ordering, multiplicity, and reusable constituents.
-They do not establish a general consonant-doubling rule, automatic completion
-ranking, an exact spatial placement or rotation of an affixiate's exit, or
-semantic inference. The existing five-circle interface remains available;
-these files do not imply new behavior in that interface.
+Affix-call spelling transformations belong in `English/word.opr`, separate from
+the `.gnl` envelope. Their evidence identifies what changes, where, and the
+observed alternatives. A stored result such as `running` does not itself select
+or execute a change.
 
-**hmmm:** This stage builds letter-based word and affixiate records. Operator
-application, the remaining operation codes, full spatial exit construction,
-and multiple admissible morphological constructions remain later work.
+`English/punctuation.opr` and `English/sentence.opr` are reserved filenames for
+later structural work. The existing five-circle interface remains available;
+its fifth circle starts empty and retains only user-entered definitions. The
+construction catalog supplies no glossary.
+
+**hmmm:** The remaining fourteen side codes and full spatial exit placement
+remain unspecified. Observed spelling alternatives do not assign them meanings.

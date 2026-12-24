@@ -57,7 +57,7 @@
   "schema": "hc.glyph-inventory/1",
   "scope": {
     "ascii_safe_scope": "Printable ASCII U+0020..U+007E, including SPACE; not a guarantee of safety in every application",
-    "corpus_boundary": "Independent of English/glyphs.txt; no words, gonols, radii, side fields, or operators are changed",
+    "corpus_boundary": "Independent of the gonol catalog; no words, gonols, radii, side fields, or operators are changed",
     "excluded_range": "U+D800..U+DFFF (surrogates)",
     "glyph_boundary": "Filenames retain glyphs; records enumerate scalars, not font glyphs or all combining sequences",
     "includes": "Assigned, unassigned, noncharacter, private-use, and invisible scalar values",

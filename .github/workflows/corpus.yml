@@ -26,6 +26,8 @@ jobs:
         run: python3 tools/corpus.py extract
       - name: Verify every ASCII and UTF-8 scalar record
         run: python3 tools/glyphs.py check
+      - name: Verify every observed spelling transformation
+        run: python3 tools/morphology.py check
       - name: Replay every gonol through the native codec
         run: node tools/corpus-inspect.js check
       - name: Preserve original records

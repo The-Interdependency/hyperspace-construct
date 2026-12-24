@@ -2,3 +2,4 @@
 *.tmp
 .qa/
 English/build/
+__pycache__/

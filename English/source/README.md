@@ -1,68 +1,30 @@
-# Pinned English sources
+# Pinned spelling inventories
 
-The corpus combines the complete Open English WordNet snapshot described below
-with both complete [MorphyNet English v1 datasets](morphynet/NOTICE.md).
-MorphyNet contributes 225,131 derivational rows and 649,593 inflectional rows,
-including source/target spellings and the source's affix and segmentation fields.
-Its stored inflectional gzip expands to the unchanged original TSV bytes.
-The source revisions, licenses and transformations are recorded separately;
-dictionary data and derived corpus inventories are not covered by HC's MIT code
-license. No source's morphology is executed as an HC selection rule.
+The data inputs are `../words.txt`, `../roots.txt`, and `../affixiates.txt`.
+They contain spellings only, one per line. `source-manifest.json` records their
+exact hashes, counts, original source revisions, projection, and attachment side
+for the one affix spelling whose two hyphens make its side ambiguous.
 
-## Open English WordNet 2025 source snapshot
+`words.txt` preserves the complete existing 715,652-entry spelling inventory.
+`roots.txt` preserves the 471,714 source headword/lemma strings as construction
+bases. Here a root is a stored lexical base, not a claim of morphological
+irreducibility. `affixiates.txt` preserves all 2,304 side-marked spellings.
 
-This directory vendors all **73 YAML source files** from
-[Open English WordNet](https://github.com/globalwordnet/english-wordnet) at
-commit `dc343f2683279ecbb13fab4e2fd778d7b162d287` as lossless structured JSON data.
+Glossary content and source relation tables have been removed. The construction builder
+reads no dictionary or morphological relation table. Source-format spellings
+remain exact; their presence assigns no meaning or operation.
 
-`oewn-2025.jsonl.gz` contains one UTF-8 JSON line per top-level source item:
-`{"file":"entries-a.yaml","key":"A","value":{...}}`.
-Files are ordered by filename; source mapping order and array order are retained.
-Every source field survives, including forms, definitions, examples, senses,
-relations, pronunciation and verb frames. YAML comments, quoting and formatting
-are not copied into JSON; the source bytes are identified by per-file hashes.
-No Unicode normalization, case folding, token replacement or inferred morphology
-is applied. The gzip header has modification time zero and an empty original
-filename, making the snapshot deterministic for the recorded normalization.
+The spellings derive from Open English WordNet 2025 at
+`dc343f2683279ecbb13fab4e2fd778d7b162d287` and MorphyNet English v1 at
+`378144f64df58c78db5245af19d16a511ccecf3a`. The original sources are identified
+for attribution and provenance; they are not runtime dependencies or required
+downloads.
 
-| Source inventory | Count |
-| --- | ---: |
-| Top-level source records | 235,567 |
-| Distinct exact headword spellings | 128,009 |
-| Headword/POS lexemes | 135,969 |
-| Distinct explicitly listed form spellings | 4,411 |
-| Headwords union listed forms | 131,798 |
-| Senses | 185,129 |
-| Synsets | 107,519 |
-| Raw definition strings | 107,524 |
-| Verb frames | 39 |
+Open English WordNet is developed by the Open English WordNet team and derives
+from Princeton University WordNet. The retained [LICENSE.md](LICENSE.md) and
+[WNDB_License.txt](WNDB_License.txt) apply to its data. MorphyNet attribution and
+licensing are retained in [morphynet/NOTICE.md](morphynet/NOTICE.md).
+HC's MIT code license does not replace these data licenses.
 
-Headword strings are not asserted to be morphological roots. Listed forms are
-those supplied by this source; they are not every possible English inflection.
-The union of exact headwords/forms and every maximal non-whitespace run in those
-strings and the definitions has **175,433 strings**, using **118 Unicode scalars**.
-That is an explicit source-coverage count, not a chosen HC linguistic tokenizer
-or proof that each token has its own glossary definition.
-
-`source-manifest.json` records the source revision, every input SHA-256, the
-reproducible source-tree hash recipe, output hashes, counts and verification.
-Verification independently reopened all original YAML files and compared every
-decoded JSON record, including value types and ordered arrays/mappings.
-
-## Attribution and license
-
-Open English WordNet is developed by the **Open English WordNet team** and derives
-from **Princeton University WordNet**. Its source is distributed under **Creative
-Commons Attribution 4.0 International**, with the underlying WordNet notices.
-The exact source [LICENSE.md](LICENSE.md) and [WNDB_License.txt](WNDB_License.txt)
-are retained here. The transformation is YAML-to-JSON normalization and gzip
-packaging by The Interdependency LLC; lexical content is unchanged. The repository's
-MIT code license does not replace these data licenses.
-
-The conversion used an already-installed YAML reader as development tooling.
-The vendored data adds no runtime package or network dependency to HC; gzip and
-JSON decoding are available from the runtime's standard library.
-
-**hmmm:** This is complete coverage of the pinned OEWN source. It does not claim
-all possible English, a complete affix inventory, morphological roots, or glossary
-definition closure.
+**hmmm:** Complete coverage is relative to the pinned spelling lists. These
+lists do not establish meanings or execution rules.

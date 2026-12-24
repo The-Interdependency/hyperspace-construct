@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Build, check and extract the complete vendored HC corpus. Standard library only."""
+"""Build, check and extract HC root/base and affixiate constructions from pinned spellings. Standard library only."""
 from __future__ import annotations
 import argparse, contextlib, gzip, hashlib, io, json, os, re, shutil, stat, sys, tarfile, tempfile, unicodedata, uuid, zlib
 from pathlib import Path
 ROOT = Path(__file__).absolute().parent.parent
 ENGLISH = ROOT / 'English'
 RESERVED = frozenset('<>:"/\\|?*%')
-LISTS = ('words.txt', 'headwords.txt', 'forms.txt', 'affixiates.txt', 'glyphs.txt')
-OUTPUTS = LISTS + ('corpus-coverage.json', 'corpus-index.jsonl.gz', 'corpus-manifest.json')
+LISTS = ('words.txt', 'roots.txt', 'affixiates.txt')
+OUTPUTS = LISTS + ('corpus-index.jsonl.gz', 'corpus-manifest.json')
 PART_BYTES = 8 * 1024 * 1024
-PROFILE = 'hc.corpus/1'
+PROFILE = 'hc.corpus/2'
 
 def fail(message): raise ValueError(message)
 def text(value, where, empty=False):
@@ -127,17 +127,6 @@ class SafeDirectory:
                 except FileNotFoundError: continue
                 fail('Extraction requires case-sensitive Unicode-preserving storage')
         finally: os.close(fd); os.unlink(token, dir_fd=self.fd)
-
-@contextlib.contextmanager
-def source_reader(directory, path):
-    """Raw source stream, accepting a lossless gzip packaging of a TSV."""
-    with contextlib.ExitStack() as stack:
-        try: stream = stack.enter_context(directory.reader(path))
-        except FileNotFoundError:
-            if not path.endswith('.tsv'): raise
-            compressed = stack.enter_context(directory.reader(path + '.gz'))
-            stream = stack.enter_context(gzip.GzipFile(fileobj=compressed))
-        yield stream
 
 def hash_stream(stream):
     digest = hashlib.sha256(); count = 0
@@ -260,10 +249,8 @@ def hazard_labels(value):
 
 class Corpus:
     def __init__(self):
-        self.words, self.headwords, self.forms, self.affixes, self.glyphs = set(), set(), set(), {}, set()
-        self.definition_tokens, self.defined_heads = set(), set()
+        self.words, self.roots, self.affixes, self.glyphs = set(), set(), {}, set()
         self.records, self.legacy, self.inputs = {}, {}, {}
-        self.source_counts = {}
     def affix(self, spelling, side):
         text(spelling, 'affix spelling')
         if side not in ('prefix', 'suffix'): fail('Invalid affix side')
@@ -302,75 +289,43 @@ def read_corpus():
         profile_bytes = source.read('corpus-profile.json'); profile = parse_json(profile_bytes)
         if profile.get('profile') != PROFILE: fail('Unsupported corpus profile')
         corpus.profile_sha256 = sha(profile_bytes)
-        required_sources = {'source/oewn-2025.jsonl.gz', 'source/morphynet/eng.derivational.v1.tsv', 'source/morphynet/eng.inflectional.v1.tsv'}
-        if set(profile.get('sources', {})) != required_sources: fail('Corpus profile must pin every consumed data source')
+        required_sources = set(LISTS) | {'source/source-manifest.json', 'source/LICENSE.md', 'source/WNDB_License.txt', 'source/morphynet/NOTICE.md'}
+        if set(profile.get('sources', {})) != required_sources: fail('Corpus profile must pin exactly the spelling inputs and their provenance')
+        input_bytes = {}
         for path, expected in profile['sources'].items():
             if not isinstance(expected, str) or not re.fullmatch(r'[0-9a-f]{64}', expected): fail('Malformed source hash')
-            with source_reader(source, path) as stream: actual, count = hash_stream(stream)
-            if actual != expected: fail('Source hash mismatch: ' + path)
-            corpus.inputs[path] = {'sha256': actual, 'bytes': count}
-        metadata = {}
-        for path in ('source/source-manifest.json', 'source/morphynet/manifest.json', 'source/morphynet/source-hazards.json', 'source/LICENSE.md', 'source/WNDB_License.txt', 'source/morphynet/README.upstream.md'):
-            data = source.read(path); metadata[path] = data
-            corpus.inputs[path] = {'sha256': sha(data), 'bytes': len(data)}
-        manifest = parse_json(metadata['source/source-manifest.json'])
-        expected_files = {Path(row['path']).name: row['top_level_records'] for row in manifest['inputs']}
-        counts, seen, head_senses, defined_synsets = {}, set(), {}, set()
-        definition_rows = lexemes = senses = 0
-        with source.reader('source/oewn-2025.jsonl.gz') as compressed:
-            consumed = DigestReader(compressed)
-            with gzip.GzipFile(fileobj=consumed) as rows:
-                for line in rows:
-                    row = parse_json(line)
-                    if set(row) != {'file', 'key', 'value'}: fail('Malformed OEWN snapshot record')
-                    file, key, value = row['file'], text(row['key'], 'OEWN key'), row['value']
-                    if file not in expected_files or (file, key) in seen: fail('Unexpected or repeated OEWN item')
-                    seen.add((file, key)); counts[file] = counts.get(file, 0) + 1
-                    if file.startswith('entries-'):
-                        if not isinstance(value, dict): fail('Malformed OEWN lexical item')
-                        corpus.headwords.add(key); links = head_senses.setdefault(key, set())
-                        for entry in value.values():
-                            if not isinstance(entry, dict): fail('Malformed OEWN lexical entry')
-                            lexemes += 1; forms = entry.get('form', [])
-                            if not isinstance(forms, list): fail('Malformed OEWN form array')
-                            for form in forms: corpus.forms.add(text(form, 'OEWN listed form'))
-                            for sense in entry.get('sense', []):
-                                links.add(text(sense['synset'], 'sense synset')); senses += 1
-                    elif file != 'frames.yaml':
-                        if not isinstance(value, dict) or not isinstance(value.get('definition', []), list): fail('Malformed OEWN synset')
-                        definitions = value.get('definition', [])
-                        if definitions: defined_synsets.add(key)
-                        for definition in definitions:
-                            definition = text(definition, 'OEWN definition'); definition_rows += 1
-                            corpus.definition_tokens.update(definition.split()); corpus.glyphs.update(definition)
-            if consumed.digest.hexdigest() != profile['sources']['source/oewn-2025.jsonl.gz']: fail('Consumed OEWN source hash mismatch')
-        if counts != expected_files: fail('Incomplete OEWN snapshot file inventory')
-        if sum(counts.values()) != manifest['counts']['snapshot_records']: fail('OEWN snapshot record count mismatch')
-        corpus.defined_heads = {head for head, links in head_senses.items() if links & defined_synsets}
-        corpus.source_counts['oewn'] = {'files': len(counts), 'snapshot_records': sum(counts.values()), 'headword_spellings': len(head_senses), 'lexemes': lexemes, 'senses': senses, 'definition_rows': definition_rows}
-        del seen, head_senses, defined_synsets
-        morph_manifest = parse_json(metadata['source/morphynet/manifest.json'])
-        for filename, columns in (('eng.derivational.v1.tsv', 6), ('eng.inflectional.v1.tsv', 4)):
-            rows_count = 0
-            with source_reader(source, 'source/morphynet/' + filename) as binary:
-                consumed = DigestReader(binary)
-                with io.TextIOWrapper(io.BufferedReader(consumed), encoding='utf-8', errors='strict', newline='') as rows:
-                    for line in rows:
-                        rows_count += 1; fields = line.removesuffix('\n').split('\t')
-                        if len(fields) != columns: fail(f'Malformed {filename} row {rows_count}')
-                        for field in fields: text(field, filename, empty=True)
-                        corpus.headwords.add(text(fields[0], filename + ' source'))
-                        corpus.forms.add(text(fields[1], filename + ' target'))
-                        if columns == 6:
-                            bare, side = text(fields[4], 'derivational affix'), fields[5]
-                            if side not in ('prefix', 'suffix'): fail('Unexpected derivational side')
-                            corpus.affix(bare + '-' if side == 'prefix' else '-' + bare, side)
-                        else:
-                            for tail in fields[3].split('|')[1:]:
-                                if tail: corpus.affix('-' + tail, 'suffix')
-                if consumed.digest.hexdigest() != profile['sources']['source/morphynet/' + filename]: fail('Consumed MorphyNet source hash mismatch')
-            if rows_count != morph_manifest['files'][filename]['rows']: fail('MorphyNet row-count mismatch')
-            corpus.source_counts[filename] = rows_count
+            data = source.read(path)
+            if sha(data) != expected: fail('Source hash mismatch: ' + path)
+            input_bytes[path] = data
+            corpus.inputs[path] = {'sha256': expected, 'bytes': len(data)}
+        manifest = parse_json(input_bytes['source/source-manifest.json'])
+        if manifest.get('schema') != 'hc.lexical-inventory/1' or set(manifest.get('inventories', {})) != set(LISTS):
+            fail('Unsupported or incomplete spelling inventory manifest')
+        inventories = {}
+        for path in LISTS:
+            data = input_bytes[path]
+            if not data.endswith(b'\n'): fail('Spelling inventory requires final LF: ' + path)
+            values = data.decode('utf-8', 'strict').split('\n')[:-1]
+            for value in values:
+                text(value, path)
+                if '\r' in value: fail('Spelling inventory cannot contain CR: ' + path)
+            if values != sorted(set(values)): fail('Spelling inventory is not unique and ordered: ' + path)
+            if manifest['inventories'][path] != {'sha256': sha(data), 'bytes': len(data), 'lines': len(values)}:
+                fail('Spelling inventory differs from its pinned manifest: ' + path)
+            inventories[path] = set(values)
+        corpus.words = inventories['words.txt']; corpus.roots = inventories['roots.txt']
+        if not corpus.roots <= corpus.words: fail('Every root/base must occur in the full word inventory')
+        ambiguous = manifest.get('affix_boundary_sides', {})
+        expected_ambiguous = {value for value in inventories['affixiates.txt'] if value.startswith('-') and value.endswith('-')}
+        if not isinstance(ambiguous, dict) or set(ambiguous) != expected_ambiguous:
+            fail('Ambiguous attachment sides must be recorded exactly')
+        for spelling in inventories['affixiates.txt']:
+            if spelling in ambiguous: side = ambiguous[spelling]
+            elif spelling.startswith('-'): side = 'suffix'
+            elif spelling.endswith('-'): side = 'prefix'
+            else: fail('Affixiate spelling has no host marker: ' + spelling)
+            if len(spelling) < 2: fail('Affixiate has no interior')
+            corpus.affix(spelling, side)
         seed_bytes = source.read('seed.json'); seed = parse_json(seed_bytes)
         corpus.inputs['seed.json'] = {'sha256': sha(seed_bytes), 'bytes': len(seed_bytes)}
         if seed.get('profile') != 'hc.gnl/1' or len(seed['atoms']) != 27 or len(seed['affixiates']) != 6 or len(seed['sequences']) != 3: fail('Original 36-record seed changed unexpectedly')
@@ -380,37 +335,31 @@ def read_corpus():
             corpus.glyphs.add(glyph); corpus.add_record(path, 'glyph', glyph)
             corpus.legacy[path] = (0, glyph.encode('utf-8'), 0, 0)
         for affix in seed['affixiates']:
+            if affix not in corpus.affixes: fail('Explicit seed affixiate is absent from the affixiate inventory')
             side = 'prefix' if affix.endswith('-') else 'suffix'; corpus.affix(affix, side)
             path = encoded_name(affix); corpus.add_record(path, 'affixiate', affix, side)
             corpus.legacy[path] = (15, affix.encode('utf-8'), 0, 0) if side == 'prefix' else (0, affix.encode('utf-8'), 0, 15)
         for sequence in seed['sequences']:
             word = text(sequence['glyphs'], 'seed word'); path = encoded_name(word)
-            corpus.words.add(word); corpus.add_record(path, 'word', word)
+            if word not in corpus.roots: fail('Explicit seed word is absent from root/base inventory')
+            corpus.add_record(path, 'word', word)
             refs = sequence['references']
             corpus.legacy[path] = (0, b'\xff' + b''.join(text(ref, 'seed reference').encode('utf-8') + b'\0' for ref in refs), len(refs), 0)
         for path in corpus.legacy:
             original = source.read(path)
             if unpack(original) != corpus.expected(path) or original != corpus.encoded(path): fail('Original gonol differs from its explicit recipe: ' + path)
             corpus.inputs[path] = {'sha256': sha(original), 'bytes': len(original)}
-    corpus.words.update(corpus.headwords); corpus.words.update(corpus.forms)
-    for surface in tuple(corpus.words): corpus.words.update(surface.split())
-    corpus.words.update(corpus.definition_tokens)
-    for word in corpus.words:
-        text(word, 'word')
-        if len(word) > 255: fail('Word exceeds one radius byte: ' + repr(word))
+    for word in corpus.roots:
+        if len(word) > 255: fail('Root/base exceeds one radius byte: ' + repr(word))
         corpus.glyphs.update(word)
     for affix in corpus.affixes: corpus.glyphs.update(affix)
-    for group in (corpus.words, corpus.headwords, corpus.forms, corpus.affixes, corpus.glyphs):
-        for value in group:
-            text(value, 'inventory value')
-            if '\n' in value or '\r' in value: fail('Inventory value cannot be represented losslessly one per line')
     for glyph in corpus.glyphs: corpus.add_record(encoded_name(glyph), 'glyph', glyph)
-    for word in corpus.words:
+    for word in corpus.roots:
         if len(word) > 1 and word not in corpus.affixes:
             corpus.add_record(corpus.word_path(word), 'word', word)
     for affix, side in corpus.affixes.items(): corpus.add_record(corpus.affix_path(affix), 'affixiate', affix, side)
-    for word in corpus.words:
-        if corpus.records[corpus.word_path(word)][1] != word: fail('Word does not share its exact catalog identity')
+    for word in corpus.roots:
+        if corpus.records[corpus.word_path(word)][1] != word: fail('Root/base does not share its exact catalog identity')
     corpus.paths = sorted(corpus.records)
     return corpus
 
@@ -420,17 +369,13 @@ def write_gzip(source, destination):
             shutil.copyfileobj(source, compressed)
 
 def materialize_metadata(corpus, stage, compressed_index=True):
-    inventories = dict(zip(LISTS, (corpus.words, corpus.headwords, corpus.forms, corpus.affixes, corpus.glyphs)))
+    inventories = dict(zip(LISTS, (corpus.words, corpus.roots, corpus.affixes)))
     output_hashes = {}
     for name, values in inventories.items():
         data = ''.join(value + '\n' for value in sorted(values)).encode('utf-8')
         (stage / name).write_bytes(data)
         output_hashes[name] = {'sha256': sha(data), 'bytes': len(data), 'lines': len(values)}
-    undefined = sorted(corpus.definition_tokens - corpus.defined_heads)
-    counts = {'words': len(corpus.words), 'headwords': len(corpus.headwords), 'forms': len(corpus.forms), 'affixiates': len(corpus.affixes), 'prefixes': sum(side == 'prefix' for side in corpus.affixes.values()), 'suffixes': sum(side == 'suffix' for side in corpus.affixes.values()), 'glyphs': len(corpus.glyphs), 'gonol_files': len(corpus.records), 'definition_tokens': len(corpus.definition_tokens), 'independently_defined_OEWN_headwords': len(corpus.defined_heads), 'definition_tokens_without_independent_definition': len(undefined)}
-    coverage = {'profile': PROFILE, 'source_counts': corpus.source_counts, 'counts': counts.copy(), 'definition_token_policy': 'exact maximal non-whitespace runs; punctuation retained', 'definition_tokens_without_independent_OEWN_definition': undefined, 'definition_closure': len(undefined) == 0, 'headwords_are_roots': False, 'source_hazards': {'file': 'source/morphynet/source-hazards.json', 'retained': True, 'word_boundary_whitespace': sorted(w for w in corpus.words if w != w.strip()), 'affix_boundary_hyphens': sorted(a for a in corpus.affixes if a.startswith('-') and a.endswith('-')), 'marked_affix_fields': sorted(a for a in corpus.affixes if '#' in a or '&amp;' in a)}, 'hmmm': ['Coverage is complete for the pinned source inputs, not all possible English.', 'Raw morphology and anomalous strings are retained, not promoted into geometric rules.', 'No missing glossary definition is invented.']}
-    data = json_bytes(coverage); (stage / 'corpus-coverage.json').write_bytes(data)
-    output_hashes['corpus-coverage.json'] = {'sha256': sha(data), 'bytes': len(data)}
+    counts = {'words': len(corpus.words), 'roots': len(corpus.roots), 'affixiates': len(corpus.affixes), 'prefixes': sum(side == 'prefix' for side in corpus.affixes.values()), 'suffixes': sum(side == 'suffix' for side in corpus.affixes.values()), 'glyphs': len(corpus.glyphs), 'gonol_files': len(corpus.records)}
     index = stage / 'INDEX.jsonl'; total_bytes = 0
     with index.open('xb') as output:
         for path in corpus.paths:
@@ -439,7 +384,7 @@ def materialize_metadata(corpus, stage, compressed_index=True):
     if compressed_index:
         with index.open('rb') as source: write_gzip(source, stage / 'corpus-index.jsonl.gz')
     counts['gonol_bytes'] = total_bytes
-    core = {'profile': PROFILE, 'profile_sha256': corpus.profile_sha256, 'inputs': corpus.inputs, 'counts': counts, 'inventories': output_hashes, 'index': {'file': 'INDEX.jsonl', 'sha256': index_sha, 'bytes': index_bytes, 'records': len(corpus.records)}, 'archive_order': 'gonol paths sorted by exact Unicode spelling, then INDEX.jsonl and MANIFEST.json', 'default_extraction': 'English/build/gonols', 'runtime_packages': [], 'scope': 'Exact source coverage and binary/radial construction, without inferred morphology or definition closure.'}
+    core = {'profile': PROFILE, 'profile_sha256': corpus.profile_sha256, 'inputs': corpus.inputs, 'counts': counts, 'inventories': output_hashes, 'index': {'file': 'INDEX.jsonl', 'sha256': index_sha, 'bytes': index_bytes, 'records': len(corpus.records)}, 'archive_order': 'gonol paths sorted by exact Unicode spelling, then INDEX.jsonl and MANIFEST.json', 'default_extraction': 'English/build/gonols', 'runtime_packages': [], 'scope': 'Complete pinned word inventory; gonols only for roots/bases, affixiates and required glyphs. No glossary or source morphology relations.'}
     (stage / 'MANIFEST.json').write_bytes(json_bytes(core))
     return core
 
@@ -506,7 +451,7 @@ def verify_bundle(directory, corpus, expected):
         actual_parts = {name for name in os.listdir(actual.fd) if name.startswith('gonols.tar.gz.part-')}
         if actual_parts != {part['file'] for part in manifest['archive']['parts']}:
             fail('Archive part inventory is not an exact bijection')
-        for name in LISTS + ('corpus-coverage.json',):
+        for name in LISTS:
             with actual.reader(name) as source: actual_value = hash_stream(source)
             with (expected / name).open('rb') as source: expected_value = hash_stream(source)
             if actual_value != expected_value: fail('Inventory differs from source reconstruction: ' + name)
@@ -535,7 +480,7 @@ def verify_bundle(directory, corpus, expected):
             if (decoded_stream.digest.hexdigest(), decoded_stream.count) != (canonical.digest.hexdigest(), canonical.count):
                 fail('Complete decoded TAR differs from canonical source construction')
         if next(expected_names, None) is not None or checked != len(corpus.records): fail('Archive omits records')
-    return {'profile': PROFILE, 'result': 'PASS', 'gonol_files': checked, 'words': len(corpus.words), 'affixiates': len(corpus.affixes), 'glyphs': len(corpus.glyphs), 'omissions': 0}
+    return {'profile': PROFILE, 'result': 'PASS', 'gonol_files': checked, 'words': len(corpus.words), 'roots': len(corpus.roots), 'affixiates': len(corpus.affixes), 'glyphs': len(corpus.glyphs), 'omissions': 0}
 
 def make_expected(corpus, stage):
     core = materialize_metadata(corpus, stage)
@@ -580,7 +525,7 @@ def preflight_joined_archive(stage, directory):
 
 def build(directory):
     corpus = read_corpus()
-    print(json.dumps({'stage': 'source_inventory', 'words': len(corpus.words), 'affixiates': len(corpus.affixes), 'glyphs': len(corpus.glyphs), 'gonol_files': len(corpus.records)}), file=sys.stderr, flush=True)
+    print(json.dumps({'stage': 'source_inventory', 'words': len(corpus.words), 'roots': len(corpus.roots), 'affixiates': len(corpus.affixes), 'glyphs': len(corpus.glyphs), 'gonol_files': len(corpus.records)}), file=sys.stderr, flush=True)
     with tempfile.TemporaryDirectory(prefix='hc-corpus-build-') as temporary:
         stage = Path(temporary); manifest = make_expected(corpus, stage)
         # Every binary is independently decoded before persistent publication.

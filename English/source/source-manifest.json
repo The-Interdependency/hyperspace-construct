@@ -1,523 +1,64 @@
 {
-  "schema": "hc.source-snapshot/1",
-  "source": {
-    "repository": "globalwordnet/english-wordnet",
-    "url": "https://github.com/globalwordnet/english-wordnet",
-    "release": "2025",
-    "commit": "dc343f2683279ecbb13fab4e2fd778d7b162d287",
-    "path": "src/yaml",
-    "tree_sha256": "fa25178ef1f1150d1ccf85d4a24feb909491272ba94db8ab19a5b1c49db94f93",
-    "tree_hash_recipe": "SHA-256 of concatenated sorted source paths as UTF-8, NUL, raw 32-byte file SHA-256, LF; all 73 inputs are listed below"
+  "affix_boundary_sides": {
+    "--": "suffix"
   },
-  "normalization": {
-    "file": "oewn-2025.jsonl.gz",
-    "schema": "one JSON object per top-level YAML item: {file,key,value}",
-    "file_order": "source filename ascending",
-    "item_order": "original YAML mapping order",
-    "mapping_order": "retained at every level",
-    "array_order": "retained exactly",
-    "unicode": "UTF-8, no normalization or case folding",
-    "json": "compact separators; ensure_ascii=false; allow_nan=false; one LF per record",
-    "gzip": {
-      "mtime": 0,
-      "original_filename": "",
-      "compression_level": 9
+  "affix_boundary_sides_scope": "Only spellings marked at both ends require explicit retained host-side disambiguation; ordinary prefix/suffix markers determine the others.",
+  "inventories": {
+    "affixiates.txt": {
+      "bytes": 16469,
+      "lines": 2304,
+      "sha256": "c6c77eced406747fc44b14b0df861590af2c8c3bfc629a83fea1181341e3d889"
     },
-    "uncompressed_bytes": 53504285,
-    "uncompressed_sha256": "5b7d4baf727574b97736f6e8f9d7fd5091ea3dd91cf4ecab37dd30c944a6e3aa",
-    "compressed_bytes": 9271681,
-    "compressed_sha256": "6def97c3e02a4dac47ea27c3fb77cfec3d63e066bb803d29820221b6a63a6262",
-    "tooling": {
-      "python": "3.12.16",
-      "pyyaml": "6.0.3",
-      "yaml_loader": "CSafeLoader with duplicate mapping-key rejection",
-      "zlib": "1.4",
-      "scope": "one-time source normalization; not an HC runtime dependency"
+    "roots.txt": {
+      "bytes": 5433691,
+      "lines": 471714,
+      "sha256": "776d657ceb1eb30df079c77086596a6061a33a566f0824f76155d3ebe7470241"
+    },
+    "words.txt": {
+      "bytes": 8155344,
+      "lines": 715652,
+      "sha256": "50a529163425e8d0667e33bc302ef67c038ec058e81f21800d078e08ce458b1b"
     }
   },
-  "counts": {
-    "source_files": 73,
-    "snapshot_records": 235567,
-    "headword_spellings": 128009,
-    "lexemes_headword_and_pos": 135969,
-    "listed_form_spellings": 4411,
-    "headwords_and_listed_forms": 131798,
-    "senses": 185129,
-    "synsets": 107519,
-    "definition_rows": 107524,
-    "unique_definition_strings": 107524,
-    "verb_frames": 39,
-    "headwords_forms_and_definition_whitespace_token_union": 175433,
-    "unicode_scalars_in_that_union": 118
-  },
-  "licenses": [
+  "origins": [
     {
-      "path": "LICENSE.md",
-      "sha256": "672cc8b5663e8dc74c4b07a9dcf477193853575b119908fd3dc0aeeb60a9dbbb",
-      "bytes": 19863
+      "commit": "dc343f2683279ecbb13fab4e2fd778d7b162d287",
+      "input_files": 73,
+      "license": "CC-BY-4.0 with Princeton WordNet notices",
+      "normalized_snapshot_sha256": "6def97c3e02a4dac47ea27c3fb77cfec3d63e066bb803d29820221b6a63a6262",
+      "release": "2025",
+      "repository": "globalwordnet/english-wordnet",
+      "source_tree_sha256": "fa25178ef1f1150d1ccf85d4a24feb909491272ba94db8ab19a5b1c49db94f93",
+      "url": "https://github.com/globalwordnet/english-wordnet"
     },
     {
-      "path": "WNDB_License.txt",
-      "sha256": "df30ec18fbabcdaf031b79ea026d3e6b959010cffe6dd7be9ac137822175b904",
-      "bytes": 1740
+      "commit": "378144f64df58c78db5245af19d16a511ccecf3a",
+      "inputs": {
+        "eng.derivational.v1.tsv": {
+          "bytes": 8169109,
+          "rows": 225131,
+          "sha256": "5920edacc1888b14464fc5cd96beea0a721221d56d1dc0e49de22f4c7c537c50"
+        },
+        "eng.inflectional.v1.tsv": {
+          "bytes": 21455254,
+          "rows": 649593,
+          "sha256": "6295cd9a0e72e260298d8d80dc1e512e5d37ea44617dd2df6fbeef02f50bcc3f"
+        }
+      },
+      "license": "CC-BY-SA-3.0",
+      "release": "English v1",
+      "repository": "kbatsuren/MorphyNet",
+      "url": "https://github.com/kbatsuren/MorphyNet"
     }
   ],
-  "inputs": [
-    {
-      "path": "src/yaml/adj.all.yaml",
-      "bytes": 3333131,
-      "sha256": "aeaf812c01f55cac17f1de2b8968047caecc985f9d43abb5d3464474e1c61869",
-      "top_level_records": 14496
-    },
-    {
-      "path": "src/yaml/adj.pert.yaml",
-      "bytes": 602887,
-      "sha256": "020c569719e9b5b10501fa454d556c90db5f48578bc8605ddc520af1edee1e1f",
-      "top_level_records": 3663
-    },
-    {
-      "path": "src/yaml/adj.ppl.yaml",
-      "bytes": 10127,
-      "sha256": "1d01d4de301407c7bf1dcbde1c02e01ad22fef1a9be086d3812afeddf162f684",
-      "top_level_records": 60
-    },
-    {
-      "path": "src/yaml/adv.all.yaml",
-      "bytes": 675035,
-      "sha256": "263f395225c4d9ca8588b7772b4314acb9095dc1c426fa269ffef3840894dbdb",
-      "top_level_records": 3615
-    },
-    {
-      "path": "src/yaml/entries-0.yaml",
-      "bytes": 30645,
-      "sha256": "4ba5388b40700646dedeb181c322ebac0b86f354aaf599a4b2cfb9d968995994",
-      "top_level_records": 310
-    },
-    {
-      "path": "src/yaml/entries-a.yaml",
-      "bytes": 1595326,
-      "sha256": "ce617e88e2865295c281667a4c84e48c3bfc389589e77457d2b91d5fc5d91ab4",
-      "top_level_records": 8912
-    },
-    {
-      "path": "src/yaml/entries-b.yaml",
-      "bytes": 1308850,
-      "sha256": "a9b0477d6706549b47137a9fcf5ca04ca83ed66c3d36e3b3a3cc045f710f3442",
-      "top_level_records": 7788
-    },
-    {
-      "path": "src/yaml/entries-c.yaml",
-      "bytes": 2391008,
-      "sha256": "0169a696f9d6657bd4261ab00c02f81e2c214ce5d748ed6d269debe11d22c3e5",
-      "top_level_records": 12798
-    },
-    {
-      "path": "src/yaml/entries-d.yaml",
-      "bytes": 1359389,
-      "sha256": "38520be6b7a7519bd77b61662481227b7ab94120a827c94f165b041364c7cf60",
-      "top_level_records": 6420
-    },
-    {
-      "path": "src/yaml/entries-e.yaml",
-      "bytes": 888886,
-      "sha256": "a22fd769bcd0e25578bfcef2c49c9166f151d2b94c5e3c9147d68b48bd06dce7",
-      "top_level_records": 4704
-    },
-    {
-      "path": "src/yaml/entries-f.yaml",
-      "bytes": 1010476,
-      "sha256": "a8e500ed2ca33c407c9560a7c0a10e7f3a6ff72c2ac21bd053533b265fb858c6",
-      "top_level_records": 5377
-    },
-    {
-      "path": "src/yaml/entries-g.yaml",
-      "bytes": 744260,
-      "sha256": "2beb9b85d6713889f0dbc9dc4930a75a2f89ecc884eb5816d8ad821b5bc6b415",
-      "top_level_records": 4420
-    },
-    {
-      "path": "src/yaml/entries-h.yaml",
-      "bytes": 837108,
-      "sha256": "6484353c85242d8113ee204d0dc16c380936b6a8c202f510416dfc5fa6b7ea27",
-      "top_level_records": 5086
-    },
-    {
-      "path": "src/yaml/entries-i.yaml",
-      "bytes": 881800,
-      "sha256": "97225a1c1e6fd00d6679466010f5cf255341f6a738a9b04764c34204f28f74ee",
-      "top_level_records": 4300
-    },
-    {
-      "path": "src/yaml/entries-j.yaml",
-      "bytes": 190135,
-      "sha256": "048659ba0ddc38792efa85603bdd77cc22392b41502ffc3beb4d9c86f86c98aa",
-      "top_level_records": 1082
-    },
-    {
-      "path": "src/yaml/entries-k.yaml",
-      "bytes": 182797,
-      "sha256": "803dc6a85a6875bec379840e0e389ccca76ab179a3b6aa3b515f65f5f746de28",
-      "top_level_records": 1265
-    },
-    {
-      "path": "src/yaml/entries-l.yaml",
-      "bytes": 789191,
-      "sha256": "3ba1aacbf1e2b0be3b1e64a140964ef9106b01dc5018a8594d9a87a8cac165f5",
-      "top_level_records": 4843
-    },
-    {
-      "path": "src/yaml/entries-m.yaml",
-      "bytes": 1196204,
-      "sha256": "4dbcd85f79a2512ceb77723b2cc19850e0c464de828b432696577418fc896ed3",
-      "top_level_records": 7127
-    },
-    {
-      "path": "src/yaml/entries-n.yaml",
-      "bytes": 492668,
-      "sha256": "d163f5639f2017e6a96ecb9436772b263ad8bd0918a3a959a586c4847458c453",
-      "top_level_records": 3131
-    },
-    {
-      "path": "src/yaml/entries-o.yaml",
-      "bytes": 554525,
-      "sha256": "1aed229d0853baec34db7f585bdc008072a2883ea98f23df86c537689c642dd4",
-      "top_level_records": 3101
-    },
-    {
-      "path": "src/yaml/entries-p.yaml",
-      "bytes": 1891028,
-      "sha256": "4036164f4d78855ab26880d93c466b9bca46256a47defa134fb939c95b9f7cf2",
-      "top_level_records": 10455
-    },
-    {
-      "path": "src/yaml/entries-q.yaml",
-      "bytes": 104289,
-      "sha256": "eb43f7009517a66a93b123dca82221cc7174a09ddf1a214849ed819789f506b9",
-      "top_level_records": 545
-    },
-    {
-      "path": "src/yaml/entries-r.yaml",
-      "bytes": 1155522,
-      "sha256": "2a8670a2970c0970bdadaff0457b8938688c4ee7f955620bf9ad0f8d4138ae9c",
-      "top_level_records": 5541
-    },
-    {
-      "path": "src/yaml/entries-s.yaml",
-      "bytes": 2740765,
-      "sha256": "2f22ff6ded8667fe1041e44a48b65c41b172e0edb0cccab05fb61d44a9dcf246",
-      "top_level_records": 14453
-    },
-    {
-      "path": "src/yaml/entries-t.yaml",
-      "bytes": 1183147,
-      "sha256": "801a85c74f06296004128bb004d9ceb3c21f4d171f5b197fb1d3e1f9c2cb93f2",
-      "top_level_records": 6659
-    },
-    {
-      "path": "src/yaml/entries-u.yaml",
-      "bytes": 538698,
-      "sha256": "ff96bdf15b44da8f3964849658b9a4b89a704554bc69dd3d7927669ce5535276",
-      "top_level_records": 3181
-    },
-    {
-      "path": "src/yaml/entries-v.yaml",
-      "bytes": 369396,
-      "sha256": "33108bb0fd915178579d73ce1bb20d621beffb3fb66f015ca4393c9baf64f786",
-      "top_level_records": 2115
-    },
-    {
-      "path": "src/yaml/entries-w.yaml",
-      "bytes": 580706,
-      "sha256": "3632e2b2d65ef262c797979a8713f7396ae2c623483dd689bcbce8cbe2447e5c",
-      "top_level_records": 3414
-    },
-    {
-      "path": "src/yaml/entries-x.yaml",
-      "bytes": 19623,
-      "sha256": "c000c8375f00f23a7278be8e359d9b16f81585d306032e975a083d78067e6d28",
-      "top_level_records": 188
-    },
-    {
-      "path": "src/yaml/entries-y.yaml",
-      "bytes": 66771,
-      "sha256": "fee8b6947c35430ea5fdb1608fb1c54da844c9b00695b2b75788399afc159f13",
-      "top_level_records": 462
-    },
-    {
-      "path": "src/yaml/entries-z.yaml",
-      "bytes": 47589,
-      "sha256": "5299067400ccd13b410cfeb7a630bc071dff72e9b8c942532d2fdab497792eee",
-      "top_level_records": 332
-    },
-    {
-      "path": "src/yaml/frames.yaml",
-      "bytes": 1527,
-      "sha256": "f3a7d20e6964cd9b95a5a674aa076be1aacb9c0a4c7dd2e5cb704da44bd260c1",
-      "top_level_records": 39
-    },
-    {
-      "path": "src/yaml/noun.Tops.yaml",
-      "bytes": 11677,
-      "sha256": "184b94b35eaa1d3b2421ff4caaf2d926d55242e34077a69398e76dcee4f0b447",
-      "top_level_records": 51
-    },
-    {
-      "path": "src/yaml/noun.act.yaml",
-      "bytes": 1419977,
-      "sha256": "7072653fc940511beea7ea73a1ca7845172946088f4805553a721477e3867818",
-      "top_level_records": 6566
-    },
-    {
-      "path": "src/yaml/noun.animal.yaml",
-      "bytes": 1007276,
-      "sha256": "e45e05e1079f47f410ecacb3ff7a01a41f8b35b69de488863d8066fc12fc4f0d",
-      "top_level_records": 4654
-    },
-    {
-      "path": "src/yaml/noun.artifact.yaml",
-      "bytes": 2519313,
-      "sha256": "1a09ce8b27cd9c91ac9ec0944fd0326c5f26574db1ecdfaa6a5bc2c1e617cf96",
-      "top_level_records": 11985
-    },
-    {
-      "path": "src/yaml/noun.attribute.yaml",
-      "bytes": 736865,
-      "sha256": "f66e6936dfbbe07550764c59753e5e00cc8c762eee010c80a6419683e4a09f27",
-      "top_level_records": 3329
-    },
-    {
-      "path": "src/yaml/noun.body.yaml",
-      "bytes": 466319,
-      "sha256": "1a764c95bf274c244bc4044c4866e215b4fe9a8aaf60d6eac9a016eb3d3832cc",
-      "top_level_records": 2036
-    },
-    {
-      "path": "src/yaml/noun.cognition.yaml",
-      "bytes": 763625,
-      "sha256": "e5e5569bfca3dcf6307f63c9b4026c4ddbde14dd03c0b062b778a6eb85cef634",
-      "top_level_records": 3148
-    },
-    {
-      "path": "src/yaml/noun.communication.yaml",
-      "bytes": 1290271,
-      "sha256": "01e0327b757d51bb16473ecd15a5abaa21c833c5e5c92253c4ab52d90ae8ae0d",
-      "top_level_records": 5714
-    },
-    {
-      "path": "src/yaml/noun.event.yaml",
-      "bytes": 227498,
-      "sha256": "e5b6a03636fcd23108f718f5f1f609eb9c117249f4bdb827907294e70e9ff1c1",
-      "top_level_records": 1078
-    },
-    {
-      "path": "src/yaml/noun.feeling.yaml",
-      "bytes": 84715,
-      "sha256": "d5fb573f2095059cf581865a602541a19738bb8db63da4dbb63fb0e0006fd5e3",
-      "top_level_records": 432
-    },
-    {
-      "path": "src/yaml/noun.food.yaml",
-      "bytes": 503122,
-      "sha256": "280089ff57ea13e53581c10e10812f4c08afda4639023e65f4e84770ae75e6c7",
-      "top_level_records": 2670
-    },
-    {
-      "path": "src/yaml/noun.group.yaml",
-      "bytes": 604728,
-      "sha256": "f14929df3f9e0c7d0846066bb70e1178ee0cdd67712303ce7a331c02f55f6eee",
-      "top_level_records": 2579
-    },
-    {
-      "path": "src/yaml/noun.location.yaml",
-      "bytes": 185580,
-      "sha256": "21dd7ec34058165caff2ccdb4a7bd9421baa0eb53a97820a0d9aaa8772130ef0",
-      "top_level_records": 875
-    },
-    {
-      "path": "src/yaml/noun.motive.yaml",
-      "bytes": 8683,
-      "sha256": "52adf22add35f822da40f1392e3b329f7254d6e6b697aeaaff8d2ba716bd6d90",
-      "top_level_records": 41
-    },
-    {
-      "path": "src/yaml/noun.object.yaml",
-      "bytes": 166237,
-      "sha256": "8b986671dbba5f098ee51fe29e2496a741f865e056bb70daa8e38c4a082b98f4",
-      "top_level_records": 809
-    },
-    {
-      "path": "src/yaml/noun.person.yaml",
-      "bytes": 1506570,
-      "sha256": "f00a116b752f83d2e837e864d26e0173181dae065c76f0053e30010f5f204e0c",
-      "top_level_records": 7848
-    },
-    {
-      "path": "src/yaml/noun.phenomenon.yaml",
-      "bytes": 149386,
-      "sha256": "121d4b10370f75bcfce95c25b8221adc7fbca09fdcd68a573c284250ab493603",
-      "top_level_records": 653
-    },
-    {
-      "path": "src/yaml/noun.plant.yaml",
-      "bytes": 1445400,
-      "sha256": "7cdd184cc45ad7d940c7abed7dc69c6347b4df74fcff0165014ec30f3165acd1",
-      "top_level_records": 5588
-    },
-    {
-      "path": "src/yaml/noun.possession.yaml",
-      "bytes": 245847,
-      "sha256": "a64aa6af264d72eaa204b3e02d42aff5a01923dc49b24c296b70eab4a956b7d2",
-      "top_level_records": 1118
-    },
-    {
-      "path": "src/yaml/noun.process.yaml",
-      "bytes": 186983,
-      "sha256": "103575cb13c93bd83fe5bb05385de82e6517889319bf1d72bb86e82a0f7feb99",
-      "top_level_records": 799
-    },
-    {
-      "path": "src/yaml/noun.quantity.yaml",
-      "bytes": 277681,
-      "sha256": "ebd258de24b4669ce475ee34d8a1f98d66535ba33b27d3fc2a5115e733fcc11e",
-      "top_level_records": 1340
-    },
-    {
-      "path": "src/yaml/noun.relation.yaml",
-      "bytes": 104982,
-      "sha256": "816e378bb833516014e950f80865c760c8a01102af398053ba2845f61feaa9c2",
-      "top_level_records": 455
-    },
-    {
-      "path": "src/yaml/noun.shape.yaml",
-      "bytes": 78468,
-      "sha256": "dab51d387e52c5489d2cc16327d49f98333eff22189775ff7ff6e6ce054e9a74",
-      "top_level_records": 367
-    },
-    {
-      "path": "src/yaml/noun.state.yaml",
-      "bytes": 803771,
-      "sha256": "eb0c6194cfd8f8905efd3e2fbcdb4793701fbbaf790ba0b9499f47061ceaf70a",
-      "top_level_records": 3593
-    },
-    {
-      "path": "src/yaml/noun.substance.yaml",
-      "bytes": 699739,
-      "sha256": "811435e2a317cebcd132a8f6126c1761880e2ecd94bde80a06bc8ff7cd33b81c",
-      "top_level_records": 3142
-    },
-    {
-      "path": "src/yaml/noun.time.yaml",
-      "bytes": 218991,
-      "sha256": "aaaba07908d8910bc69a846979afff96920c2fd6604aa45ce0153a3707c192ee",
-      "top_level_records": 994
-    },
-    {
-      "path": "src/yaml/verb.body.yaml",
-      "bytes": 112938,
-      "sha256": "a909d70d60e7fee3e51e1a1b8093aa58d19b25eb8374e1c547d9459067079a16",
-      "top_level_records": 550
-    },
-    {
-      "path": "src/yaml/verb.change.yaml",
-      "bytes": 501176,
-      "sha256": "4d6d6088702c9a04452d6dcc2884acb3b39da49f9e50091d907d885ba925c8da",
-      "top_level_records": 2389
-    },
-    {
-      "path": "src/yaml/verb.cognition.yaml",
-      "bytes": 154628,
-      "sha256": "908c5b4d1fcd079b8ad9d7c97ecbfda7f7b29975c8f394b4abdfe9552873cc7c",
-      "top_level_records": 697
-    },
-    {
-      "path": "src/yaml/verb.communication.yaml",
-      "bytes": 332405,
-      "sha256": "2cec41a4eb96cb12a5fc9e7c1fdc48f971ffe1e4d3ac9ea20f0afb3d282ab525",
-      "top_level_records": 1564
-    },
-    {
-      "path": "src/yaml/verb.competition.yaml",
-      "bytes": 91196,
-      "sha256": "3bdd97919eddbcf4493999d46b981fe4be088beb3a06e49fd1f95de82f91d824",
-      "top_level_records": 460
-    },
-    {
-      "path": "src/yaml/verb.consumption.yaml",
-      "bytes": 51753,
-      "sha256": "005042d49b86fd740ec776144b9bfff4e5236c4f856bc89d2cd8b810d0755b07",
-      "top_level_records": 246
-    },
-    {
-      "path": "src/yaml/verb.contact.yaml",
-      "bytes": 431800,
-      "sha256": "1a3fca272e4185f27690e05bb82fec64ad37f198ce37ec913bc436a4d13d9419",
-      "top_level_records": 2202
-    },
-    {
-      "path": "src/yaml/verb.creation.yaml",
-      "bytes": 147217,
-      "sha256": "ee93714a0ab76cc1cdc38c44c31e8a52ed5274395167c62e45247b2fc2713987",
-      "top_level_records": 698
-    },
-    {
-      "path": "src/yaml/verb.emotion.yaml",
-      "bytes": 73707,
-      "sha256": "3c731bf49e4dcd48625de2b057352586e659ad737f5f073c117412641cdccb72",
-      "top_level_records": 345
-    },
-    {
-      "path": "src/yaml/verb.motion.yaml",
-      "bytes": 288006,
-      "sha256": "18540f14b331298b7a8e14c8b2b3d9a280609a31cbf64919b381c9aeeb44680e",
-      "top_level_records": 1409
-    },
-    {
-      "path": "src/yaml/verb.perception.yaml",
-      "bytes": 97625,
-      "sha256": "6cbe7c7e87490cf5541425fd11381d6556140d6959dcb8a4442a4dddd0bfb1c5",
-      "top_level_records": 464
-    },
-    {
-      "path": "src/yaml/verb.possession.yaml",
-      "bytes": 176597,
-      "sha256": "caa289e93798b0f92e62705aea62227deff92629db24478017cb505479dfc500",
-      "top_level_records": 847
-    },
-    {
-      "path": "src/yaml/verb.social.yaml",
-      "bytes": 242940,
-      "sha256": "d0bc7620c30305592d0f8cf77e4119ab1cf12fcee93f4269341df017acdb4895",
-      "top_level_records": 1112
-    },
-    {
-      "path": "src/yaml/verb.stative.yaml",
-      "bytes": 166375,
-      "sha256": "04a7c3cc3f4d3b1585b11fa00c6574f4162063328f5f652b867e3a48ff35d346",
-      "top_level_records": 758
-    },
-    {
-      "path": "src/yaml/verb.weather.yaml",
-      "bytes": 17135,
-      "sha256": "50853e0c2c60dae522b6e078cb39fa226d8026f8a7b350f0efe172ce6f9b3b47",
-      "top_level_records": 80
-    }
-  ],
-  "verification": {
-    "independent_source_reread": true,
-    "decoded_records_compared": 235567,
-    "comparison": "all value types, scalar values, mapping key order, and array order match independently reopened YAML sources",
-    "duplicate_mapping_keys": "rejected",
-    "unrepresentable_JSON_values": "rejected"
+  "projection": {
+    "affixiates.txt": "Existing side-qualified affix spellings retained byte-for-byte: derivational affix fields, nonempty post-stem segmentation tails, and the six specified affixiates. This inventory is spelling and attachment-side data, not executable source morphology.",
+    "ordering": "Exact scalar order; one UTF-8 spelling per LF-delimited line; no Unicode normalization or case folding.",
+    "retained_semantics": "Only spellings and attachment sides are retained; glossary content and source relation tables were removed.",
+    "roots.txt": "Existing headword/lemma field union retained byte-for-byte as lexical construction bases. Root means a stored base here, not a claim that a spelling is morphologically irreducible.",
+    "source_anomalies": "Exact spellings are retained, including source markup and boundary whitespace. Record-level spelling flags identify these without attaching source meanings.",
+    "words.txt": "Existing complete exact-spelling union retained byte-for-byte: OEWN headwords/listed forms, MorphyNet source/target strings, maximal non-whitespace tokens collected from those strings and the prior OEWN text, and explicit seed words. The list assigns no meanings or operations."
   },
-  "scope": {
-    "retained": "every field and value from all 73 YAML inputs, including definitions, examples, forms, senses, relations, pronunciations and verb frames",
-    "not_claimed": [
-      "all possible English words or forms",
-      "morphological root classification",
-      "complete English affix inventory",
-      "a definition for every definition token",
-      "semantic or geometric inference"
-    ],
-    "runtime_dependencies_added": []
-  }
+  "schema": "hc.lexical-inventory/1",
+  "scope": "Complete retained pinned spelling inventory; this is not a claim to enumerate every possible English expression."
 }

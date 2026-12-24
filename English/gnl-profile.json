@@ -53,14 +53,12 @@
       "exact radial-depth relations"
     ],
     "unestablished": [
-      "affixiate operator application",
-      "automatic geometric insertion",
       "autocomplete ranking",
       "fully oriented exit placement",
-      "closed glossary definitions",
       "multiple constructions of one spelling"
     ],
-    "full_corpus": "corpus-profile.json and corpus-manifest.json; original36 remain exact regression fixtures"
+    "full_corpus": "corpus-profile.json (hc.corpus/2) and corpus-manifest.json; original 36 remain exact regression fixtures",
+    "construction_set": "roots.txt, affixiates.txt, and their required glyph records; words.txt retains the complete spelling inventory"
   },
   "file_plan": {
     "src/gnl-bits.js": "envelope codec",
@@ -84,7 +82,14 @@
   "rollback": "Revert additive .gnl commit.",
   "hmmm": [
     "14 operation codes unassigned",
-    "Explicit recipes do not prove an inflection operator",
+    "A stored construction does not select a spelling change",
     "Case-sensitive, Unicode-preserving filesystem required; NUL framing remains bounded."
-  ]
+  ],
+  "operator_boundaries": {
+    "word": "English/word.opr: affix-call spelling changes, their locations, and observed alternatives; separate from .gnl construction data",
+    "reserved_filenames": [
+      "English/punctuation.opr",
+      "English/sentence.opr"
+    ]
+  }
 }
