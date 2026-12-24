@@ -1,12 +1,15 @@
-# GNL: the first file profile
+# GNL file profile and corpus transport
 
-Each gonol has one file named `<glyphs>.gnl`. This profile implements the first
-HC records and their references. It does not claim a complete English corpus,
-a general inflection engine, or geometric recovery of meaning.
+Each gonol has one logical file named `<glyphs>.gnl`. The binary envelope is
+shared by the original records and the root/affixiate construction catalog.
+`English/corpus-manifest.json` records the exact catalog inventory. Word
+spellings remain in `English/words.txt`; construction bases come from
+`English/roots.txt`, and affixiates from `English/affixiates.txt`. The files
+contain construction data, not glossary definitions.
 
 ## Specified construction
 
-The user specified these meanings:
+The user specified these fields and relations:
 
 - Characters use UTF-8.
 - A four-bit field at each side describes that side's behavior: `0000` means
@@ -28,8 +31,8 @@ The user specified these meanings:
 In this first profile, a sequential word's ordered reference occurrences have
 local depths 1 through N, and its one final radius byte records N. Affixiate
 reference occurrences have local depth zero, and the affixiate's radius byte is
-zero. A leaf character also has depth zero. Referenced definitions retain their
-interiors; reusing a definition does not merge its distinct occurrences.
+zero. A leaf character also has depth zero. Referenced records retain their
+interiors; reusing a record does not merge its distinct occurrences.
 
 ## Binary envelope
 
@@ -69,8 +72,9 @@ References are ordered and may repeat. Resolution uses exact filenames in the
 same catalog. Missing references and cycles are errors. Sequence filenames must
 match the exact spelling of their resolved constituents. Ordinary atoms and
 sequences require the ratified affixable-on-both-sides codes. Invalid UTF-8, empty
-references, missing terminators, and references that escape a single filename
-component are rejected. Reference records carry no per-reference radius bytes.
+references and missing terminators are rejected. Filesystem loaders encode
+reserved characters and confine file access to the declared catalog. Reference
+records carry no per-reference radius bytes.
 
 ### `running.gnl`
 
@@ -109,12 +113,12 @@ and right behavior fifteen packs into these **six bytes**:
 The seeded `-ing.gnl` uses this original six-byte form. Each interior UTF-8
 glyph resolves to its existing single-glyph file (`i.gnl`, `n.gnl`, `g.gnl`)
 with full local radius. The glyph supplies its exact filename key, so the
-compact literal form still reuses the letter definitions. Compound word
+compact literal form still reuses the letter records. Compound word
 records use the explicit filename-reference payload described above.
 
-## Initial catalog and file identity
+## Original records and catalog identity
 
-The first catalog has 36 files:
+The original 36 records remain byte-identical within the root/affixiate catalog:
 
 - SPACE and `a` through `z`: 27 leaf files.
 - `re-`, `de-`, `-s`, `-es`, `-ing`, and `-er`: six affixiate files.
@@ -124,13 +128,36 @@ SPACE's exact filename is **` .gnl`**, with one leading U+0020 SPACE. A leading
 hyphen is an ordinary filename character: `-ing.gnl` keeps that spelling.
 Consumers using a shell must keep such paths separate from command options.
 
-Names preserve their original code points, case, combining characters, and BOM;
-they are not silently normalized. NUL and path separators cannot be literal
-filename content. Other platforms also restrict characters or conflate names
-that differ by case or Unicode normalization. This initial catalog does not
-settle a naming scheme for every possible Unicode glyph.
+Names preserve their original code points, case, combining characters, and BOM.
+Filesystem-reserved ASCII/control characters and the percent escape marker are
+encoded as canonical uppercase `%HH` in physical names only: logical
+`A/C.gnl` becomes `A%2FC.gnl`, while literal `%2F.gnl` becomes `%252F.gnl`.
+Ordinary names remain unchanged. No case folding or Unicode normalization is
+permitted. The filesystem must preserve these distinctions. NUL remains outside
+this NUL-framed reference profile; the pinned construction lists contain no NUL.
+The separate complete character inventories include NUL as data without
+extending this `.gnl` profile.
 
-The CLI requires the catalog directory to declare `hc.gnl/1` in
+The corpus uses one flat catalog of `<escaped glyphs>.gnl` files. Required glyphs,
+roots, and affixiates can share a file. A reference `a.gnl`
+always identifies that glyph; a reference `a-.gnl` always identifies the same
+affixiate construction, even when the spelling also appears in `roots.txt`.
+No source-list label creates another construction or another set of instructions.
+Where an affix interior itself contains a hyphen, the side fields distinguish
+that literal glyph from the host-slot marker. Bare `s` and marked `-s` remain
+different spellings and different records, as specified.
+
+The root list names source headword/lemma spellings as construction bases; it
+does not claim etymological irreducibility. A spelling appearing only in
+`words.txt` is retained in that inventory without requiring a gonol. The catalog
+contains 474,102 records, including 210 required glyphs.
+
+`resolve` accepts storage-only `spellingOf` and `glyphReference` adapters for
+the reserved-character filename encoding. Its default retains the original logical-name behavior.
+Filesystem callers must use `gnl-storage.js`, not join logical names directly
+onto paths. The complete corpus's native reader is `tools/corpus-inspect.js`.
+
+The original-record CLI requires the catalog directory to declare `hc.gnl/1` in
 `gnl-profile.json`; it refuses another declared profile. The core decoder
 implements this profile explicitly.
 
@@ -138,16 +165,19 @@ The writer refuses to overwrite an existing file whose bytes differ. Existing
 references are resolved from the catalog supplied to the reader; a pinned
 repository revision identifies a particular catalog version.
 
-## Evidence boundary
+## Construction and operator boundary
 
 Successful binary round trips and reference resolution establish that the files
 retain the specified fields, ordering, multiplicity, and reusable constituents.
-They do not establish a general consonant-doubling rule, automatic completion
-ranking, an exact spatial placement or rotation of an affixiate's exit, or
-semantic inference. The existing five-circle interface remains available;
-these files do not imply new behavior in that interface.
+Affix-call spelling transformations belong in `English/word.opr`, separate from
+the `.gnl` envelope. Their evidence identifies what changes, where, and the
+observed alternatives. A stored result such as `running` does not itself select
+or execute a change.
 
-**hmmm:** The remaining operation codes, full spatial exit construction, and
-multiple admissible constructions for the same spelling remain open. The current
-single-body file profile does not yet represent those alternatives, and must not
-silently overwrite one with another.
+`English/punctuation.opr` and `English/sentence.opr` are reserved filenames for
+later structural work. The existing five-circle interface remains available;
+its fifth circle starts empty and retains only user-entered definitions. The
+construction catalog supplies no glossary.
+
+**hmmm:** The remaining fourteen side codes and full spatial exit placement
+remain unspecified. Observed spelling alternatives do not assign them meanings.

@@ -1,0 +1,62 @@
+{
+  "affixiates": "Every retained side-qualified spelling in affixiates.txt. Attachment-side ambiguity is recorded in source/source-manifest.json; no operator is executed.",
+  "archive": {
+    "compression_level": 6,
+    "file": "gonols.tar.gz",
+    "gzip_mtime": 0,
+    "index": "INDEX.jsonl",
+    "joined_local_copy": "build/gonols.tar.gz; generated local copy, not a published source artifact",
+    "manifest": "MANIFEST.json",
+    "member_mtime": 0,
+    "tar_format": "PAX",
+    "transport": "Ordered gonols.tar.gz.part-001 etc., at most 8 MiB each; external manifest pins each part and the exact concatenated archive; readers consume all parts automatically."
+  },
+  "default_extraction": "build/gonols",
+  "failures": [
+    "NUL in input",
+    "lone surrogate",
+    "non-string or malformed source fields",
+    "word longer than 255 Unicode scalars",
+    "transport path collision",
+    "source hash mismatch",
+    "archive omission or extra record",
+    "different existing output",
+    "symlink or nonregular file"
+  ],
+  "geometry": {
+    "affixiate": "literal UTF-8, radius 0, equal-radius glyph interior; suffix sides 0/15, prefix sides 15/0",
+    "glyph": "literal UTF-8, sides 0/0, radius 0",
+    "operation": "These gonol files store constructions; spelling transformations belong in word.opr.",
+    "selection": "No inferred morphological decomposition or semantic operator",
+    "word": "ordered glyph references with local depths 1..N and one final radius byte N, except exact affixiate spellings reuse that literal construction; original run/running/runner recipes retained"
+  },
+  "glyphs": "Only scalar components needed by root/base and affixiate constructions, plus the original 27 atoms. Full ASCII and UTF-8 inventories are separate.",
+  "hmmm": [
+    "Complete pinned spelling coverage does not establish every possible English expression.",
+    "Source spellings and attachment sides do not supply meanings or executable morphological rules."
+  ],
+  "profile": "hc.corpus/2",
+  "record_profile": "hc.gnl/1",
+  "roots": "Every source headword/lemma spelling retained in roots.txt as a lexical construction base; no assertion of etymological irreducibility.",
+  "runtime_packages": [],
+  "sources": {
+    "affixiates.txt": "c6c77eced406747fc44b14b0df861590af2c8c3bfc629a83fea1181341e3d889",
+    "roots.txt": "776d657ceb1eb30df079c77086596a6061a33a566f0824f76155d3ebe7470241",
+    "source/LICENSE.md": "672cc8b5663e8dc74c4b07a9dcf477193853575b119908fd3dc0aeeb60a9dbbb",
+    "source/WNDB_License.txt": "df30ec18fbabcdaf031b79ea026d3e6b959010cffe6dd7be9ac137822175b904",
+    "source/morphynet/NOTICE.md": "c70c11f1b108394b98a042636ba2174326d3c8e89339c38801d4c706ca0862d8",
+    "source/source-manifest.json": "b520d2e770d66bc5981d57f257cd1e4483f66eb2d5c8b0d8deb7ea8ec8b381c3",
+    "words.txt": "50a529163425e8d0667e33bc302ef67c038ec058e81f21800d078e08ce458b1b"
+  },
+  "transport": {
+    "additional_glyphs": "<escaped glyph>.gnl at catalog root",
+    "affixiates": "<escaped affixiate>.gnl at catalog root; the six original records remain byte-identical",
+    "case": "Preserved; extraction requires case-sensitive Unicode-preserving storage",
+    "catalog": "One flat catalog: <escaped glyphs>.gnl for every root/base, affixiate and required glyph; exact spelling has one identity.",
+    "escape": "U+0000..U+001F and ASCII <>:\"/\\|?*% use uppercase %HH; other scalars remain exact",
+    "original_records": "Original 36 root filenames and bytes are preserved",
+    "references": "FF followed by NUL-terminated UTF-8 catalog-root physical paths, never ../ traversal",
+    "words": "Only listed roots/bases have ordered word constructions; other word-list entries do not automatically receive .gnl files."
+  },
+  "words": "Complete exact-spelling inventory in words.txt; membership alone does not create a gonol or assign a meaning."
+}

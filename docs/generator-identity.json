@@ -2,7 +2,7 @@
   "node": "v24.24.0",
   "python": "3.12",
   "python_modules": {
-    "docstring_parser": "absent",
+    "docstring_parser": "sha256:d731b91406c1180972ab65067df508427469ada996b83296a9d60a3946ec8a54",
     "pyyaml": "absent",
     "tree_sitter": "absent",
     "tree_sitter_c": "absent",
@@ -14,7 +14,7 @@
   },
   "python_packages": {
     "PyYAML": "6.0.3",
-    "docstring-parser": "absent",
+    "docstring-parser": "0.18.0",
     "tree-sitter": "absent",
     "tree-sitter-c": "absent",
     "tree-sitter-cpp": "absent",

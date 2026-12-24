@@ -1,0 +1,64 @@
+{
+  "affix_boundary_sides": {
+    "--": "suffix"
+  },
+  "affix_boundary_sides_scope": "Only spellings marked at both ends require explicit retained host-side disambiguation; ordinary prefix/suffix markers determine the others.",
+  "inventories": {
+    "affixiates.txt": {
+      "bytes": 16469,
+      "lines": 2304,
+      "sha256": "c6c77eced406747fc44b14b0df861590af2c8c3bfc629a83fea1181341e3d889"
+    },
+    "roots.txt": {
+      "bytes": 5433691,
+      "lines": 471714,
+      "sha256": "776d657ceb1eb30df079c77086596a6061a33a566f0824f76155d3ebe7470241"
+    },
+    "words.txt": {
+      "bytes": 8155344,
+      "lines": 715652,
+      "sha256": "50a529163425e8d0667e33bc302ef67c038ec058e81f21800d078e08ce458b1b"
+    }
+  },
+  "origins": [
+    {
+      "commit": "dc343f2683279ecbb13fab4e2fd778d7b162d287",
+      "input_files": 73,
+      "license": "CC-BY-4.0 with Princeton WordNet notices",
+      "normalized_snapshot_sha256": "6def97c3e02a4dac47ea27c3fb77cfec3d63e066bb803d29820221b6a63a6262",
+      "release": "2025",
+      "repository": "globalwordnet/english-wordnet",
+      "source_tree_sha256": "fa25178ef1f1150d1ccf85d4a24feb909491272ba94db8ab19a5b1c49db94f93",
+      "url": "https://github.com/globalwordnet/english-wordnet"
+    },
+    {
+      "commit": "378144f64df58c78db5245af19d16a511ccecf3a",
+      "inputs": {
+        "eng.derivational.v1.tsv": {
+          "bytes": 8169109,
+          "rows": 225131,
+          "sha256": "5920edacc1888b14464fc5cd96beea0a721221d56d1dc0e49de22f4c7c537c50"
+        },
+        "eng.inflectional.v1.tsv": {
+          "bytes": 21455254,
+          "rows": 649593,
+          "sha256": "6295cd9a0e72e260298d8d80dc1e512e5d37ea44617dd2df6fbeef02f50bcc3f"
+        }
+      },
+      "license": "CC-BY-SA-3.0",
+      "release": "English v1",
+      "repository": "kbatsuren/MorphyNet",
+      "url": "https://github.com/kbatsuren/MorphyNet"
+    }
+  ],
+  "projection": {
+    "affixiates.txt": "Existing side-qualified affix spellings retained byte-for-byte: derivational affix fields, nonempty post-stem segmentation tails, and the six specified affixiates. This inventory is spelling and attachment-side data, not executable source morphology.",
+    "ordering": "Exact scalar order; one UTF-8 spelling per LF-delimited line; no Unicode normalization or case folding.",
+    "retained_semantics": "Only spellings and attachment sides are retained; glossary content and source relation tables were removed.",
+    "roots.txt": "Existing headword/lemma field union retained byte-for-byte as lexical construction bases. Root means a stored base here, not a claim that a spelling is morphologically irreducible.",
+    "source_anomalies": "Exact spellings are retained, including source markup and boundary whitespace. Record-level spelling flags identify these without attaching source meanings.",
+    "words.txt": "Existing complete exact-spelling union retained byte-for-byte: OEWN headwords/listed forms, MorphyNet source/target strings, maximal non-whitespace tokens collected from those strings and the prior OEWN text, and explicit seed words. The list assigns no meanings or operations."
+  },
+  "schema": "hc.lexical-inventory/1",
+  "scope": "Complete retained pinned spelling inventory; this is not a claim to enumerate every possible English expression."
+}

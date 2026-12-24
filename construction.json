@@ -22,7 +22,7 @@
     "marks": "punctuation and digits on an intersecting circle",
     "operators": "operator symbols on a third circle",
     "context": "a variable-scale context window on a fourth circle",
-    "definitions": "definitions on a fifth circle",
+    "definitions": "fifth circle starts empty and retains only user-entered definitions; no glossary supplied",
     "closure": "fold into a retained whole and reopen without losing interiors or attachments",
     "nesting": "each circle can contain a nested five-circle frame"
   },
@@ -66,19 +66,19 @@
   "rollout": "new HC entry point and an additional link from the existing private fieldbook; prior fieldbook interactions remain available",
   "rollback": "revert the source commit and republish the previous Site version",
   "hmmm": [
-    "complete English corpus and closed glossary",
-    "semantic interpretation through the full HC construction",
-    "complete punctuation and grammar rules",
+    "full spatial exit placement",
+    "reserved punctuation and sentence structural operators",
     "audio and video circles are reserved for later work"
   ],
   "gonol_records": {
     "profile": "English/gnl-profile.json",
     "catalog": "English/",
-    "format": "binary .gnl, one file per exact glyph spelling",
+    "format": "binary .gnl, one canonical file per exact glyph spelling in a flat catalog",
     "seed_count": 36,
     "source": [
       "src/gnl-bits.js",
-      "src/gnl.js"
+      "src/gnl.js",
+      "src/gnl-storage.js"
     ],
     "commands": [
       "node tools/gnl.js build",
@@ -91,9 +91,35 @@
       "affixiates"
     ],
     "hmmm": [
-      "geometric consonant insertion and completion ranking",
       "full exit placement",
       "remaining side operations"
+    ],
+    "full_corpus": {
+      "profile": "English/corpus-profile.json",
+      "manifest": "English/corpus-manifest.json",
+      "source_scope": "Pinned spelling-only lists: 715652 words, 471714 construction bases in roots.txt, and 2304 affixiates; no glossary or semantic snapshots.",
+      "commands": [
+        "python3 tools/corpus.py check",
+        "python3 tools/corpus.py extract",
+        "node tools/corpus-inspect.js check"
+      ],
+      "joined_local_archive": "English/build/gonols.tar.gz",
+      "scope": "Construct every listed base and affixiate with required glyphs; words outside this set remain inventory entries.",
+      "catalog": "English/build/gonols",
+      "construction_counts": {
+        "roots": 471714,
+        "affixiates": 2304,
+        "required_glyphs": 210,
+        "gonol_files": 474102
+      },
+      "archive_part_pattern": "English/gonols.tar.gz.part-NNN; exact ordered inventory in corpus-manifest.json"
+    }
+  },
+  "operator_files": {
+    "English/word.opr": "Affix-call spelling changes, their locations, and observed alternatives; separate from .gnl construction data",
+    "reserved": [
+      "English/punctuation.opr",
+      "English/sentence.opr"
     ]
   }
 }
