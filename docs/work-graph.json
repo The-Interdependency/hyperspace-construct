@@ -1,0 +1,12 @@
+{
+  "source_repository": "The-Interdependency/hyperspace-construct",
+  "source_base_commit": "67eeb9de2291817f5adf0d224f49ae06f2b7edff",
+  "source_authority": "Owns the five-circle model, declared operations, local inventories, and standalone interface.",
+  "site_project": "appgprj_6b2b6ceaa05c8191bf2af4a437f18858",
+  "site_base_commit": "6e19bbbd2ee59a545a4afe974a2a92c532085c09",
+  "site_authority": "Publication of a byte-matched copy plus a separately preserved thread fieldbook. No additional semantic authority.",
+  "integration": "Release the reviewed repository change before publishing its files to the Site. Pin the released commit and file digests in Site source-origin.json.",
+  "validation": "Compare the deployed model, interface, style, manifest and license bytes with the released source. Exercise the same model through the public UI.",
+  "boundaries": {"runtime_dependency_on_github": false, "runtime_dependency_on_site": false, "semantic_or_proof_status_transfer": false, "private_fieldbook_in_public_repository": false},
+  "hmmm": ["This graph establishes provenance and connected execution, not completed language understanding."]
+}

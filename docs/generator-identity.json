@@ -1,0 +1,27 @@
+{
+  "node": "v24.24.0",
+  "python": "3.12",
+  "python_modules": {
+    "docstring_parser": "absent",
+    "pyyaml": "absent",
+    "tree_sitter": "absent",
+    "tree_sitter_c": "absent",
+    "tree_sitter_cpp": "absent",
+    "tree_sitter_go": "absent",
+    "tree_sitter_java": "absent",
+    "tree_sitter_rust": "absent",
+    "yaml": "sha256:80a15d0fce7f5197dcefcc2b9d7572f86c29933626e76ccf917b1bf00cc6b45b"
+  },
+  "python_packages": {
+    "PyYAML": "6.0.3",
+    "docstring-parser": "absent",
+    "tree-sitter": "absent",
+    "tree-sitter-c": "absent",
+    "tree-sitter-cpp": "absent",
+    "tree-sitter-go": "absent",
+    "tree-sitter-java": "absent",
+    "tree-sitter-rust": "absent"
+  },
+  "source_sha256": "e426b4f083c97798529b2f04f090830367822f51e798aae26d4a673d51dc702c",
+  "typescript": "5.8.3"
+}

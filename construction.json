@@ -1,0 +1,74 @@
+{
+  "name": "hyperspace-construct",
+  "version": "0.1.0",
+  "purpose": "A dependency-free, five-circle geometric interface with retained, independently foldable contents and recursive nesting.",
+  "scope": {
+    "active_circles": [
+      "letters",
+      "marks",
+      "operators",
+      "context",
+      "definitions"
+    ],
+    "reserved": [
+      "audio",
+      "video"
+    ],
+    "inference": false
+  },
+  "specified": {
+    "central_bearings": 27,
+    "central_contents": "26 lowercase letters and SPACE",
+    "marks": "punctuation and digits on an intersecting circle",
+    "operators": "operator symbols on a third circle",
+    "context": "a variable-scale context window on a fourth circle",
+    "definitions": "definitions on a fifth circle",
+    "closure": "fold into a retained whole and reopen without losing interiors or attachments",
+    "nesting": "each circle can contain a nested five-circle frame"
+  },
+  "display_choices": {
+    "carrier_order": "SPACE followed by a-z, clockwise; layout choice, not a newly asserted language law",
+    "marks_inventory": "ASCII decimal digits and Unicode-category ASCII punctuation",
+    "operator_inventory": "ASCII symbols; a display inventory, not a complete semantic operator ontology",
+    "fold_scale": 0.16,
+    "circle_positions": "intersecting SVG layout; no semantic equivalence inferred from intersection"
+  },
+  "boundaries": {
+    "runtime_dependencies": [],
+    "network": "none",
+    "account_access": "none",
+    "persistence": "source and examples are versioned in Git; working views are browser-local and exportable as JSON; no claim of cloud backup",
+    "unplaced_characters": "retain the original character and occurrence; display as unplaced rather than normalize or discard"
+  },
+  "implementation": {
+    "src/model.js": "source-owned frame, circle, glyph geometry and reversible fold transforms",
+    "web/app.js": "binds model operations to the first-five-circle display",
+    "web/style.css": "responsive local styling",
+    "index.html": "standalone entry point; directly openable without a build or server"
+  },
+  "capacity": {
+    "source_code_points": 500,
+    "nested_frames": 64,
+    "definitions_per_frame": 32,
+    "maximum_context_scale": 32,
+    "workspace_import_bytes": 8388608
+  },
+  "validation": [
+    "27 central bearings",
+    "independent close/reopen retains content and attachment identity",
+    "nested frame survives parent folding",
+    "context scale changes its visible window without deleting source",
+    "definition text retained and nested",
+    "JSON export/import roundtrip",
+    "malformed import rejected without changing current state",
+    "desktop and phone display"
+  ],
+  "rollout": "new HC entry point and an additional link from the existing private fieldbook; prior fieldbook interactions remain available",
+  "rollback": "revert the source commit and republish the previous Site version",
+  "hmmm": [
+    "complete English corpus and closed glossary",
+    "semantic interpretation through the full HC construction",
+    "complete punctuation and grammar rules",
+    "audio and video circles are reserved for later work"
+  ]
+}
