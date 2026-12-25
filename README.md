@@ -34,3 +34,7 @@ Audio and video remain the sixth and seventh circles for later work.
 
 HC code is MIT licensed; see `LICENSE`. The spelling inventories retain their
 source licenses and attribution in [English/source/](English/source/README.md).
+
+## Emit a spatial word
+
+Run `python3 tools/spatial-word.py --root=run --affix=-ing --target=running --output words`. Each witnessed construction emits its own `running.gnl`. The [spatial word profile](spatial/README.md) describes readback, the bitstream, all seven examples and the remaining host-site pose.
