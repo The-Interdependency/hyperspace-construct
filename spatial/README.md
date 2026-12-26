@@ -60,3 +60,26 @@ python3 tools/spatial-word.py --root=endurability --affix=un- --target=unendurab
 ```
 
 When the mode byte's high bit is set, a big-endian u32 length and that many bytes of the nested spatial base follow the mode byte. The outer source bank includes the participating native definitions. The reader reopens and verifies the inner record at each level. Choosing construction 01 in these examples is explicit. Each different choice can be carried as a separate construction. To regenerate the film from the seven direct calls, run `python3 spatial/film.py words Spatial-Word-Construction.gif` with Pillow and DejaVu fonts installed. The emitter and reader use only standard libraries.
+
+## Emit a definition
+
+Run the following from the checkout. The example builds the English noun sense of *prerun*, then enters that definition from a containing circle. Each file can reopen offline.
+
+```sh
+cd spatial/examples/definitions
+node ../../definition.js build prerun.json prerun.gnl
+node ../../definition.js build definitions.json definitions.gnl
+node ../../definition.js inspect definitions.gnl
+node ../../check-definition.js
+python3 ../../definition-film.py prerun.gnl Prerun-Definition.gif
+```
+
+The input supplies `name`, exact `text`, optional source attribution and optional `words` mapping spellings to existing version-3 spatial word files. All relative file paths start at the recipe. The writer embeds and validates each selected word file byte for byte. An unmapped word has a spelling-only interior, represented by the ordered 235-carrier scalar rays with the native Unicode fallback. No morphology is inferred. By default contiguous Unicode letters, marks and numbers form a word. Every other scalar is one occurrence, including literal whitespace. For a source with other word boundaries use `tokens`, e.g. `[{"text":"co-operate","kind":"word","file":"co-operate.gnl"},"."]`. Concatenation must exactly reproduce the input, including case and whitespace.
+
+The closed definition has unit radius. Zero-based occurrence i lies at radius 2^−(i+1) in its parent’s local unit frame, following the HC word sequence convention. All sibling occurrence circles share that parent's SPACE as center. The child SPACE is the occurrence point on its circle. The parent-to-child SPACE displacement gives the bearing. Entering a child moves the local origin to its SPACE, scales by its occurrence radius, and takes the incoming ray as the new upward direction. The original word's ordered sequence/star construction, equal-radius branches, clipped positions and attachment stay in the embedded word frame. Its active glyph paths keep their native depths and bearings. The inspector exposes local turns, exact dyadic depths and evaluated endpoints. Its measuredTurn is the clockwise atan2 of the endpoint difference in the outer frame. A collapsed floating-point projection has no reported tip; its exact local ray and parent path remain available.
+
+A scalar has its carrier SPACE site. For a whole word or definition the recipe can supply either the situated SPACE on its unit circle as `{"turn":[numerator,denominator]}`, clockwise from local up, or the index of an existing child occurrence whose SPACE to project radially onto that circle. The field `entries` selects by token occurrence, or put `entry` directly on a word token. Top-level `entry` supplies the whole's site when it enters an enclosing circle. The demo explicitly selects the final glyph in each word and the final period in the definition. These are example attachment inputs. A multisite child lacking a selected SPACE retains a null parent bearing and its readable interior. A collection recipe supplies `name` and an ordered `definitions` list of definition files. Its sequence uses the same rule. The recipe's collection name is an identity in this file, with no inferred dictionary meaning.
+
+The native definition envelope has four zero left-side bits, payload, zero unit-depth byte, four zero right-side bits. Payload begins FD 01, kind (00 definition or 01 collection), two length-prefixed UTF-8 strings (name, source), whole SPACE selector and child count. Each child carries its tag, SPACE selector and length-prefixed body. Unsigned counts and lengths are big-endian u32. A selector is a u32 occurrence index, FFFFFFFF for absent, or FFFFFFFE followed by u32 numerator and denominator for an explicit SPACE site. Tags 00/01 carry one or many scalar slots (bytes 00–EA or FF + the u24 fallback); 02 carries a complete native spatial word; 03 carries a complete definition. Literal SPACE is scalar slot 00. Ordered child lengths delimit every occurrence independently of its spelling. `inspect` reports zero-based physical bit intervals with exclusive ends.
+
+Example text from [English Wiktionary contributors, “prerun”, revision 87423417](https://en.wiktionary.org/w/index.php?title=prerun&oldid=87423417), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The definition text is reproduced verbatim. The example's SPACE site selections and geometry are additional annotations.
