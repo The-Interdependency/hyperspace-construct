@@ -1,5 +1,14 @@
 # Spatial construction
 
+## Current revision target
+
+The owner corrected affixiation: append a circle at radius 1, halve every
+previous circle, and use the newest affixiate's bearing as the next attachment
+site. `-ing` applies radial halving internally and joins as one atomic affixiate.
+The authoritative [construction specification](../docs/construction-spec.md)
+also records the `a word` SPACE attachment example and sentence shared radius.
+The implementation documented below awaits that revision.
+
 The emitter constructs actual local unit-circle stacks, sums bearings, places
 SPACE entry rays and attaches retained child interiors. It emits binary
 `<word>.gnl` files. It does not infer morphology or semantics geometrically:

@@ -1,5 +1,21 @@
 # English corpus and gonol files
 
+The [current construction specification](../docs/construction-spec.md) defines
+the master lists for permissible character combinations in non-jargon English:
+
+| File | Required contents, one entry per line |
+| --- | --- |
+| `inventories/words.txt` | Every permutation of English letters that bears meaning, including longer words |
+| `inventories/roots.txt` | Every set of letters to which a prefix or suffix can be added |
+| `inventories/affixiates.txt` | Every prefix and suffix |
+| `inventories/punctuation_marks.txt` | Punctuation marks |
+
+The punctuation file contains the 33 punctuation characters already present in
+the 235 carrier and ASCII marks inventory. Its source identity and checksum are
+recorded in `source/punctuation-marks.json`. A future version includes the
+process for Latin and Greek. The counts and projection descriptions below
+describe the existing data to evaluate against these master-list requirements.
+
 The build reads pinned spelling-only lists. Their projection provenance, source
 revisions, and license notices are retained in [source/](source/README.md).
 Dictionary definitions, semantic relations, and complete dictionary or morphology

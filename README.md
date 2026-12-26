@@ -2,6 +2,12 @@
 
 A dependency-free, five-circle interface for Hyperspace Construction (HC).
 
+The [current construction specification](docs/construction-spec.md) records the
+owner's corrected rule: each affixiation adds a circle at radius 1 and halves
+every earlier circle. Affixiates apply that rule internally and participate as
+atomic wholes. It also defines the English master lists and recursive stack
+hierarchy. The existing spatial emitter is awaiting revision to this rule.
+
 Spatial word and definition construction is now available as a separate,
 dependency-free layer. Run `node tools/spatial.js build-examples` and
 `node tools/spatial-view.js`, then open
