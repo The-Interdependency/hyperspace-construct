@@ -1,0 +1,30 @@
+name: Spatial construction
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  spatial:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Replay witnessed spelling patches and exact source closure
+        run: |
+          python3 tools/spatial-patches.py
+          python3 tools/spatial-sources.py
+      - name: Construct, reopen and independently check spatial gonols
+        run: |
+          node tools/spatial.js build-examples
+          node tools/spatial-check.js
+          node tools/spatial-view.js
+          node --check web/spatial-viewer.js
+      - name: Verify deterministic regeneration
+        run: |
+          node tools/spatial.js build-examples "$RUNNER_TEMP/spatial-replay"
+          for f in spatial/generated/*.gnl; do
+            cmp "$f" "$RUNNER_TEMP/spatial-replay/$(basename "$f")"
+          done

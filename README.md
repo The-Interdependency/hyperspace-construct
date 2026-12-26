@@ -2,6 +2,15 @@
 
 A dependency-free, five-circle interface for Hyperspace Construction (HC).
 
+Spatial word and definition construction is now available as a separate,
+dependency-free layer. Run `node tools/spatial.js build-examples` and
+`node tools/spatial-view.js`, then open
+`spatial/generated/Spatial-Construction.html`. It emits all seven demonstration
+words as binary `.gnl` files, retains their recursive interiors, and uses additive
+235-character bearings with SPACE-to-SPACE entry rays. See
+[the spatial construction contract](spatial/README.md). The spelling package
+and the original five-circle workspace below retain their independent formats.
+
 Open `index.html` in a browser. No package installation, build step, server, remote model, or account is required. All executable code and display inventories live here.
 
 The current construction has five active circles:

@@ -1,0 +1,17 @@
+{
+  "schema": "hc.definition-input/1",
+  "term": "happiness",
+  "id": "07541996-n",
+  "text": "emotions experienced when in a state of well-being",
+  "parts": ["emotions", " ", "experienced", " ", "when", " ", "in", " ", "a", " ", "state", " ", "of", " ", "well", "-", "being"],
+  "segmentation": "Explicit demonstration spans; no inferred grammatical roles. Source hyphen is a punctuation occurrence, preserved between well and being.",
+  "source": {
+    "repository": "globalwordnet/english-wordnet",
+    "commit": "dc343f2683279ecbb13fab4e2fd778d7b162d287",
+    "path": "src/yaml/noun.feeling.yaml",
+    "blob": "04865ce6c54acccec22080d4c077b0ebd31f4e32",
+    "synset": "07541996-n",
+    "field": "definition[0]",
+    "license": "CC-BY-4.0; see English/source/LICENSE.md"
+  }
+}
