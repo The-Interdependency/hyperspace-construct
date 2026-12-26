@@ -103,13 +103,18 @@ def build(directory,output,nested=None):
     page('Unit circle  /  03','Locate the baseline bearing')
     cx,cy,rad=358,390,148
     pen.ellipse((cx-rad,cy-rad,cx+rad,cy+rad),outline='#b9c5bf',width=2)
-    for i,g in enumerate(' abcdefghijklmnopqrstuvwxyz'):
-        t=2*math.pi*i/27
-        xx,yy=cx+rad*math.sin(t),cy-rad*math.cos(t)
-        if g=='n': pen.line((cx,cy,xx,yy),fill=PLUM,width=5)
-        pen.text((xx,yy),'SPACE' if g==' ' else g,font=font(18,'Sans-Bold'),fill=PLUM if g=='n' else INK,anchor='mm')
-    text(36,595,'n = 14/27 turn clockwise from SPACE.',25,TEAL,'Sans-Bold')
-    para(645,'All 27 positions are on the circumference at radius 1. SPACE occupies the top. The center is the origin.',20,55)
+    carrier=run['baseline']['glyphs']
+    n_slot=carrier.index('n')
+    for i,g in enumerate(carrier):
+        t=2*math.pi*i/len(carrier)
+        dx,dy=math.sin(t),-math.cos(t)
+        pen.line((cx+(rad-4)*dx,cy+(rad-4)*dy,cx+rad*dx,cy+rad*dy),fill=MUTED,width=1)
+        if g=='n':
+            pen.line((cx,cy,cx+rad*dx,cy+rad*dy),fill=PLUM,width=5)
+        if g in (' ','n','e','r'):
+            pen.text((cx+(rad+20)*dx,cy+(rad+20)*dy),'SPACE' if g==' ' else g,font=font(18,'Sans-Bold'),fill=PLUM if g=='n' else INK,anchor='mm')
+    text(36,595,f'n = {n_slot}/{len(carrier)} turn clockwise from SPACE.',25,TEAL,'Sans-Bold')
+    para(645,'All 235 corpus bearings occupy equal angular steps on the unit circle. Their frequency-even ordering spreads common characters around it.',20,55)
     hold()
     circles=run['circles']
     extent=max(c['radius'] for c in circles)
@@ -117,7 +122,7 @@ def build(directory,output,nested=None):
         page('Concentric affixiation  /  04',f"Circle {i+1} of {len(circles)}    {c['id'][:-4]}")
         plot(circles[:i+1],(38,194,644,344),'SHARED CENTER  /  FIXED SCALE',extent)
         text(39,552,c['path']+'     '+c['id'],25,PLUM,'SansMono')
-        text(39,598,'radius = 1/'+str(2**c['depth'])+'   •   turn = '+str(c['turn'][0])+'/27',24)
+        text(39,598,'radius = 1/'+str(2**c['depth'])+'   •   turn = '+'/'.join(map(str,c['turn'])),24)
         para(651,'Each occurrence contributes one circle carrying one letter bearing. Equal-radius circles coincide in this view.',20,58)
         hold(2.6)
     page('Affixiate interior  /  05','Three circles in -ing')
@@ -131,29 +136,29 @@ def build(directory,output,nested=None):
     para(553,'The ordered tree retains run, the extra n, then -ing with its host to the left. The three n occurrences share one bearing and occupy three distinct radii.',23,49)
     hold()
     page('Encoding  /  07','Pack the actual file')
-    fields=[('4 bits','left side   0000'),('183 bytes','payload   FE 02 …'),('8 bits','depth   00000011'),('4 bits','right side   0000')]
+    fields=[('4 bits','left side   0000'),('183 bytes','payload   FE 03 …'),('8 bits','depth   00000011'),('4 bits','right side   0000')]
     data=file.read_bytes()
-    fields[1]=(str(len(data)-2)+' bytes','payload   FE 02 …')
+    fields[1]=(str(len(data)-2)+' bytes','payload   FE 03 …')
     for i,(a,b) in enumerate(fields):
         text(42,218+i*72,a,24,PLUM,'SansMono')
         text(244,218+i*72,b,26,INK,'SansMono')
     para(550,'The payload holds the source files, two edits, ordered spans and the spatial instructions. Pack MSB first. The payload begins four bits into the first byte.',22,54)
     hold()
     page('Encoding  /  08','Read across byte edges')
-    for i,s in enumerate(['left   tag FE       version 02','0000 | 11111110 | 00000010','00001111  11100000  0010…']):
+    for i,s in enumerate(['left   tag FE       version 03','0000 | 11111110 | 00000011','00001111  11100000  0011…']):
         text(40,232+i*72,s,26,TEAL if i==1 else INK,'SansMono')
     para(495,'The first physical byte is 0F. The field boundaries and the physical byte boundaries differ by four bits. Next, read the complete running.gnl bitstream.',22,50)
     hold()
     page('Encoding  /  instruction','Find the three n rays')
     payload=bytes(((a&15)<<4)|(b>>4) for a,b in zip(data[:-2],data[1:-1]))
     idx=list(run['packet']['sources']).index('n.gnl')
-    instruction=bytes([1,idx>>8,idx&255,14])
+    instruction=bytes([1,idx>>8,idx&255,n_slot])
     offsets=[i for i in range(len(payload)) if payload.startswith(instruction,i)]
     assert len(offsets)==3
     text(40,220,' '.join(f'{b:02X}' for b in instruction),42,TEAL,'SansMono')
     text(40,313,'01     ray instruction',24)
     text(40,369,f'{idx:04X}   source-bank index for n.gnl',24)
-    text(40,425,'0E     bearing 14 on the 27-position chart',24)
+    text(40,425,f'{n_slot:02X}     bearing {n_slot} on the 235-position chart',24)
     para(527,'The same letter bearing occurs at payload offsets '+', '.join(map(str,offsets))+'. Its place in each frame supplies its attachment and radius. Offsets here start at FE.',22,49)
     hold(4.5)
     for off in range(0,len(data),40):
@@ -184,7 +189,7 @@ def build(directory,output,nested=None):
                   'reductionism':'Attach the intact -ism star to reduction. The source bank retains the ordered interior of reduction.',
                   'unendurability':'Attach un- before endurability. The marked site faces the host on the right.',
                   'making':'Keep mak from make and attach -ing. The removed e stays addressable in the source.',
-                  'co-operate':'Keep the co- star. Insert one literal hyphen before operate. Its own bearing is 20/33 on the marks circle.',
+                  'co-operate':'Keep the co- star. Insert one literal hyphen before operate. The emitted hyphen occupies bearing 78/235.',
                   'dying':'Wide replacement keeps d, removes ie, inserts y, then attaches the intact -ing star.'}
         para(591,explains[word],22,53)
         hold(3.8)

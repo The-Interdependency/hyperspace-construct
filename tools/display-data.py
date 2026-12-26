@@ -30,7 +30,7 @@ def ranges(file, default, only=None):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('ucd', type=Path)
-    p.add_argument('frequency', type=Path)
+    p.add_argument('frequency', nargs='?', type=Path, default=ROOT/'src/data/frequency_even_235.json')
     args=p.parse_args()
     if '15.1.0' not in (args.ucd/'ReadMe.txt').read_text():
         p.error('Expected Unicode 15.1.0')

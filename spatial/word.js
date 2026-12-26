@@ -1,5 +1,5 @@
 'use strict';
-// hc.spatial-word/2. The native catalog and the independently packaged v1 codec
+// hc.spatial-word/3. The native catalog and the independently packaged v1 codec
 // stay intact. A spatial file embeds the exact native definitions it consumes.
 const fs = require('node:fs');
 const Bits = require('../src/gnl-bits');
@@ -7,7 +7,10 @@ const Gnl = require('../src/gnl');
 const Storage = require('../src/gnl-storage');
 const { inventories } = require('../src/model');
 
-const CURRENT_VERSION = 2;
+const Frequency = require('../src/frequency235');
+const CURRENT_VERSION = 3;
+const supported = version => [1,2,CURRENT_VERSION].includes(version);
+const carrierId = version => version === 3 ? Frequency.profile : 'hc.central-27/1';
 const utf8 = new TextDecoder('utf-8', {fatal: true, ignoreBOM: true});
 const transport = {
   spellingOf: name => Storage.decodeName(name).slice(0, -4),
@@ -17,19 +20,20 @@ function requireThat(condition, message) {
   if (!condition) throw new Error(message);
 }
 
-function ray(glyph) {
+function ray(glyph, version) {
+  if (version === 3) return Frequency.turn(glyph);
   // This named HC chart admits the central carrier only. A mark on the
   // interface's second circle has no stipulated transport into this one.
   const i = inventories.letters.indexOf(glyph);
   return i < 0 ? null : [i, inventories.letters.length];
 }
 
-function nativeTree(graph, name) {
+function nativeTree(graph, name, version) {
   const def = graph.definitions[name];
   const id = Storage.decodeName(name);
-  if (def.kind === 'atom') return {id, op: 'ray', turn: ray(def.glyphs)};
+  if (def.kind === 'atom') return {id, op: 'ray', turn: ray(def.glyphs, version)};
   const op = def.kind === 'affix' ? 'star' : 'sequence';
-  const children = def.references.map(ref => nativeTree(graph, ref));
+  const children = def.references.map(ref => nativeTree(graph, ref, version));
   return op === 'star' ? {id, op, host: def.hostSide, children} : {id, op, children};
 }
 
@@ -41,8 +45,10 @@ function leaves(node) {
 function glyph(node) {
   if (node.turn === null) return node.id.slice(0, -4);
   const [i, n] = node.turn;
-  requireThat(n === inventories.letters.length && i >= 0 && i < n, 'Invalid carrier turn');
-  return inventories.letters[i];
+  if (n === Frequency.modulus) return Frequency.scalarAt(i);
+  const carrier = n === 235 ? Frequency.glyphs : inventories.letters;
+  requireThat(n === carrier.length && Number.isInteger(i) && i >= 0 && i < n, 'Invalid carrier turn');
+  return carrier[i];
 }
 
 // Keep a geometric window onto a complete canonical interior. Edge ordinals
@@ -61,6 +67,12 @@ function activeLeaves(node) {
   return node.op === 'ray' ? [node] : node.children.flatMap(activeLeaves);
 }
 
+function rebase(node, version) {
+  if (!node) return null;
+  if (node.op === 'ray') return {...node, turn:ray(glyph(node),version)};
+  return {...node, children:node.children.map(child => rebase(child,version))};
+}
+
 function compile(patch, bank, baseBytes = null, version = CURRENT_VERSION) {
   requireThat(patch.schema === 'hc.spelling-patch/1', 'Expected a spelling patch');
   const records = new Map(), operands = new Map();
@@ -74,7 +86,7 @@ function compile(patch, bank, baseBytes = null, version = CURRENT_VERSION) {
         records.set(key, bytes.toString('base64'));
         return bytes;
       }, transport);
-      operands.set(logical, nativeTree(graph, name));
+      operands.set(logical, nativeTree(graph, name, version));
     }
     return operands.get(logical);
   }
@@ -89,7 +101,8 @@ function compile(patch, bank, baseBytes = null, version = CURRENT_VERSION) {
       requireThat(!Object.hasOwn(bank,name) || bank[name] === encoded, 'Catalog differs from nested source: ' + name);
       records.set(name,encoded);
     }
-    operands.set(patch.root_reference, {id:patch.root_reference, ...nested.packet.frame});
+    const interior = nested.packet.version === version ? nested.packet.frame : rebase(nested.packet.frame,version);
+    operands.set(patch.root_reference, {id:patch.root_reference, ...interior});
   }
   const edits = patch.patches.map((p, k) => {
     const id = k === 0 ? patch.root_reference : patch.affix_reference;
@@ -130,7 +143,7 @@ function compile(patch, bank, baseBytes = null, version = CURRENT_VERSION) {
   const frame = {op:'sequence', children};
   const recovered = activeLeaves(frame).map(glyph).join('');
   requireThat(recovered === patch.target, 'Spatial construction does not reproduce target');
-  const packet = {version, chart:'hc.central-27/1', mode:patch.mode, edits, parts, frame,
+  const packet = {version, chart:carrierId(version), mode:patch.mode, edits, parts, frame,
     sources:Object.fromEntries([...records].sort(([a],[b]) => a < b ? -1 : a > b ? 1 : 0))};
   if (baseBytes) packet.baseRecord = Buffer.from(baseBytes).toString('base64');
   return {packet, recovered};
@@ -140,7 +153,8 @@ const OPCODES = {gap:0, ray:1, sequence:2, left:3, right:4};
 
 function encode(packet) {
   const version = packet.version ?? 1;
-  requireThat(version === 1 || version === CURRENT_VERSION, 'Unknown spatial version');
+  requireThat(supported(version), 'Unknown spatial version');
+  requireThat(packet.chart === carrierId(version), 'Carrier does not match spatial version');
   const chunks = [Buffer.from([0xfe, version])];
   function byte(n) {
     requireThat(Number.isInteger(n) && n >= 0 && n <= 255, 'Field exceeds one byte');
@@ -156,7 +170,16 @@ function encode(packet) {
     if (!node) { byte(OPCODES.gap); return; }
     byte(OPCODES[node.op === 'star' ? node.host : node.op]);
     ref(node.id);
-    if (node.op === 'ray') byte(node.turn ? node.turn[0] : 255);
+    if (node.op === 'ray') {
+      if (version < 3) byte(node.turn ? node.turn[0] : 255);
+      else {
+        requireThat(node.turn && (node.turn[1] === 235 || node.turn[1] === Frequency.modulus), 'Invalid frequency-profile turn');
+        glyph(node); // Validate the exact slot or the canonical fallback.
+        const [index,denominator] = node.turn;
+        if (denominator === 235) byte(index);
+        else { byte(255); byte(index >>> 16); short(index & 65535); }
+      }
+    }
     else {
       byte(node.children.length);
       node.children.forEach(putNode);
@@ -190,7 +213,7 @@ function encode(packet) {
 
 function read(bytes) {
   const {left, radius, right, payload} = Bits.decode(bytes);
-  requireThat(left === 0 && right === 0 && payload[0] === 0xfe && [1,CURRENT_VERSION].includes(payload[1]), 'Unknown spatial envelope');
+  requireThat(left === 0 && right === 0 && payload[0] === 0xfe && supported(payload[1]), 'Unknown spatial envelope');
   let offset = 2;
   function take(n) {
     requireThat(offset + n <= payload.length, 'Truncated spatial field');
@@ -223,6 +246,12 @@ function read(bytes) {
     const id = ref();
     if (op === OPCODES.ray) {
       const i = byte();
+      if (payload[1] === 3) {
+        const turn = i === 255 ? [byte()*65536 + short(), Frequency.modulus] : [i,235];
+        const node = {id,op:'ray',turn};
+        requireThat(glyph(node)+'.gnl' === id, 'Stored bearing disagrees with source identity');
+        return node;
+      }
       requireThat(i < 27 || i === 255, 'Unknown central bearing');
       return {id, op:'ray', turn:i === 255 ? null : [i,27]};
     }
@@ -237,13 +266,13 @@ function read(bytes) {
   const parts = Array.from({length:radius}, () => ({owner:byte(),id:ref(),span:[byte(),byte()]}));
   const frame = {op:'sequence',children:Array.from({length:radius},getNode)};
   requireThat(offset === payload.length, 'Trailing spatial instructions');
-  const p = {version:payload[1], chart:'hc.central-27/1', mode, edits, parts, frame, sources};
+  const p = {version:payload[1], chart:carrierId(payload[1]), mode, edits, parts, frame, sources};
   if (baseBytes) p.baseRecord = Buffer.from(baseBytes).toString('base64');
   // Rebuild the field from the embedded source bytes; reject divergent rays,
   // windows, ports, unreferenced records, or edges even if spelling survives.
   const patches = p.edits.map(e => {
     const graph = Gnl.resolve(Storage.encodeName(e.id), name => Buffer.from(p.sources[name], 'base64'), transport);
-    const source = leaves(nativeTree(graph, graph.root)).map(glyph);
+    const source = leaves(nativeTree(graph, graph.root,p.version)).map(glyph);
     return {reference:e.id, span:e.span, remove:source.slice(...e.span).join(''), insert_references:e.insert};
   });
   const af = Gnl.decode(Buffer.from(p.sources[Storage.encodeName(p.edits[1].id)], 'base64'));
@@ -310,9 +339,9 @@ function placeLegacy(frame) {
 // v2 uses a unit reference circle and one concentric, single-bearing circle
 // per active letter or literal SPACE. Circle identity is its occurrence path.
 // The origin marks the shared center. U+0020 occupies the zero-turn perimeter.
-function place(frame) {
+function place(frame, version = CURRENT_VERSION) {
   const origin = {chart:'word/SPACE', x:0, y:0, heading:0};
-  const baseline = {center:origin, radius:1, glyphs:inventories.letters, zero:' '};
+  const baseline = {center:origin, radius:1, glyphs:version === 3 ? Frequency.glyphs : inventories.letters, zero:' '};
   const occurrences = [], circles = [], ports = [];
   function visit(node, path, depth, localDepth) {
     const row = {path, id:node.id || null, op:node.op, depth, localDepth, origin};
@@ -348,7 +377,7 @@ function place(frame) {
 
 function inspect(bytes) {
   const {packet, recovered, radius} = read(bytes);
-  return {recovered, radius, ...(packet.version === 1 ? placeLegacy(packet.frame) : place(packet.frame)), packet};
+  return {recovered, radius, ...(packet.version === 1 ? placeLegacy(packet.frame) : place(packet.frame,packet.version)), packet};
 }
 module.exports = {compile, encode, read, inspect, place};
 if (require.main === module) {

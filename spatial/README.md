@@ -15,32 +15,32 @@ node spatial/check.js words
 
 An emitted word contains its own exact source definitions and an executable polar frame. The reader walks the frame to recover its spelling, then verifies all rays, source windows and joins against the embedded definitions. It uses no corpus or external sidecar. This verifies internal consistency. The emitter reads the actual checksum-verified bundle and uses the pinned spelling operator for corpus provenance.
 
-The baseline is a unit circle with SPACE and the 26 lowercase letters on its circumference. The HC ordering places SPACE at twelve o’clock and proceeds clockwise through a–z. The center is the common origin. A literal SPACE occupies a circle of its own at zero turn.
+The emitted baseline is the 235-position [UCHC frequency-even carrier](https://github.com/The-Interdependency/uchc/blob/ab5604d8a89ebf3e4d69df476a309a177a6425ad/human/english/docs/halving.md), profile `english.frequency-even.ewt-gum-written-235/1`. Its pinned table is in `src/data/frequency_even_235.json`. Use its clockwise index directly; SPACE is at position zero. Each observed scalar, including literal punctuation, occupies its specified slot. Other Unicode scalars keep the exact UCNS SPACE-relative scalar bearing `((codepoint - 32) mod 0x110000) / 0x110000`. Encoding preserves that grid denominator even when the fraction could be reduced.
 
-Affixiation makes the occurrence circles concentric. Each active letter selects exactly one baseline bearing on its own circle. Its path through the retained construction identifies its circle even when the same glyph, radius and point occur twice. All bearings use the baseline’s zero. The exact geometry is given by the carrier index, the denominator 27 and the integer depth.
+Affixiation makes the occurrence circles concentric. Each active scalar selects exactly one baseline bearing on its own circle. Its path through the retained construction identifies its circle even when the same glyph, radius and point occur twice. All bearings use the baseline’s zero. The exact geometry is given by the carrier index, the native denominator and the integer depth.
 
 ```
 r = 2^(-path depth)
-turn = baseline index / 27
+turn = stored index / carrier denominator
 point = center + r * (sin(2π turn), -cos(2π turn))
 ```
 
-The existing HC radius rule sets the local depth of the ith sequence child to i (starting at 1), and each affix-star child to zero. Depths add along a path. Equal-radius occurrence circles can coincide. For running, the n inside run occupies radius 1/16, the inserted n occupies 1/4, and the n inside -ing occupies 1/8. All three select 14/27 turn. The i, n and g inside -ing each retain their own full-radius local circle and their original occurrence order.
+The existing HC radius rule sets the local depth of the ith sequence child to i (starting at 1), and each affix-star child to zero. Depths add along a path. Equal-radius occurrence circles can coincide. For running, the n inside run occupies radius 1/16, the inserted n occupies 1/4, and the n inside -ing occupies 1/8. All three select 166/235 turn. The i, n and g inside -ing each retain their own full-radius local circle and their original occurrence order.
 
-Each source window retains its original ordinals, clipped positions and native bytes. Prefix and suffix nodes retain the marked host side. No additional perimeter bearing for a host marker is assigned. A literal hyphen has a local display bearing of 20/33 on the marks circle. Its placement on the word construction remains open. An unplaced mark leaves the concentric positions of the surrounding letters intact.
+Each source window retains its original ordinals, clipped positions and native bytes. Prefix and suffix nodes retain the marked host side. No additional perimeter bearing for a host marker is assigned. The literal hyphen in co-operate occupies 78/235 in the word. The independent marks display can still draw it at 20/33.
 
 ## Bitstream
 
-`hc.spatial-word/2` is a new payload in the original MSB-first four-field envelope. Its version tag begins with FE, impossible in valid UTF-8 and distinct from the FF reference tag. The spatial reader dispatches FE 01 records to their historical tip-to-tip placement. Newly compiled records use FE 02. A prior base supplied explicitly to a new construction retains its exact input bytes while the outer profile applies its own placement to the embedded occurrence tree. The original decoder continues to reject the new payload. The spatial reader consumes the new payload and uses the original resolver for all embedded native operands. Legacy catalog records, including the 26-byte seed for running, retain their identities.
+`hc.spatial-word/3` is a new payload in the original MSB-first four-field envelope. Its version tag begins with FE, impossible in valid UTF-8 and distinct from the FF reference tag. The spatial reader dispatches FE 01 records to their historical tip-to-tip placement. FE 02 retains concentric alphabetical bearings. Newly compiled records use FE 03 for concentric frequency-even bearings. A prior base supplied explicitly to a new construction retains its exact input bytes while the outer profile applies its own placement to the embedded occurrence tree. The original decoder continues to reject the new payload. The spatial reader consumes the new payload and uses the original resolver for all embedded native operands. Legacy catalog records, including the 26-byte seed for running, retain their identities.
 
 | Field in logical order | Encoding |
 |---|---|
 | Left side | Four zero bits |
-| Format and spelling mode | FE 02 followed by 00 for local or 01 for wide |
+| Format and spelling mode | FE 03 followed by 00 for local or 01 for wide |
 | Source bank | Big-endian u16 count. For each entry, NUL-terminated UTF-8 physical filename, big-endian u16 byte count, exact native GNL bytes. Zero-based bank order follows the writer's sorted physical names. |
 | Edits | Base then affix. Each stores u16 source index, u8 scalar start, u8 exclusive end, u8 insertion count, one u16 glyph index per insertion. |
 | Active parts | u8 count. Each stores u8 owner (0 base, 1 affix), u16 source index and u8 start/end of the retained window. Inserted glyphs use [0,1). |
-| Spatial program | One instruction tree per active part. 00 is a gap at an original source ordinal. 01 is a ray with u16 source index and u8 turn index (FF means unresolved). 02 is a sequence. 03 and 04 are stars with host left and right. Containers store u16 source index, u8 arity and child instructions in original order. All central turns use denominator 27. |
+| Spatial program | One instruction tree per active part. 00 is a gap at an original source ordinal. 01 is a ray with u16 source index and u8 turn index 0–234; FF introduces a big-endian u24 SPACE-relative fallback index. 02 is a sequence. 03 and 04 are stars with host left and right. Containers store u16 source index, u8 arity and child instructions in original order. Frequency slots use denominator 235. Reserved bytes EB–FE, surrogate holes and fallback encodings of observed characters are rejected. |
 | Whole radius | One u8 equal to the active-part count |
 | Right side | Four zero bits |
 

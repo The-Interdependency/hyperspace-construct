@@ -37,7 +37,7 @@ source licenses and attribution in [English/source/](English/source/README.md).
 
 ## Emit a spatial word
 
-Run `python3 tools/spatial-word.py --root=run --affix=-ing --target=running --output words`. Each witnessed construction emits its own `running.gnl`. The [spatial word profile](spatial/README.md) describes readback, the bitstream, all seven examples and the remaining host-site pose.
+Run `python3 tools/spatial-word.py --root=run --affix=-ing --target=running --output words`. Each witnessed construction emits its own `running.gnl` with the 235-position combined EWT/written-GUM frequency-even carrier. The native file stores these bearings before any display selection. The [spatial word profile](spatial/README.md) describes readback, the bitstream, all seven examples and the remaining host-site pose.
 
 ### Unicode bearing display
 
