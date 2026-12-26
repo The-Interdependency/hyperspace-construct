@@ -53,38 +53,27 @@ def inspect(path):
     return json.loads(result)
 
 
-def plot(rows, box, label):
+def plot(circles, box, label, extent=None):
     x,y,w,h=box
     pen.rounded_rectangle((x,y,x+w,y+h),14,fill='#e9efea')
     text(x+14,y+10,label,18,MUTED,'Sans-Bold')
-    if not rows:
+    if not circles:
         return
-    points=[(v['x'],v['y']) for r in rows for v in (r['origin'],r['tip'])]
-    lo,hi=min(p[0] for p in points),max(p[0] for p in points)
-    top,bot=min(p[1] for p in points),max(p[1] for p in points)
-    zoom=min((w-100)/max(hi-lo,0.001),(h-112)/max(bot-top,0.001))
-    def xy(v):
-        return (x+w/2+(v['x']-(lo+hi)/2)*zoom, y+h/2+13+(v['y']-(top+bot)/2)*zoom)
-    ox,oy=xy(rows[0]['origin'])
-    for i,r in enumerate(rows):
-        a,b=xy(r['origin']),xy(r['tip'])
-        col=PLUM if r['id']=='n.gnl' else TEAL
-        pen.line([a,b],fill=col,width=4)
-        pen.ellipse((b[0]-5,b[1]-5,b[0]+5,b[1]+5),fill=col)
-        # Keep multiple near-coincident tips readable via the ordered legend.
-    pen.rectangle((ox-5,oy-5,ox+5,oy+5),fill=INK)
-    legend = ' → '.join(r['id'][:-4] for r in rows)
-    if font(19,'SansMono').getlength(legend) > w-28:
-        legend = ' '.join(r['id'][:-4] for r in rows)
+    longest = extent if extent is not None else max(c['radius'] for c in circles)
+    zoom=min(w-50,h-88)/(2*longest)
+    cx,cy=x+w/2,y+h/2+4
+    for c in circles:
+        r=c['radius']*zoom
+        pen.ellipse((cx-r,cy-r,cx+r,cy+r),outline='#9db2ae',width=2)
+    for c in circles:
+        dot=c['point']
+        tip=(cx+dot['x']*zoom, cy+dot['y']*zoom)
+        col=PLUM if c['id']=='n.gnl' else TEAL
+        pen.line([(cx,cy),tip],fill=col,width=2)
+        pen.ellipse((tip[0]-4,tip[1]-4,tip[0]+4,tip[1]+4),fill=col)
+    pen.rectangle((cx-3,cy-3,cx+3,cy+3),fill=INK)
+    legend=' '.join(c['id'][:-4] for c in circles)
     text(x+14,y+h-32,legend,19,INK,'SansMono')
-
-
-def active_charts(record):
-    charts={}
-    for r in record['occurrences']:
-        if r['op']=='ray' and r['tip']:
-            charts.setdefault(r['origin']['chart'],[]).append(r)
-    return list(charts.values())
 
 
 def bits_section(title, lines, note):
@@ -111,7 +100,7 @@ def build(directory,output,nested=None):
         text(300,222+i*82,desc,24)
     para(524,'The extra n points to the same n.gnl as the n inside run and the n inside -ing. Three paths enter one definition.')
     hold()
-    page('Local SPACE  /  03','Give a ray its turn')
+    page('Unit circle  /  03','Locate the baseline bearing')
     cx,cy,rad=358,390,148
     pen.ellipse((cx-rad,cy-rad,cx+rad,cy+rad),outline='#b9c5bf',width=2)
     for i,g in enumerate(' abcdefghijklmnopqrstuvwxyz'):
@@ -119,38 +108,39 @@ def build(directory,output,nested=None):
         xx,yy=cx+rad*math.sin(t),cy-rad*math.cos(t)
         if g=='n': pen.line((cx,cy,xx,yy),fill=PLUM,width=5)
         pen.text((xx,yy),'SPACE' if g==' ' else g,font=font(18,'Sans-Bold'),fill=PLUM if g=='n' else INK,anchor='mm')
-    text(36,595,'n = 14/27 turn from its own SPACE.',25,TEAL,'Sans-Bold')
-    para(645,'This file uses the HC 27-position chart. SPACE is also the zero direction in each local frame.',20,55)
+    text(36,595,'n = 14/27 turn clockwise from SPACE.',25,TEAL,'Sans-Bold')
+    para(645,'All 27 positions are on the circumference at radius 1. SPACE occupies the top. The center is the origin.',20,55)
     hold()
-    chains=active_charts(run)
-    for i,name in enumerate(['Place r','Attach u','Attach the first n','Attach the extra n']):
-        page('Sequential frame  /  04',name)
-        plot(chains[0][:i+1],(38,205,644,318),'WORD-LOCAL COORDINATES')
-        r=chains[0][i]
-        text(39,550,r['path']+'     '+r['id'],25,PLUM,'SansMono')
-        text(39,597,'radius = 1/'+str(2**r['depth'])+'   •   turn = '+str(r['turn'][0])+'/27',24)
-        para(652,'Start at the previous tip. Measure the turn from its heading. The square marks the first SPACE.',20,58)
+    circles=run['circles']
+    extent=max(c['radius'] for c in circles)
+    for i,c in enumerate(circles):
+        page('Concentric affixiation  /  04',f"Circle {i+1} of {len(circles)}    {c['id'][:-4]}")
+        plot(circles[:i+1],(38,194,644,344),'SHARED CENTER  /  FIXED SCALE',extent)
+        text(39,552,c['path']+'     '+c['id'],25,PLUM,'SansMono')
+        text(39,598,'radius = 1/'+str(2**c['depth'])+'   •   turn = '+str(c['turn'][0])+'/27',24)
+        para(651,'Each occurrence contributes one circle carrying one letter bearing. Equal-radius circles coincide in this view.',20,58)
         hold(2.6)
-    page('Affixiate frame  /  05','Open the suffix star')
-    plot(chains[1],(38,206,644,316),'SUFFIX-LOCAL COORDINATES')
-    para(549,'i, n and g each start at the same SPACE. Each ray has full radius inside -ing. The whole suffix occupies the third slot, at 1/8 of the word radius.',22,52)
+    page('Affixiate interior  /  05','Three circles in -ing')
+    suffix=[c for c in circles if c['path'].startswith('word/2/')]
+    for i,c in enumerate(suffix):
+        plot([c],(38+218*i,230,205,220),c['id'][:-4],extent=1/8)
+    para(501,'Separate views expose the three occurrence circles. Affixiating them gives them the same center. All three have full radius inside -ing and radius 1/8 inside running.',23,51)
     hold()
-    page('Attachment  /  06','Bind the marked host')
-    plot(chains[0],(38,233,310,272),'HOST')
-    plot(chains[1],(370,233,312,272),'SUFFIX')
-    para(555,'The suffix binds its left host site to the extra n’s tip. Each panel has its own scale and origin. The host-site pose inside the star is open.',23,49)
+    page('Attachment  /  06','Keep the host and suffix')
+    plot(circles,(38,200,644,325),'RUNNING  /  ALL SEVEN CIRCLES',extent)
+    para(553,'The ordered tree retains run, the extra n, then -ing with its host to the left. The three n occurrences share one bearing and occupy three distinct radii.',23,49)
     hold()
     page('Encoding  /  07','Pack the actual file')
-    fields=[('4 bits','left side   0000'),('183 bytes','payload   FE 01 …'),('8 bits','depth   00000011'),('4 bits','right side   0000')]
+    fields=[('4 bits','left side   0000'),('183 bytes','payload   FE 02 …'),('8 bits','depth   00000011'),('4 bits','right side   0000')]
     data=file.read_bytes()
-    fields[1]=(str(len(data)-2)+' bytes','payload   FE 01 …')
+    fields[1]=(str(len(data)-2)+' bytes','payload   FE 02 …')
     for i,(a,b) in enumerate(fields):
         text(42,218+i*72,a,24,PLUM,'SansMono')
         text(244,218+i*72,b,26,INK,'SansMono')
     para(550,'The payload holds the source files, two edits, ordered spans and the spatial instructions. Pack MSB first. The payload begins four bits into the first byte.',22,54)
     hold()
     page('Encoding  /  08','Read across byte edges')
-    for i,s in enumerate(['left   tag FE       version 01','0000 | 11111110 | 00000001','00001111  11100000  0001…']):
+    for i,s in enumerate(['left   tag FE       version 02','0000 | 11111110 | 00000010','00001111  11100000  0010…']):
         text(40,232+i*72,s,26,TEAL if i==1 else INK,'SansMono')
     para(495,'The first physical byte is 0F. The field boundaries and the physical byte boundaries differ by four bits. Next, read the complete running.gnl bitstream.',22,50)
     hold()
@@ -164,7 +154,7 @@ def build(directory,output,nested=None):
     text(40,313,'01     ray instruction',24)
     text(40,369,f'{idx:04X}   source-bank index for n.gnl',24)
     text(40,425,'0E     bearing 14 on the 27-position chart',24)
-    para(527,'The same instruction occurs at payload offsets '+', '.join(map(str,offsets))+'. Its place in each frame supplies its attachment and radius. Offsets here start at FE.',22,49)
+    para(527,'The same letter bearing occurs at payload offsets '+', '.join(map(str,offsets))+'. Its place in each frame supplies its attachment and radius. Offsets here start at FE.',22,49)
     hold(4.5)
     for off in range(0,len(data),40):
         end=min(off+40,len(data))
@@ -189,14 +179,12 @@ def build(directory,output,nested=None):
             part_name=part['id'][:-4]
             parts.append(part_name+f"[{part['span'][0]}:{part['span'][1]}]")
         text(38,275,'   '.join(parts),19,INK,'SansMono')
-        cs=active_charts(v)
-        for j,rs in enumerate(cs[:2]):
-            plot(rs,(38+j*332,338,312,214),'LOCAL FRAME '+str(j+1))
+        plot(v['circles'],(38,315,644,254),'WORD  /  CONCENTRIC OCCURRENCES')
         explains={'happiness':'Retain happ from happy. Insert i and attach -ness. The complete happy.gnl still contains y.',
                   'reductionism':'Attach the intact -ism star to reduction. The source bank retains the ordered interior of reduction.',
                   'unendurability':'Attach un- before endurability. The marked site faces the host on the right.',
                   'making':'Keep mak from make and attach -ing. The removed e stays addressable in the source.',
-                  'co-operate':'Keep the co- star. Insert one literal hyphen before operate. Its letter-chart turn is open.',
+                  'co-operate':'Keep the co- star. Insert one literal hyphen before operate. Its own bearing is 20/33 on the marks circle.',
                   'dying':'Wide replacement keeps d, removes ie, inserts y, then attaches the intact -ing star.'}
         para(591,explains[word],22,53)
         hold(3.8)

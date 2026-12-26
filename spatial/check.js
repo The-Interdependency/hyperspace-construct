@@ -27,6 +27,17 @@ for (const [word,num] of Object.entries(words)) {
       near(Math.hypot(ray.tip.x-ray.origin.x, ray.tip.y-ray.origin.y),2**-ray.depth);
       near(ray.tip.heading,(ray.origin.heading+ray.turn[0]/ray.turn[1])%1);
     }
+    assert.equal(result.packet.version,2);
+    assert.equal(result.baseline.radius,1);
+    assert.deepEqual(result.baseline.glyphs,[' ', ...'abcdefghijklmnopqrstuvwxyz']);
+    assert.equal(result.circles.map(c=>c.id.slice(0,-4)).join(''),word.replaceAll('-',''));
+    assert.equal(new Set(result.circles.map(c=>c.path)).size,result.circles.length);
+    for (const c of result.circles) {
+      assert.deepEqual(c.center,result.baseline.center);
+      const turn = result.baseline.glyphs.indexOf(c.id.slice(0,-4)) / 27;
+      near(c.point.x,2**-c.depth * Math.sin(2*Math.PI*turn));
+      near(c.point.y,-(2**-c.depth) * Math.cos(2*Math.PI*turn));
+    }
     count++;
   }
 }
@@ -35,12 +46,13 @@ const ns=running.occurrences.filter(o=>o.id==='n.gnl');
 assert.deepEqual(ns.map(n=>n.path),['word/0/2','word/1','word/2/1']);
 assert.deepEqual(ns.map(n=>n.localDepth),[3,2,0]);
 assert.deepEqual(running.packet.parts.map(p=>p.id),['run.gnl','n.gnl','-ing.gnl']);
-assert.deepEqual(ns[1].origin,ns[0].tip);
+assert.deepEqual(ns.map(n=>n.tip.heading),[14/27,14/27,14/27]);
+assert.deepEqual(ns.map(n=>2**-n.depth),[1/16,1/4,1/8]);
 const spokes=running.occurrences.filter(o=>o.path.startsWith('word/2/'));
 assert.deepEqual(spokes.map(o=>o.depth),[3,3,3]);
 assert.deepEqual(spokes.map(o=>o.origin),[spokes[0].origin,spokes[0].origin,spokes[0].origin]);
 assert.equal(running.ports[0].hostSide,'left');
-assert.deepEqual(running.ports[0].hostSpace,ns[1].tip);
+assert.deepEqual(running.ports[0].center,running.baseline.center);
 const alt=inspect(variant('running',2));
 assert.notEqual(running.packet.parts[1].owner,alt.packet.parts[1].owner);
 const happy=inspect(variant('happiness'));
@@ -51,10 +63,18 @@ const co=inspect(variant('co-operate'));
 assert.equal(co.ports[0].hostSide,'right');
 assert.equal(co.occurrences.filter(o=>o.id==='-.gnl').length,1);
 assert.ok(co.occurrences.find(o=>o.id==='-.gnl').turn===null);
-assert.equal(co.ports[0].hostSpace.chart,co.occurrences.find(o=>o.id==='-.gnl').origin.chart);
+assert.deepEqual(co.occurrences.find(o=>o.id==='-.gnl').localBearing,{chart:'marks',turn:[20,33]});
+assert.deepEqual(co.circles[0].center,co.circles.at(-1).center);
 // A literal SPACE consumes an occurrence as well as carrying zero turn.
 const literal=place({op:'sequence',children:[{id:' .gnl',op:'ray',turn:[0,27]}]});
 assert.equal(literal.occurrences[1].tip.y,-0.5);
+const coincident=place({op:'star',host:'left',children:[
+  {id:'s.gnl',op:'ray',turn:[19,27]}, {id:'s.gnl',op:'ray',turn:[19,27]}]});
+assert.equal(coincident.circles.length,2);
+assert.deepEqual(coincident.circles[0].point,coincident.circles[1].point);
+assert.notEqual(coincident.circles[0].path,coincident.circles[1].path);
+const legacy=inspect(encode({...running.packet,version:1}));
+assert.deepEqual(legacy.occurrences[3].origin,legacy.occurrences[2].tip);
 const broken=read(bytes).packet;
 broken.frame.children[0].children[1].turn=[2,27];
 assert.throws(()=>read(encode(broken)));

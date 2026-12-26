@@ -1,5 +1,5 @@
 'use strict';
-// hc.spatial-word/1. The native catalog and the independently packaged v1 codec
+// hc.spatial-word/2. The native catalog and the independently packaged v1 codec
 // stay intact. A spatial file embeds the exact native definitions it consumes.
 const fs = require('node:fs');
 const Bits = require('../src/gnl-bits');
@@ -7,7 +7,7 @@ const Gnl = require('../src/gnl');
 const Storage = require('../src/gnl-storage');
 const { inventories } = require('../src/model');
 
-const TAG = Buffer.from([0xfe, 1]);
+const CURRENT_VERSION = 2;
 const utf8 = new TextDecoder('utf-8', {fatal: true, ignoreBOM: true});
 const transport = {
   spellingOf: name => Storage.decodeName(name).slice(0, -4),
@@ -61,7 +61,7 @@ function activeLeaves(node) {
   return node.op === 'ray' ? [node] : node.children.flatMap(activeLeaves);
 }
 
-function compile(patch, bank, baseBytes = null) {
+function compile(patch, bank, baseBytes = null, version = CURRENT_VERSION) {
   requireThat(patch.schema === 'hc.spelling-patch/1', 'Expected a spelling patch');
   const records = new Map(), operands = new Map();
   function definition(logical) {
@@ -130,7 +130,7 @@ function compile(patch, bank, baseBytes = null) {
   const frame = {op:'sequence', children};
   const recovered = activeLeaves(frame).map(glyph).join('');
   requireThat(recovered === patch.target, 'Spatial construction does not reproduce target');
-  const packet = {chart:'hc.central-27/1', mode:patch.mode, edits, parts, frame,
+  const packet = {version, chart:'hc.central-27/1', mode:patch.mode, edits, parts, frame,
     sources:Object.fromEntries([...records].sort(([a],[b]) => a < b ? -1 : a > b ? 1 : 0))};
   if (baseBytes) packet.baseRecord = Buffer.from(baseBytes).toString('base64');
   return {packet, recovered};
@@ -139,7 +139,9 @@ function compile(patch, bank, baseBytes = null) {
 const OPCODES = {gap:0, ray:1, sequence:2, left:3, right:4};
 
 function encode(packet) {
-  const chunks = [TAG];
+  const version = packet.version ?? 1;
+  requireThat(version === 1 || version === CURRENT_VERSION, 'Unknown spatial version');
+  const chunks = [Buffer.from([0xfe, version])];
   function byte(n) {
     requireThat(Number.isInteger(n) && n >= 0 && n <= 255, 'Field exceeds one byte');
     chunks.push(Buffer.from([n]));
@@ -188,7 +190,7 @@ function encode(packet) {
 
 function read(bytes) {
   const {left, radius, right, payload} = Bits.decode(bytes);
-  requireThat(left === 0 && right === 0 && Buffer.from(payload.slice(0,2)).equals(TAG), 'Unknown spatial envelope');
+  requireThat(left === 0 && right === 0 && payload[0] === 0xfe && [1,CURRENT_VERSION].includes(payload[1]), 'Unknown spatial envelope');
   let offset = 2;
   function take(n) {
     requireThat(offset + n <= payload.length, 'Truncated spatial field');
@@ -235,7 +237,7 @@ function read(bytes) {
   const parts = Array.from({length:radius}, () => ({owner:byte(),id:ref(),span:[byte(),byte()]}));
   const frame = {op:'sequence',children:Array.from({length:radius},getNode)};
   requireThat(offset === payload.length, 'Trailing spatial instructions');
-  const p = {chart:'hc.central-27/1', mode, edits, parts, frame, sources};
+  const p = {version:payload[1], chart:'hc.central-27/1', mode, edits, parts, frame, sources};
   if (baseBytes) p.baseRecord = Buffer.from(baseBytes).toString('base64');
   // Rebuild the field from the embedded source bytes; reject divergent rays,
   // windows, ports, unreferenced records, or edges even if spelling survives.
@@ -248,7 +250,7 @@ function read(bytes) {
   const recovered = activeLeaves(p.frame).map(glyph).join('');
   const checked = compile({schema:'hc.spelling-patch/1', mode:p.mode, root_reference:p.edits[0].id,
     affix_reference:p.edits[1].id, patches, side:af.left === 15 ? 'prefix' : 'suffix',
-    ordered_segments:p.parts.map(s => ({reference:s.id, span:s.span})), target:recovered}, p.sources, baseBytes);
+    ordered_segments:p.parts.map(s => ({reference:s.id, span:s.span})), target:recovered}, p.sources, baseBytes, p.version);
   requireThat(encode(checked.packet).equals(Buffer.from(bytes)), 'Embedded geometry and native construction differ');
   return {packet:p, recovered, radius};
 }
@@ -256,7 +258,7 @@ function read(bytes) {
 // Each chart has its own SPACE and exact polar program. XY coordinates are
 // evaluations of that program. Starting a new chart never asserts a transform
 // into its parent. The port constraint records precisely which frames meet.
-function place(frame) {
+function placeLegacy(frame) {
   const occurrences = [], ports = [], charts = [];
   function chart(id, reason) {
     charts.push({id,reason});
@@ -305,9 +307,48 @@ function place(frame) {
   return {occurrences, ports, charts};
 }
 
+// v2 uses a unit reference circle and one concentric, single-bearing circle
+// per active letter or literal SPACE. Circle identity is its occurrence path.
+// The origin marks the shared center. U+0020 occupies the zero-turn perimeter.
+function place(frame) {
+  const origin = {chart:'word/SPACE', x:0, y:0, heading:0};
+  const baseline = {center:origin, radius:1, glyphs:inventories.letters, zero:' '};
+  const occurrences = [], circles = [], ports = [];
+  function visit(node, path, depth, localDepth) {
+    const row = {path, id:node.id || null, op:node.op, depth, localDepth, origin};
+    occurrences.push(row);
+    if (node.op === 'ray') {
+      row.turn = node.turn;
+      row.tip = null;
+      if (node.turn === null) {
+        const mark = inventories.marks.indexOf(glyph(node));
+        if (mark >= 0) row.localBearing = {chart:'marks', turn:[mark,inventories.marks.length]};
+        return;
+      }
+      const heading = node.turn[0] / node.turn[1];
+      const radius = 2 ** -depth;
+      const angle = 2 * Math.PI * heading;
+      row.tip = {chart:origin.chart, x:radius*Math.sin(angle), y:-radius*Math.cos(angle), heading};
+      circles.push({path, id:node.id, center:origin, depth, radius, turn:node.turn, point:row.tip});
+      return;
+    }
+    if (node.op === 'star') {
+      row.center = origin;
+      ports.push({star:path, hostSide:node.host, center:origin, portBearing:null});
+    }
+    node.children.forEach((child, i) => {
+      if (!child) return;
+      const exponent = node.op === 'star' ? 0 : i + 1;
+      visit(child, path + '/' + i, depth + exponent, exponent);
+    });
+  }
+  visit(frame, 'word', 0, 0);
+  return {baseline, circles, occurrences, ports, charts:[{id:origin.chart, reason:'common word center and baseline'}]};
+}
+
 function inspect(bytes) {
   const {packet, recovered, radius} = read(bytes);
-  return {recovered, radius, ...place(packet.frame), packet};
+  return {recovered, radius, ...(packet.version === 1 ? placeLegacy(packet.frame) : place(packet.frame)), packet};
 }
 module.exports = {compile, encode, read, inspect, place};
 if (require.main === module) {

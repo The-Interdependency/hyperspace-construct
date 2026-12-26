@@ -15,27 +15,28 @@ node spatial/check.js words
 
 An emitted word contains its own exact source definitions and an executable polar frame. The reader walks the frame to recover its spelling, then verifies all rays, source windows and joins against the embedded definitions. It uses no corpus or external sidecar. This verifies internal consistency. The emitter reads the actual checksum-verified bundle and uses the pinned spelling operator for corpus provenance.
 
-The chart is explicitly named `hc.central-27/1` here. Its zero is SPACE. The HC interface's clockwise SPACE, a–z ordering supplies the local coordinate convention. Changing the carrier changes the construction version. A literal SPACE is a zero-turn occurrence with a radius. A local frame's SPACE datum consumes no text. Other glyphs retain their identity with an open turn. In particular, the punctuation circle supplies no selected transport into the letter chart.
+The baseline is a unit circle with SPACE and the 26 lowercase letters on its circumference. The HC ordering places SPACE at twelve o’clock and proceeds clockwise through a–z. The center is the common origin. A literal SPACE occupies a circle of its own at zero turn.
 
-For sequence edge i starting at 1, child frame radius is parent radius times 2^-i, following the newer HC catalog. For star edges the exponent is zero. Along a path, exponents add. This preserves PR #4's increasing depth order, which differs from UCNS's historical append-and-rescale order. A ray's origin is the preceding tip and its zero direction is the inherited heading. In the displayed planar coordinates, measured clockwise from up,
+Affixiation makes the occurrence circles concentric. Each active letter selects exactly one baseline bearing on its own circle. Its path through the retained construction identifies its circle even when the same glyph, radius and point occur twice. All bearings use the baseline’s zero. The exact geometry is given by the carrier index, the denominator 27 and the integer depth.
 
 ```
-heading = (incoming heading + local turn) mod 1
-tip = origin + 2^(-path depth) * (sin(2π heading), -cos(2π heading))
+r = 2^(-path depth)
+turn = baseline index / 27
+point = center + r * (sin(2π turn), -cos(2π turn))
 ```
 
-A sequence child opens at its attachment and evaluates its own rays at the composed scale. Its last retained tip and direction feed the following occurrence. Its frame radius and its origin-to-tip displacement are different quantities. An edit is a window into the canonical source tree. Its retained edges keep their original ordinals, omitted edges consume no path step, and every original byte remains recoverable. This file profile represents clipping explicitly. It makes no claim that the old spelling bytes alone select a spatial reconstruction.
+The existing HC radius rule sets the local depth of the ith sequence child to i (starting at 1), and each affix-star child to zero. Depths add along a path. Equal-radius occurrence circles can coincide. For running, the n inside run occupies radius 1/16, the inserted n occupies 1/4, and the n inside -ing occupies 1/8. All three select 14/27 turn. The i, n and g inside -ing each retain their own full-radius local circle and their original occurrence order.
 
-A star opens its own chart. Its children start from one SPACE and have equal local radii. The star opcode distinguishes the host on the left from the host on the right. A join binds the appropriate host frame. Its rigid transform into the star frame stays open until the marked site's coordinates and oriented SPACE are specified. Local chart coordinates remain available on both sides. Coordinates with different chart IDs cannot be subtracted. A cropped-away affix still has its complete source and host side in the edit record. The compiler claims no linguistic ranking, inferred meaning, physical z-axis or universal carrier.
+Each source window retains its original ordinals, clipped positions and native bytes. Prefix and suffix nodes retain the marked host side. No additional perimeter bearing for a host marker is assigned. A literal hyphen has a local display bearing of 20/33 on the marks circle. Its placement on the word construction remains open. An unplaced mark leaves the concentric positions of the surrounding letters intact.
 
 ## Bitstream
 
-`hc.spatial-word/1` is a new payload in the original MSB-first four-field envelope. Its version tag begins with FE, impossible in valid UTF-8 and distinct from the FF reference tag. The original decoder continues to reject the new payload. The spatial reader consumes the new payload and uses the original resolver for all embedded native operands. Legacy catalog records, including the 26-byte seed for running, retain their identities.
+`hc.spatial-word/2` is a new payload in the original MSB-first four-field envelope. Its version tag begins with FE, impossible in valid UTF-8 and distinct from the FF reference tag. The spatial reader dispatches FE 01 records to their historical tip-to-tip placement. Newly compiled records use FE 02. A prior base supplied explicitly to a new construction retains its exact input bytes while the outer profile applies its own placement to the embedded occurrence tree. The original decoder continues to reject the new payload. The spatial reader consumes the new payload and uses the original resolver for all embedded native operands. Legacy catalog records, including the 26-byte seed for running, retain their identities.
 
 | Field in logical order | Encoding |
 |---|---|
 | Left side | Four zero bits |
-| Format and spelling mode | FE 01 followed by 00 for local or 01 for wide |
+| Format and spelling mode | FE 02 followed by 00 for local or 01 for wide |
 | Source bank | Big-endian u16 count. For each entry, NUL-terminated UTF-8 physical filename, big-endian u16 byte count, exact native GNL bytes. Zero-based bank order follows the writer's sorted physical names. |
 | Edits | Base then affix. Each stores u16 source index, u8 scalar start, u8 exclusive end, u8 insertion count, one u16 glyph index per insertion. |
 | Active parts | u8 count. Each stores u8 owner (0 base, 1 affix), u16 source index and u8 start/end of the retained window. Inserted glyphs use [0,1). |
