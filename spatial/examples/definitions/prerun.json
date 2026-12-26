@@ -2,7 +2,7 @@
   "name": "prerun",
   "source": "English Wiktionary contributors, prerun, English noun sense 1, revision 87423417. https://en.wiktionary.org/w/index.php?title=prerun&oldid=87423417 (CC BY-SA 4.0)",
   "text": "The act of running something in advance.",
-  "words": {"running": "../direct/construction-01/running.gnl"},
-  "entries": {"0":2,"2":2,"4":1,"6":6,"8":8,"10":1,"12":6},
-  "entry": 13
+  "words": {
+    "running": "../direct/construction-01/running.gnl"
+  }
 }

@@ -7,7 +7,8 @@ const F = require('../src/frequency235');
 const Word = require('./word');
 
 const utf8 = new TextDecoder('utf-8', {fatal:true, ignoreBOM:true});
-const MAGIC = Buffer.from([0xfd, 1]);
+const Stack = require('./stack');
+const MAGIC = Buffer.from([0xfd, 2]);
 const NONE = 0xffffffff;
 const POLAR = NONE - 1;
 const TAG = {scalar:0, spelling:1, word:2, definition:3};
@@ -48,17 +49,6 @@ function cursor(input) {
 function tokenize(text) {
   return text.match(/[\p{L}\p{M}\p{N}]+|[^\p{L}\p{M}\p{N}]/gu) || [];
 }
-function attachment(site, count) {
-  if (site == null) return uint(NONE);
-  if (Array.isArray(site?.turn)) {
-    const [n,d] = site.turn;
-    check(site.turn.length === 2 && Number.isInteger(n) && Number.isInteger(d) &&
-      n >= 0 && n < d && d <= NONE, 'Invalid SPACE location on the unit circle');
-    return Buffer.concat([uint(POLAR),uint(n),uint(d)]);
-  }
-  check(Number.isInteger(site) && site >= 0 && site < count && site < POLAR, 'SPACE occurrence outside child interior');
-  return uint(site);
-}
 function getAttachment(input) {
   const tag = input.number();
   if (tag === NONE) return null;
@@ -72,16 +62,18 @@ function compile(spec, directory = '.') {
   const tokens = collection ? spec.definitions : (spec.tokens || tokenize(spec.text));
   check(Array.isArray(tokens) && tokens.length > 0 && spec.name, 'Expected named, nonempty construction');
   const words = spec.words || {};
+  check(spec.entry === undefined && spec.entries === undefined, 'The cylinder uses each child’s existing SPACE');
   const chunks = [MAGIC, Buffer.from([Number(collection)]), string(spec.name), string(spec.source || ''),
-    attachment(spec.entry, tokens.length), uint(tokens.length)];
+    uint(tokens.length)];
   const recovered = [];
-  tokens.forEach((item, i) => {
-    let tag, data, entry = uint(NONE);
+  tokens.forEach(item => {
+    let tag, data;
     if (collection) {
       tag = TAG.definition;
       data = fs.readFileSync(path.resolve(directory, item));
       check(!read(data).collection, 'Expected a definition in this collection');
     } else {
+      check(item?.entry === undefined, 'Word SPACE comes from the child frame');
       const token = typeof item === 'string' ? item : item.text;
       check(typeof token === 'string' && token.length && Buffer.from(token).toString() === token, 'Invalid token');
       recovered.push(token);
@@ -89,7 +81,6 @@ function compile(spec, directory = '.') {
       const chars = Array.from(token);
       const isWord = typeof item === 'object' ? item.kind === 'word' || Boolean(word) : /^[\p{L}\p{M}\p{N}]+$/u.test(token);
       if (isWord) {
-        entry = attachment(typeof item === 'object' && item.entry != null ? item.entry : spec.entries?.[i], chars.length);
         if (word) {
           tag = TAG.word;
           data = fs.readFileSync(path.resolve(directory, word));
@@ -104,7 +95,7 @@ function compile(spec, directory = '.') {
         data = scalarBytes(token);
       }
     }
-    chunks.push(Buffer.from([tag]), entry, field(data));
+    chunks.push(Buffer.from([tag]), field(data));
   });
   if (!collection) check(recovered.join('') === spec.text, 'Tokens differ from source text');
   const bytes = Buffer.from(Bits.encode({left:0,right:0,radius:0,payload:Buffer.concat(chunks)}));
@@ -116,7 +107,7 @@ function wordInterior(bytes, embedded) {
   if (embedded) {
     const word = Word.inspect(bytes);
     check(word.packet.version === 3, 'Definition requires a 235-carrier spatial word');
-    return {text:word.recovered, frame:word.packet, rays:word.circles.map(c => ({
+    return {space:word.stack.space, text:word.recovered, frame:word.packet, rays:word.circles.map(c => ({
       path:c.path, glyph:c.id.slice(0,-4), depth:c.depth, turn:c.turn
     }))};
   }
@@ -126,27 +117,31 @@ function wordInterior(bytes, embedded) {
     rays.push({path:'word/'+rays.length, glyph, depth:rays.length+1, turn:F.turn(glyph)});
   }
   check(rays.length, 'Empty spelling');
-  return {text:rays.map(r=>r.glyph).join(''), rays};
+  return {space:Stack.frameSpace(), text:rays.map(r=>r.glyph).join(''), rays};
 }
 
 function read(bytes, nesting = 0) {
   check(nesting <= 1, 'Nested definition collections are unsupported');
   const envelope = Bits.decode(bytes);
   const input = cursor(envelope.payload);
-  check(!envelope.left && !envelope.right && !envelope.radius && input.take(2).equals(MAGIC), 'Invalid definition envelope');
+  const [tagByte,version] = input.take(2);
+  check(!envelope.left && !envelope.right && !envelope.radius && tagByte === 0xfd &&
+    [1,2].includes(version), 'Invalid definition envelope');
   const kind = input.take(1)[0];
   check(kind <= 1 && (!nesting || !kind), 'Invalid definition kind');
   const name = utf8.decode(input.block()), source = utf8.decode(input.block());
-  const entry = getAttachment(input), count = input.number(), children = [];
+  const entry = version === 1 ? getAttachment(input) : null, count = input.number(), children = [];
   check(name && count && (typeof entry !== 'number' || entry < count), 'Invalid definition header');
   for (let i=0; i<count; i++) {
     const startBit = 4 + 8*input.position();
-    const tag = input.take(1)[0], landmark = getAttachment(input), data = input.block();
+    const tag = input.take(1)[0], landmark = version === 1 ? getAttachment(input) : null, data = input.block();
     const row = {index:i, depth:i+1, startBit, endBit:4+8*input.position()};
     if (kind) {
       check(tag === TAG.definition && landmark === null, 'Invalid collection member');
       const child = read(data, nesting+1);
-      Object.assign(row,{kind:'definition', text:child.name, turn:child.turn, child});
+      check(version === 1 || child.space, 'Rebuild the legacy definition before stacking it');
+      Object.assign(row,{kind:'definition', text:child.name, child});
+      if (version === 1) row.turn = child.turn;
     } else if (tag === TAG.scalar) {
       const atom = cursor(data), glyph = atom.scalar();
       check(atom.done() && landmark === null, 'Invalid scalar member');
@@ -157,6 +152,11 @@ function read(bytes, nesting = 0) {
       check(typeof landmark !== 'number' || landmark < child.rays.length, 'Invalid word SPACE occurrence');
       // A scalar tip is its retained SPACE site. Radial projection from
       // the common center preserves this exact ray at the enclosing scale.
+      if (version === 2) {
+        Object.assign(row,{kind:'word',text:child.text,child});
+        children.push(row);
+        continue;
+      }
       const site = child.rays[landmark];
       Object.assign(row,{kind:'word',text:child.text,landmark:site?.path ?? landmark,
         turn:landmark?.turn ?? site?.turn ?? (child.rays.length === 1 ? child.rays[0].turn : null),child});
@@ -164,6 +164,10 @@ function read(bytes, nesting = 0) {
     children.push(row);
   }
   check(input.done(), 'Unexpected trailing definition bytes');
+  if (version === 2) {
+    return {profile:'hc.spatial-definition/2',collection:Boolean(kind),name,source,
+      text:kind ? null : children.map(c=>c.text).join(''), space:Stack.frameSpace(),children};
+  }
   return {profile:'hc.spatial-definition/1',collection:Boolean(kind),name,source,
     text:kind ? null : children.map(c=>c.text).join(''), entry,
     turn:entry?.turn ?? children[entry]?.turn ?? null, children};
@@ -171,7 +175,22 @@ function read(bytes, nesting = 0) {
 
 // A frame's SPACE is its local origin. Each child opens at the tip of its
 // incoming spoke. Local polar fields remain exact when a projection collapses.
+function cylinder(record) {
+  const rows = [];
+  function visit(children, parent, origin) {
+    children.forEach((child,i) => {
+      const id = parent+'/'+(child.index ?? child.path);
+      const disk = Stack.layer(origin, child.child?.space ?? Stack.frameSpace(), i+1, child.turn ?? null, child.depth);
+      rows.push({id,parent,kind:child.kind || 'glyph',text:child.text ?? child.glyph,...disk});
+      if (child.child) visit(child.child.children || child.child.rays,id,child.child.space);
+    });
+  }
+  visit(record.children,'root',record.space);
+  return rows;
+}
+
 function geometry(record) {
+  if (record.profile === 'hc.spatial-definition/2') return cylinder(record);
   const rows = [];
   function visit(children, parent, center, scaleDepth, heading) {
     for (const child of children) {

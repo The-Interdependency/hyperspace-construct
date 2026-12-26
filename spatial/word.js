@@ -8,6 +8,7 @@ const Storage = require('../src/gnl-storage');
 const { inventories } = require('../src/model');
 
 const Frequency = require('../src/frequency235');
+const Stack = require('./stack');
 const CURRENT_VERSION = 3;
 const supported = version => [1,2,CURRENT_VERSION].includes(version);
 const carrierId = version => version === 3 ? Frequency.profile : 'hc.central-27/1';
@@ -372,7 +373,11 @@ function place(frame, version = CURRENT_VERSION) {
     });
   }
   visit(frame, 'word', 0, 0);
-  return {baseline, circles, occurrences, ports, charts:[{id:origin.chart, reason:'common word center and baseline'}]};
+  const space = Stack.frameSpace(origin);
+  const stack = version === 3 ? {space, layers:circles.map((circle,i) => ({
+    path:circle.path, ...Stack.layer(space, Stack.frameSpace(circle.center), i+1, circle.turn, circle.depth)
+  }))} : undefined;
+  return {baseline, stack, circles, occurrences, ports, charts:[{id:origin.chart, reason:'common word center and baseline'}]};
 }
 
 function inspect(bytes) {
