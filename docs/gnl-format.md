@@ -7,9 +7,13 @@ spellings remain in `English/inventories/words.txt`; construction bases come fro
 `English/inventories/roots.txt`, and affixiates from `English/inventories/affixiates.txt`. The files
 contain construction data, not glossary definitions.
 
-## Specified construction
+## Recorded hc.gnl/1 construction
 
-The user specified these fields and relations:
+These fields and relations describe the existing compact implementation.
+The owner's updated affixiation rule is recorded in
+[the current construction specification](construction-spec.md): newest circle
+at radius 1, every earlier circle halved, including recursive affix interiors.
+The compact implementation's existing fields and relations follow:
 
 - Characters use UTF-8.
 - A four-bit field at each side describes that side's behavior: `0000` means

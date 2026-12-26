@@ -1,0 +1,772 @@
+{
+  "running": [
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "boundary-scalar",
+      "target": "running",
+      "root_reference": "run.gnl",
+      "affix_reference": "-ing.gnl",
+      "side": "suffix",
+      "patches": [
+        {
+          "reference": "run.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            3,
+            3
+          ],
+          "remove": "",
+          "insert_references": [
+            "n.gnl"
+          ]
+        },
+        {
+          "reference": "-ing.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            0,
+            0
+          ],
+          "remove": "",
+          "insert_references": []
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "run.gnl",
+          "span": [
+            0,
+            3
+          ],
+          "coordinates": "root-glyphs"
+        },
+        {
+          "reference": "n.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "glyph"
+        },
+        {
+          "reference": "-ing.gnl",
+          "span": [
+            0,
+            3
+          ],
+          "coordinates": "affix-body"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    },
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "boundary-scalar",
+      "target": "running",
+      "root_reference": "run.gnl",
+      "affix_reference": "-ing.gnl",
+      "side": "suffix",
+      "patches": [
+        {
+          "reference": "run.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            3,
+            3
+          ],
+          "remove": "",
+          "insert_references": []
+        },
+        {
+          "reference": "-ing.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            0,
+            0
+          ],
+          "remove": "",
+          "insert_references": [
+            "n.gnl"
+          ]
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "run.gnl",
+          "span": [
+            0,
+            3
+          ],
+          "coordinates": "root-glyphs"
+        },
+        {
+          "reference": "n.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "glyph"
+        },
+        {
+          "reference": "-ing.gnl",
+          "span": [
+            0,
+            3
+          ],
+          "coordinates": "affix-body"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    }
+  ],
+  "happiness": [
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "boundary-scalar",
+      "target": "happiness",
+      "root_reference": "happy.gnl",
+      "affix_reference": "-ness.gnl",
+      "side": "suffix",
+      "patches": [
+        {
+          "reference": "happy.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            4,
+            5
+          ],
+          "remove": "y",
+          "insert_references": [
+            "i.gnl"
+          ]
+        },
+        {
+          "reference": "-ness.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            0,
+            0
+          ],
+          "remove": "",
+          "insert_references": []
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "happy.gnl",
+          "span": [
+            0,
+            4
+          ],
+          "coordinates": "root-glyphs"
+        },
+        {
+          "reference": "i.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "glyph"
+        },
+        {
+          "reference": "-ness.gnl",
+          "span": [
+            0,
+            4
+          ],
+          "coordinates": "affix-body"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    },
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "boundary-scalar",
+      "target": "happiness",
+      "root_reference": "happy.gnl",
+      "affix_reference": "-ness.gnl",
+      "side": "suffix",
+      "patches": [
+        {
+          "reference": "happy.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            4,
+            5
+          ],
+          "remove": "y",
+          "insert_references": []
+        },
+        {
+          "reference": "-ness.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            0,
+            0
+          ],
+          "remove": "",
+          "insert_references": [
+            "i.gnl"
+          ]
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "happy.gnl",
+          "span": [
+            0,
+            4
+          ],
+          "coordinates": "root-glyphs"
+        },
+        {
+          "reference": "i.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "glyph"
+        },
+        {
+          "reference": "-ness.gnl",
+          "span": [
+            0,
+            4
+          ],
+          "coordinates": "affix-body"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    }
+  ],
+  "reductionism": [
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "boundary-scalar",
+      "target": "reductionism",
+      "root_reference": "reduction.gnl",
+      "affix_reference": "-ism.gnl",
+      "side": "suffix",
+      "patches": [
+        {
+          "reference": "reduction.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            9,
+            9
+          ],
+          "remove": "",
+          "insert_references": []
+        },
+        {
+          "reference": "-ism.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            0,
+            0
+          ],
+          "remove": "",
+          "insert_references": []
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "reduction.gnl",
+          "span": [
+            0,
+            9
+          ],
+          "coordinates": "root-glyphs"
+        },
+        {
+          "reference": "-ism.gnl",
+          "span": [
+            0,
+            3
+          ],
+          "coordinates": "affix-body"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    },
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "boundary-scalar",
+      "target": "reductionism",
+      "root_reference": "reduction.gnl",
+      "affix_reference": "-ism.gnl",
+      "side": "suffix",
+      "patches": [
+        {
+          "reference": "reduction.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            9,
+            9
+          ],
+          "remove": "",
+          "insert_references": [
+            "i.gnl"
+          ]
+        },
+        {
+          "reference": "-ism.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            0,
+            1
+          ],
+          "remove": "i",
+          "insert_references": []
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "reduction.gnl",
+          "span": [
+            0,
+            9
+          ],
+          "coordinates": "root-glyphs"
+        },
+        {
+          "reference": "i.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "glyph"
+        },
+        {
+          "reference": "-ism.gnl",
+          "span": [
+            1,
+            3
+          ],
+          "coordinates": "affix-body"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    },
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "boundary-scalar",
+      "target": "reductionism",
+      "root_reference": "reduction.gnl",
+      "affix_reference": "-ism.gnl",
+      "side": "suffix",
+      "patches": [
+        {
+          "reference": "reduction.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            8,
+            9
+          ],
+          "remove": "n",
+          "insert_references": []
+        },
+        {
+          "reference": "-ism.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            0,
+            0
+          ],
+          "remove": "",
+          "insert_references": [
+            "n.gnl"
+          ]
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "reduction.gnl",
+          "span": [
+            0,
+            8
+          ],
+          "coordinates": "root-glyphs"
+        },
+        {
+          "reference": "n.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "glyph"
+        },
+        {
+          "reference": "-ism.gnl",
+          "span": [
+            0,
+            3
+          ],
+          "coordinates": "affix-body"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    }
+  ],
+  "unendurability": [
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "wide-boundary",
+      "target": "unendurability",
+      "root_reference": "unendurable.gnl",
+      "affix_reference": "-ity.gnl",
+      "side": "suffix",
+      "patches": [
+        {
+          "reference": "unendurable.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            9,
+            11
+          ],
+          "remove": "le",
+          "insert_references": [
+            "i.gnl",
+            "l.gnl"
+          ]
+        },
+        {
+          "reference": "-ity.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            0,
+            0
+          ],
+          "remove": "",
+          "insert_references": []
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "unendurable.gnl",
+          "span": [
+            0,
+            9
+          ],
+          "coordinates": "root-glyphs"
+        },
+        {
+          "reference": "i.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "glyph"
+        },
+        {
+          "reference": "l.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "glyph"
+        },
+        {
+          "reference": "-ity.gnl",
+          "span": [
+            0,
+            3
+          ],
+          "coordinates": "affix-body"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    }
+  ],
+  "making": [
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "boundary-scalar",
+      "target": "making",
+      "root_reference": "make.gnl",
+      "affix_reference": "-ing.gnl",
+      "side": "suffix",
+      "patches": [
+        {
+          "reference": "make.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            3,
+            4
+          ],
+          "remove": "e",
+          "insert_references": []
+        },
+        {
+          "reference": "-ing.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            0,
+            0
+          ],
+          "remove": "",
+          "insert_references": []
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "make.gnl",
+          "span": [
+            0,
+            3
+          ],
+          "coordinates": "root-glyphs"
+        },
+        {
+          "reference": "-ing.gnl",
+          "span": [
+            0,
+            3
+          ],
+          "coordinates": "affix-body"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    },
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "boundary-scalar",
+      "target": "making",
+      "root_reference": "make.gnl",
+      "affix_reference": "-ing.gnl",
+      "side": "suffix",
+      "patches": [
+        {
+          "reference": "make.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            3,
+            4
+          ],
+          "remove": "e",
+          "insert_references": [
+            "i.gnl"
+          ]
+        },
+        {
+          "reference": "-ing.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            0,
+            1
+          ],
+          "remove": "i",
+          "insert_references": []
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "make.gnl",
+          "span": [
+            0,
+            3
+          ],
+          "coordinates": "root-glyphs"
+        },
+        {
+          "reference": "i.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "glyph"
+        },
+        {
+          "reference": "-ing.gnl",
+          "span": [
+            1,
+            3
+          ],
+          "coordinates": "affix-body"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    }
+  ],
+  "co-operate": [
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "boundary-scalar",
+      "target": "co-operate",
+      "root_reference": "operate.gnl",
+      "affix_reference": "co-.gnl",
+      "side": "prefix",
+      "patches": [
+        {
+          "reference": "operate.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            0,
+            0
+          ],
+          "remove": "",
+          "insert_references": [
+            "-.gnl"
+          ]
+        },
+        {
+          "reference": "co-.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            2,
+            2
+          ],
+          "remove": "",
+          "insert_references": []
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "co-.gnl",
+          "span": [
+            0,
+            2
+          ],
+          "coordinates": "affix-body"
+        },
+        {
+          "reference": "-.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "glyph"
+        },
+        {
+          "reference": "operate.gnl",
+          "span": [
+            0,
+            7
+          ],
+          "coordinates": "root-glyphs"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    },
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "boundary-scalar",
+      "target": "co-operate",
+      "root_reference": "operate.gnl",
+      "affix_reference": "co-.gnl",
+      "side": "prefix",
+      "patches": [
+        {
+          "reference": "operate.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            0,
+            0
+          ],
+          "remove": "",
+          "insert_references": []
+        },
+        {
+          "reference": "co-.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            2,
+            2
+          ],
+          "remove": "",
+          "insert_references": [
+            "-.gnl"
+          ]
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "co-.gnl",
+          "span": [
+            0,
+            2
+          ],
+          "coordinates": "affix-body"
+        },
+        {
+          "reference": "-.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "glyph"
+        },
+        {
+          "reference": "operate.gnl",
+          "span": [
+            0,
+            7
+          ],
+          "coordinates": "root-glyphs"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    }
+  ],
+  "dying": [
+    {
+      "schema": "hc.spelling-patch/1",
+      "mode": "wide-boundary",
+      "target": "dying",
+      "root_reference": "die.gnl",
+      "affix_reference": "-ing.gnl",
+      "side": "suffix",
+      "patches": [
+        {
+          "reference": "die.gnl",
+          "coordinates": "root-glyphs",
+          "span": [
+            1,
+            3
+          ],
+          "remove": "ie",
+          "insert_references": [
+            "y.gnl"
+          ]
+        },
+        {
+          "reference": "-ing.gnl",
+          "coordinates": "affix-body",
+          "span": [
+            0,
+            0
+          ],
+          "remove": "",
+          "insert_references": []
+        }
+      ],
+      "ordered_segments": [
+        {
+          "reference": "die.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "root-glyphs"
+        },
+        {
+          "reference": "y.gnl",
+          "span": [
+            0,
+            1
+          ],
+          "coordinates": "glyph"
+        },
+        {
+          "reference": "-ing.gnl",
+          "span": [
+            0,
+            3
+          ],
+          "coordinates": "affix-body"
+        }
+      ],
+      "standing": "Corpus-witnessed spelling compatibility; no semantic or grammatical assertion"
+    }
+  ]
+}

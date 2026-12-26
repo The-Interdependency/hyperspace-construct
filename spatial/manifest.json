@@ -1,0 +1,46 @@
+{
+  "schema": "hc.spatial-module/1",
+  "purpose": "Construct and serialize retained unit-circle stacks from HC spelling records and explicit definition spans.",
+  "source_base": "543e53497b8dae43334dae972bae762eb2a36437",
+  "bearing_source": {
+    "repository": "The-Interdependency/uchc",
+    "commit": "ab5604d8a89ebf3e4d69df476a309a177a6425ad",
+    "path": "human/english/english_gonol/data/frequency_even_235.json",
+    "blob": "4c71c83c6bdb9e2ff1c641e459546532cc086f27"
+  },
+  "unicode_bearing_source": {
+    "repository": "The-Interdependency/ucns",
+    "commit": "39b950cc0257184225156ecb354918c15827cfcf",
+    "path": "src/ucns/scalar_bearing.py"
+  },
+  "default_display": "probability-equalized",
+  "display_order": [
+    "widdershins",
+    "probability-equalized",
+    "clockwise"
+  ],
+  "scope": "Dependency-free HC implementation; consumes pinned bearing data, not a UCHC runtime. Does not transfer UCHC sequence recurrence or inference claims.",
+  "boundaries": {
+    "network": "none at runtime",
+    "spelling_package": "package-manifest.json and all spelling-layer inputs remain unchanged",
+    "output": "New explicit spatial profile; existing hc.gnl/1 records remain readable and unchanged",
+    "source_text": "Exact scalars and declared spans; no case folding, normalization, parser, grammar or sense selection"
+  },
+  "validation": [
+    "all 235 exact turns",
+    "same-circle punctuation collisions",
+    "local concentric unit circles",
+    "recursive identity and ordered occurrence preservation",
+    "binary roundtrip and corruption refusal",
+    "isolated spelling package unchanged"
+  ],
+  "rollout": "Separate spatial CLI and viewer; no merge or deployment implicit",
+  "rollback": "Remove the additive spatial module and its entry link",
+  "hmmm": [
+    "full-Unicode probability profile: corpus, language weighting, unseen-character policy",
+    "orthogonal category membership, order and plane",
+    "14 unassigned side operations",
+    "semantic and grammatical inference"
+  ],
+  "clarification": "User: bearings add. Exact additive turns with SPACE-to-SPACE entry; no endpoint-bearing substitution."
+}
