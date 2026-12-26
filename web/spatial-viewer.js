@@ -28,6 +28,7 @@ function draw(){
   const f=current(),n=packet.spec.nodes[f.id];el('status').textContent=filename+' · '+S.occurrences(packet).length+' retained occurrences';el('focus').textContent=label(f);el('back').disabled=trail.length<2;
   el('context').textContent='Whole bearing '+f.bearing.join('/')+' turn. '+(f.kind==='affix'?'All affix letters retain full local radius.':f.kind==='atom'?'One exact scalar bearing.':'Ordered child bearings add; each ray enters its child through SPACE.');
   el('glyphs').replaceChildren(...[...new Set([...f.text])].map(g=>button(g===' '?'SPACE':g,()=>{glyph=g;carriers();})));
+  el('alpha-option').disabled=Object.values(packet.spec.nodes).some(n=>n.kind==='atom'&&!/^[ a-z]$/.test(n.glyph));
   carriers();el('parts').replaceChildren();el('flat').replaceChildren();el('cylinder').replaceChildren();
   const flat=el('flat'),cyl=el('cylinder'),cx=230,cy=190,R=155;
   flat.append(svg('circle',{cx,cy,r:R,fill:'none',stroke:'#70869a'}));flat.append(svg('circle',{cx,cy,r:5,fill:'#f4f8fc'}));flat.append(svg('text',{x:cx+9,y:cy-10,'font-size':16},'SPACE'));
@@ -51,6 +52,6 @@ el('example').value='running.gnl';el('example').onchange=()=>setFile(el('example
 el('back').onclick=()=>{trail.pop();glyph=[...current().text][0];draw();};
 el('download').onclick=()=>save(filename,bytes);el('allbits').onclick=()=>save(filename+'.bits.txt',Array.from(bytes,v=>v.toString(2).padStart(8,'0')).join(' ')+'\n','text/plain');
 el('prevbytes').onclick=()=>{bytePage--;showBytes();};el('nextbytes').onclick=()=>{bytePage++;showBytes();};
-el('choice').onchange=()=>{const spec=JSON.parse(JSON.stringify(packet.spec));spec.display=el('choice').value;packet=S.construct(spec,B);draw();};
+el('choice').onchange=()=>{try{const spec=JSON.parse(JSON.stringify(packet.spec));spec.display=el('choice').value;packet=S.construct(spec,B);draw();}catch(e){el('choice').value=packet.spec.display;el('status').textContent=e.message;}};
 el('open').onchange=async()=>{try{const f=el('open').files[0];if(f.size>16*1024*1024)throw Error('File exceeds 16 MiB.');setFile(f.name,new Uint8Array(await f.arrayBuffer()));}catch(e){el('status').textContent=e.message;}};
 setFile('running.gnl',hexBytes(HCExamples.files['running.gnl']));
