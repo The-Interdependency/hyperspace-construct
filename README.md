@@ -38,3 +38,15 @@ source licenses and attribution in [English/source/](English/source/README.md).
 ## Emit a spatial word
 
 Run `python3 tools/spatial-word.py --root=run --affix=-ing --target=running --output words`. Each witnessed construction emits its own `running.gnl`. The [spatial word profile](spatial/README.md) describes readback, the bitstream, all seven examples and the remaining host-site pose.
+
+### Unicode bearing display
+
+On first use the frame opens in the combined EWT and written GUM frequency-even view. Inspecting two different glyphs in the same applied text reveals **Compare displays**. A duplicate click, a reload, or time spent on the page does not earn disclosure. Returning users keep their settings on the device. Restore default view resets the display while keeping the controls available. Export JSON includes a versioned display recipe after disclosure; Open JSON also accepts the original workspace format.
+
+The choice registry in `src/display.js` covers bearing order, corpus, property, camera and one- or three-panel layout. Comparison reads left to right as widdershins, frequency-even and clockwise. The same occurrence is selected in all three panels. The alphabetical and scalar views remain available. The optional orthogonal UV circle carries category, case, primary Script, Ideographic or the small declared logic-symbol inventory. The mixed camera projects XY and UV with equal contributions. Letter-case folding and text normalization are never applied to these bearings.
+
+The seven published example spellings use occurrence paths and radii read from their direct construction 01 files. The displayed outer radius identifies the zoom. Other text is inspected as a sequence of exact unit-radius scalar bearings. The drawing joins successive points to show reading order. Changing display settings leaves the five-circle model and binary word construction untouched.
+
+The combined frequency table is the published [235-position UCHC profile](https://github.com/The-Interdependency/uchc/blob/ab5604d8a89ebf3e4d69df476a309a177a6425ad/human/english/docs/halving.md). EWT-only and GUM-only are additional display selections: they rerank their observed non-SPACE scalars on the same 235-slot layout. Unobserved scalars retain the SPACE-relative Unicode grid, including unassigned and invisible scalars. Their frequency is unknown outside the sample. The display's Unicode properties are pinned to UCD 15.1.0. Script means the primary Script property. The logic inventory maps ¬ ∧ ∨ ⇒ ⇔ ∀ ∃; everything else is Other under that inventory.
+
+`tools/display-data.py UCD_DIRECTORY frequency_even_235.json` regenerates the offline browser table from Unicode data, pinned corpus counts and verified word files. The source Unicode data were condensed into range indexes; see [Unicode data terms](web/data/Unicode-NOTICE.txt). The source spelling distribution has no dependency on these UI files.
