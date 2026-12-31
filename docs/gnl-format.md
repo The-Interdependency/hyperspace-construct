@@ -4,7 +4,7 @@ Each gonol has one logical file named `<glyphs>.gnl`. The binary envelope is
 shared by the original records and the root/affixiate construction catalog.
 `English/gonols/bundle/corpus-manifest.json` records the exact catalog inventory. Word
 spellings remain in `English/inventories/words.txt`; construction bases come from
-`English/inventories/roots.txt`, and affixiates from `English/inventories/affixiates.txt`. The files
+`English/inventories/roots.txt`, prefixes from `English/inventories/prefix.txt`, and suffixes from `English/inventories/suffix.txt`. The files
 contain construction data, not glossary definitions.
 
 ## Recorded hc.gnl/1 construction

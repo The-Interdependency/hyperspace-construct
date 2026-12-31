@@ -221,12 +221,17 @@ def build(output, manifest, contents):
                     raise ValueError('Refusing to replace different existing package: ' + str(output))
                 result['created'] = False
             else:
-                os.link(temporary, output.name, src_dir_fd=directory.fd,
-                        dst_dir_fd=directory.fd, follow_symlinks=False)
+                if hasattr(os, 'link'):
+                    os.link(temporary, output.name, src_dir_fd=directory.fd,
+                            dst_dir_fd=directory.fd, follow_symlinks=False)
+                else:
+                    # Some Android builds omit hard links; rename publishes the complete file.
+                    os.rename(temporary, output.name, src_dir_fd=directory.fd, dst_dir_fd=directory.fd)
+                    temporary = None
                 os.fsync(directory.fd)
                 result['created'] = True
         finally:
-            os.unlink(temporary, dir_fd=directory.fd)
+            if temporary is not None: os.unlink(temporary, dir_fd=directory.fd)
     return result
 
 

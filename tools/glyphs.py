@@ -114,12 +114,21 @@ def directory_fd(path):
             raise ValueError("Filesystem safety requires " + flag)
     absolute = Path(os.path.abspath(path))
     flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW
-    fd = os.open(absolute.anchor, flags)
     try:
-        for part in absolute.parts[1:]:
-            child = os.open(part, flags, dir_fd=fd)
+        fd = os.open(absolute.anchor, flags)
+    except PermissionError:
+        # Android app storage denies opening traversal ancestors such as /data.
+        fd = os.open(str(absolute), flags)
+    else:
+        try:
+            for part in absolute.parts[1:]:
+                child = os.open(part, flags, dir_fd=fd)
+                os.close(fd)
+                fd = child
+        except BaseException:
             os.close(fd)
-            fd = child
+            raise
+    try:
         yield fd
     finally:
         os.close(fd)
@@ -188,19 +197,24 @@ def install(directory, name, expected):
     temporary = ".glyphs-" + uuid.uuid4().hex + ".tmp"
     fd = os.open(temporary, os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW,
                  0o644, dir_fd=directory)
+    moved = False
     try:
         with os.fdopen(fd, "wb") as target, expected.open("rb") as source:
             shutil.copyfileobj(source, target)
             target.flush()
             os.fsync(target.fileno())
-        try:
-            os.link(temporary, name, src_dir_fd=directory, dst_dir_fd=directory, follow_symlinks=False)
-        except FileExistsError:
-            if not same_file(directory, name, expected):
-                raise ValueError("Target disappeared during publication: " + name)
+        if hasattr(os, "link"):
+            try:
+                os.link(temporary, name, src_dir_fd=directory, dst_dir_fd=directory, follow_symlinks=False)
+            except FileExistsError:
+                if not same_file(directory, name, expected):
+                    raise ValueError("Target disappeared during publication: " + name)
+        else:
+            # Some Android builds omit hard links; rename publishes the complete file.
+            os.rename(temporary, name, src_dir_fd=directory, dst_dir_fd=directory); moved = True
         os.fsync(directory)
     finally:
-        os.unlink(temporary, dir_fd=directory)
+        if not moved: os.unlink(temporary, dir_fd=directory)
 
 
 def build(directory):

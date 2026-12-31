@@ -8,7 +8,7 @@ ENGLISH = ROOT / 'English'
 BUNDLE = ENGLISH / 'gonols/bundle'
 CATALOG = ENGLISH / 'gonols/catalog'
 RESERVED = frozenset('<>:"/\\|?*%')
-LISTS = ('words.txt', 'roots.txt', 'affixiates.txt')
+LISTS = ('words.txt', 'roots.txt', 'prefix.txt', 'suffix.txt', 'affix.txt')
 OUTPUTS = ('corpus-index.jsonl.gz', 'corpus-manifest.json')
 PART_BYTES = 8 * 1024 * 1024
 PROFILE = 'hc.corpus/2'
@@ -56,15 +56,21 @@ class SafeDirectory:
             if not getattr(os, flag, 0): fail('Filesystem operation requires ' + flag)
         self.root = Path(os.path.abspath(root))
         flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW
-        fd = os.open(self.root.anchor, flags)
         try:
-            for part in self.root.parts[1:]:
-                if create:
-                    try: os.mkdir(part, 0o755, dir_fd=fd)
-                    except FileExistsError: pass
-                child = os.open(part, flags, dir_fd=fd); os.close(fd); fd = child
-        except BaseException:
-            os.close(fd); raise
+            fd = os.open(self.root.anchor, flags)
+        except PermissionError:
+            # Android app storage denies opening traversal ancestors such as /data.
+            if create: os.makedirs(self.root, 0o755, exist_ok=True)
+            fd = os.open(str(self.root), flags)
+        else:
+            try:
+                for part in self.root.parts[1:]:
+                    if create:
+                        try: os.mkdir(part, 0o755, dir_fd=fd)
+                        except FileExistsError: pass
+                    child = os.open(part, flags, dir_fd=fd); os.close(fd); fd = child
+            except BaseException:
+                os.close(fd); raise
         self.fd = fd
     def close(self):
         if self.fd is not None: os.close(self.fd); self.fd = None
@@ -104,12 +110,18 @@ class SafeDirectory:
         with self.parent(relative, create=True) as (parent, leaf):
             temporary = '.hc-write-' + uuid.uuid4().hex
             fd = os.open(temporary, os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o644, dir_fd=parent)
+            moved = False
             try:
                 with os.fdopen(fd, 'wb', closefd=False) as destination:
                     shutil.copyfileobj(stream, destination); destination.flush()
-                os.link(temporary, leaf, src_dir_fd=parent, dst_dir_fd=parent, follow_symlinks=False)
+                if hasattr(os, 'link'):
+                    os.link(temporary, leaf, src_dir_fd=parent, dst_dir_fd=parent, follow_symlinks=False)
+                else:
+                    # Some Android builds omit hard links; rename publishes the complete file.
+                    os.rename(temporary, leaf, src_dir_fd=parent, dst_dir_fd=parent); moved = True
             finally:
-                os.close(fd); os.unlink(temporary, dir_fd=parent)
+                os.close(fd)
+                if not moved: os.unlink(temporary, dir_fd=parent)
     def inventory(self, flat=False):
         result = set()
         for base, directories, files, fd in os.fwalk('.', dir_fd=self.fd, follow_symlinks=False):
@@ -317,17 +329,19 @@ def read_corpus():
             inventories[path] = set(values)
         corpus.words = inventories['words.txt']; corpus.roots = inventories['roots.txt']
         if not corpus.roots <= corpus.words: fail('Every root/base must occur in the full word inventory')
+        prefixes, suffixes, conjoining = inventories['prefix.txt'], inventories['suffix.txt'], inventories['affix.txt']
+        if prefixes & suffixes or prefixes & conjoining or suffixes & conjoining: fail('Affix inventories overlap')
+        if any(not value.endswith('-') for value in prefixes): fail('Prefix spelling has no host marker')
+        if any(not value.startswith('-') for value in suffixes): fail('Suffix spelling has no host marker')
+        if any(not (value.startswith('-') and value.endswith('-')) for value in conjoining): fail('Conjoining affix spelling is not marked at both ends')
         ambiguous = manifest.get('affix_boundary_sides', {})
-        expected_ambiguous = {value for value in inventories['affixiates.txt'] if value.startswith('-') and value.endswith('-')}
-        if not isinstance(ambiguous, dict) or set(ambiguous) != expected_ambiguous:
+        if not isinstance(ambiguous, dict) or set(ambiguous) != conjoining:
             fail('Ambiguous attachment sides must be recorded exactly')
-        for spelling in inventories['affixiates.txt']:
-            if spelling in ambiguous: side = ambiguous[spelling]
-            elif spelling.startswith('-'): side = 'suffix'
-            elif spelling.endswith('-'): side = 'prefix'
-            else: fail('Affixiate spelling has no host marker: ' + spelling)
+        for spelling, side in [(value, 'prefix') for value in prefixes] + [(value, 'suffix') for value in suffixes] + [(value, ambiguous[value]) for value in conjoining]:
+            if side not in ('prefix', 'suffix'): fail('Ambiguous attachment side is invalid: ' + spelling)
             if len(spelling) < 2: fail('Affixiate has no interior')
             corpus.affix(spelling, side)
+        corpus.conjoining = conjoining
         seed_bytes = source.read('gonols/seed.json'); seed = parse_json(seed_bytes)
         corpus.inputs['gonols/seed.json'] = {'sha256': sha(seed_bytes), 'bytes': len(seed_bytes)}
         if seed.get('profile') != 'hc.gnl/1' or len(seed['atoms']) != 27 or len(seed['affixiates']) != 6 or len(seed['sequences']) != 3: fail('Original 36-record seed changed unexpectedly')
@@ -371,7 +385,7 @@ def write_gzip(source, destination):
             shutil.copyfileobj(source, compressed)
 
 def materialize_metadata(corpus, stage, compressed_index=True):
-    inventories = dict(zip(LISTS, (corpus.words, corpus.roots, corpus.affixes)))
+    inventories = {'words.txt': corpus.words, 'roots.txt': corpus.roots, 'prefix.txt': {spelling for spelling, side in corpus.affixes.items() if side == 'prefix' and spelling not in corpus.conjoining}, 'suffix.txt': {spelling for spelling, side in corpus.affixes.items() if side == 'suffix' and spelling not in corpus.conjoining}, 'affix.txt': corpus.conjoining}
     output_hashes = {}
     for name, values in inventories.items():
         data = ''.join(value + '\n' for value in sorted(values)).encode('utf-8')

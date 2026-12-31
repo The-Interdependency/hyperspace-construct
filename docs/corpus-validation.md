@@ -11,7 +11,10 @@ inputs.
 | --- | ---: |
 | Retained word spellings in `words.txt` | 715,652 |
 | Construction bases in `roots.txt` | 471,714 |
-| Affixiate spellings in `affixiates.txt` | 2,304 |
+| Prefix spellings in `prefix.txt` | 1,631 |
+| Suffix spellings in `suffix.txt` | 672 |
+| Conjoining affix spellings in `affix.txt` | 1 |
+| Affixiate spellings total | 2,304 |
 | Prefix spellings | 1,631 |
 | Suffix spellings | 673 |
 | Required glyph records | 210 |

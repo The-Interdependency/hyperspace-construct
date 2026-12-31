@@ -58,7 +58,7 @@
       "multiple constructions of one spelling"
     ],
     "full_corpus": "corpus-profile.json (hc.corpus/2) and bundle/corpus-manifest.json; original 36 remain exact regression fixtures within the single catalog",
-    "construction_set": "English/inventories/roots.txt, affixiates.txt, and their required glyph records; words.txt retains the complete spelling inventory"
+    "construction_set": "English/inventories/roots.txt, prefix.txt, suffix.txt, affix.txt, and their required glyph records; words.txt retains the complete spelling inventory"
   },
   "file_plan": {
     "src/gnl-bits.js": "envelope codec",

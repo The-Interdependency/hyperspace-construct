@@ -2,17 +2,27 @@
   "affix_boundary_sides": {
     "--": "suffix"
   },
-  "affix_boundary_sides_scope": "Only spellings marked at both ends require explicit retained host-side disambiguation; ordinary prefix/suffix markers determine the others.",
+  "affix_boundary_sides_scope": "Conjoining affix spellings marked at both ends retain explicit host-side disambiguation in affix.txt; ordinary prefix/suffix markers determine the others and their file states the side.",
   "inventories": {
-    "affixiates.txt": {
-      "bytes": 16469,
-      "lines": 2304,
-      "sha256": "c6c77eced406747fc44b14b0df861590af2c8c3bfc629a83fea1181341e3d889"
+    "affix.txt": {
+      "bytes": 3,
+      "lines": 1,
+      "sha256": "342aaaeada71ead4b0fcf9dd8da01395f01b72c9107d777e97df847753e50276"
+    },
+    "prefix.txt": {
+      "bytes": 12048,
+      "lines": 1631,
+      "sha256": "c0e00bb77dece67967bcd852f1be49859a224ddda0625cb35fa8bd606e55653c"
     },
     "roots.txt": {
       "bytes": 5433691,
       "lines": 471714,
       "sha256": "776d657ceb1eb30df079c77086596a6061a33a566f0824f76155d3ebe7470241"
+    },
+    "suffix.txt": {
+      "bytes": 4418,
+      "lines": 672,
+      "sha256": "fb6448849ef0ad47b844f99abe90b125c34152136edf2dd656ee9e5c574f8808"
     },
     "words.txt": {
       "bytes": 8155344,
@@ -52,12 +62,14 @@
     }
   ],
   "projection": {
-    "affixiates.txt": "Existing side-qualified affix spellings retained byte-for-byte: derivational affix fields, nonempty post-stem segmentation tails, and the six specified affixiates. This inventory is spelling and attachment-side data, not executable source morphology.",
     "ordering": "Exact scalar order; one UTF-8 spelling per LF-delimited line; no Unicode normalization or case folding.",
+    "prefix.txt": "Side-marked prefix spellings from the previous affixiate inventory, retained byte-for-byte in exact scalar order. This inventory is spelling and attachment-side data, not executable source morphology.",
     "retained_semantics": "Only spellings and attachment sides are retained; glossary content and source relation tables were removed.",
     "roots.txt": "Existing headword/lemma field union retained byte-for-byte as lexical construction bases. Root means a stored base here, not a claim that a spelling is morphologically irreducible.",
     "source_anomalies": "Exact spellings are retained, including source markup and boundary whitespace. Record-level spelling flags identify these without attaching source meanings.",
-    "words.txt": "Existing complete exact-spelling union retained byte-for-byte: OEWN headwords/listed forms, MorphyNet source/target strings, maximal non-whitespace tokens collected from those strings and the prior OEWN text, and explicit seed words. The list assigns no meanings or operations."
+    "suffix.txt": "Side-marked suffix spellings from the previous affixiate inventory, retained byte-for-byte in exact scalar order. This inventory is spelling and attachment-side data, not executable source morphology.",
+    "words.txt": "Existing complete exact-spelling union retained byte-for-byte: OEWN headwords/listed forms, MorphyNet source/target strings, maximal non-whitespace tokens collected from those strings and the prior OEWN text, and explicit seed words. The list assigns no meanings or operations.",
+    "affix.txt": "Side-marked conjoining affix spellings (-<letter>-) from the previous affixiate inventory, retained byte-for-byte in exact scalar order. This inventory is spelling and attachment-side data, not executable source morphology."
   },
   "schema": "hc.lexical-inventory/1",
   "scope": "Complete retained pinned spelling inventory; this is not a claim to enumerate every possible English expression."

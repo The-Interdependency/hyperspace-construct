@@ -19,7 +19,7 @@ and `max_file_bytes=16777216`. The `generated_outputs` exclusions are:
 ```python
 [
     'docs/hc_msdmd.ts', 'docs/hc_msdmd.mmd',
-    'English/inventories/words.txt', 'English/inventories/roots.txt', 'English/inventories/affixiates.txt',
+    'English/inventories/words.txt', 'English/inventories/roots.txt', 'English/inventories/prefix.txt', 'English/inventories/suffix.txt',
     'English/inventories/glyphs-ascii-safe.txt', 'English/inventories/glyphs-ascii.jsonl',
     'English/inventories/glyphs-utf8.jsonl',
     'English/gonols/bundle/corpus-index.jsonl.gz',

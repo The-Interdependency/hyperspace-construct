@@ -7,7 +7,9 @@ the master lists for permissible character combinations in non-jargon English:
 | --- | --- |
 | `inventories/words.txt` | Every permutation of English letters that bears meaning, including longer words |
 | `inventories/roots.txt` | Every set of letters to which a prefix or suffix can be added |
-| `inventories/affixiates.txt` | Every prefix and suffix |
+| `inventories/prefix.txt` | Every prefix |
+| `inventories/suffix.txt` | Every suffix |
+| `inventories/affix.txt` | Every conjoining affix (`-<letter>-`) |
 | `inventories/punctuation_marks.txt` | Punctuation marks |
 
 The punctuation file contains the 33 punctuation characters already present in
@@ -45,7 +47,9 @@ tooling, a sibling repository, or a network connection.
 | --- | ---: | --- |
 | `inventories/words.txt` | 715,652 | Complete retained spelling inventory, one entry per line |
 | `inventories/roots.txt` | 471,714 | Construction bases from the source headword/lemma fields |
-| `inventories/affixiates.txt` | 2,304 | Exact prefix and suffix spellings with their host-slot markers |
+| `inventories/prefix.txt` | 1,631 | Exact prefix spellings with their host-slot markers |
+| `inventories/suffix.txt` | 672 | Exact suffix spellings with their host-slot markers |
+| `inventories/affix.txt` | 1 | Exact conjoining affix spellings (`-<letter>-`) with their host-slot markers |
 
 Here, a root is a construction base; the name does not assert etymological
 irreducibility. Entries retain their exact spelling, including case and source

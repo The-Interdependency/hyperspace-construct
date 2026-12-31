@@ -68,7 +68,9 @@ The `.txt` files are the master lists of permissible character combinations for 
 |---|---|
 | `words.txt` | Every permutation of English letters that bears meaning: the scope of a Scrabble-style dictionary extended to longer words. |
 | `roots.txt` | Every set of letters to which a prefix or suffix can be added. |
-| `affixiates.txt` | Every prefix and suffix, retaining the established host-side notation. |
+| `prefix.txt` | Every prefix, retaining the established host-side notation. |
+| `suffix.txt` | Every suffix, retaining the established host-side notation. |
+| `affix.txt` | Every conjoining affix (`-<letter>-`), retaining the established host-side notation. |
 | `punctuation_marks.txt` | Punctuation marks, one per line. |
 
 A future version includes the process for Latin and Greek.
@@ -139,7 +141,7 @@ The following table records implementation history alongside the specification.
 | Merged baseline | PR #4, commit `543e53497b8dae43334dae972bae762eb2a36437`. |
 | Workspace | Five-circle model, folding, nesting, context movement, user-entered definitions, browser-local persistence and JSON import/export. |
 | Character inventories | 95 printable ASCII values; all 128 ASCII values; 1,112,064 Unicode scalars. |
-| Current spelling projections | 715,652 word spellings; 471,714 source-derived bases; 2,304 affixiates. These are the existing data to evaluate against the master-list definitions above. |
+| Current spelling projections | 715,652 word spellings; 471,714 source-derived bases; 2,304 affixiates split into 1,631 prefixes in `prefix.txt`, 672 suffixes in `suffix.txt`, and 1 conjoining affix in `affix.txt`. These are the existing data to evaluate against the master-list definitions above. |
 | Catalog | 474,102 compact records, including 210 required glyph records and the original 36 seeds. |
 | Original binary examples | `-ing.gnl`: six bytes. `running.gnl`: 26 bytes, referencing `run.gnl`, `n.gnl`, `-ing.gnl`, with stored radius byte 3. |
 | Existing radius implementation | Equal-radius affix interiors and sequence depths 1 through N. Revision target: the append-at-1 rule above, including recursive affix interiors. |
