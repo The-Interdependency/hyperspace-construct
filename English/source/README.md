@@ -1,6 +1,7 @@
 # Pinned spelling inventories
 
-The data inputs are `../inventories/words.txt`, `../inventories/roots.txt`, and `../inventories/affixiates.txt`.
+The data inputs are `../inventories/words.txt`, `../inventories/roots.txt`,
+`../inventories/prefix.txt`, `../inventories/suffix.txt`, and `../inventories/affix.txt`.
 They contain spellings only, one per line. `source-manifest.json` records their
 exact hashes, counts, original source revisions, projection, and attachment side
 for the one affix spelling whose two hyphens make its side ambiguous.
@@ -8,7 +9,10 @@ for the one affix spelling whose two hyphens make its side ambiguous.
 `words.txt` preserves the complete existing 715,652-entry spelling inventory.
 `roots.txt` preserves the 471,714 source headword/lemma strings as construction
 bases. Here a root is a stored lexical base, not a claim of morphological
-irreducibility. `affixiates.txt` preserves all 2,304 side-marked spellings.
+irreducibility. `prefix.txt` preserves the 1,631 prefix spellings,
+`suffix.txt` preserves the 672 suffix spellings, and `affix.txt` preserves the
+1 conjoining affix spelling (`-<letter>-`), retaining all 2,304 side-marked
+spellings with their host-slot markers.
 
 Glossary content and source relation tables have been removed. The construction builder
 reads no dictionary or morphological relation table. Source-format spellings

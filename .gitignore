@@ -3,6 +3,7 @@
 .qa/
 __pycache__/
 dist/
+spatial/generated/
 English/gonols/bundle/cache/
 English/gonols/catalog/*
 !English/gonols/catalog/ .gnl

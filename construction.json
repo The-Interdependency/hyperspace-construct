@@ -97,7 +97,7 @@
     "full_corpus": {
       "profile": "English/gonols/corpus-profile.json",
       "manifest": "English/gonols/bundle/corpus-manifest.json",
-      "source_scope": "Pinned spelling-only lists: 715652 words, 471714 construction bases in roots.txt, and 2304 affixiates; no glossary or semantic snapshots.",
+      "source_scope": "Pinned spelling-only lists: 715652 words, 471714 construction bases in roots.txt, 1631 prefixes in prefix.txt, 672 suffixes in suffix.txt, and 1 conjoining affix in affix.txt; no glossary or semantic snapshots.",
       "commands": [
         "python3 tools/corpus.py check",
         "python3 tools/corpus.py extract",
@@ -109,6 +109,9 @@
       "construction_counts": {
         "roots": 471714,
         "affixiates": 2304,
+        "prefixes": 1631,
+        "suffixes": 672,
+        "conjoining_affixes": 1,
         "required_glyphs": 210,
         "gonol_files": 474102
       },

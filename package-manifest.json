@@ -20,6 +20,7 @@
     "English/gonols/seed.json",
     "English/gonols/bundle/corpus-manifest.json",
     "English/gonols/bundle/corpus-index.jsonl.gz",
+    "docs/construction-spec.md",
     "docs/gnl-format.md",
     "docs/spelling-operators.md",
     "docs/packaging.md"

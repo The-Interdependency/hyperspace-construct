@@ -2,7 +2,7 @@
 
 `English/operators/word.opr` is a deterministic gzip container holding a canonical JSON
 spelling operator built from the complete
-local `English/inventories/words.txt`, `roots.txt`, and `affixiates.txt` inventories. It records observed
+local `English/inventories/words.txt`, `roots.txt`, `prefix.txt`, and `suffix.txt` inventories. It records observed
 construction alternatives. An observation establishes exact spelling compatibility;
 it does not establish meaning, a grammatical role, or permission to produce an
 unobserved word.

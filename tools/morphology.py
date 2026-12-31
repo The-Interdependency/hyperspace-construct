@@ -32,10 +32,18 @@ def directory(path):
     for flag in ('O_DIRECTORY', 'O_NOFOLLOW', 'O_NONBLOCK'):
         if not getattr(os, flag, 0): raise ValueError('Filesystem safety requires ' + flag)
     path = Path(os.path.abspath(path)); flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW
-    fd = os.open(path.anchor, flags)
     try:
-        for part in path.parts[1:]:
-            child = os.open(part, flags, dir_fd=fd); os.close(fd); fd = child
+        fd = os.open(path.anchor, flags)
+    except PermissionError:
+        # Android app storage denies opening traversal ancestors such as /data.
+        fd = os.open(str(path), flags)
+    else:
+        try:
+            for part in path.parts[1:]:
+                child = os.open(part, flags, dir_fd=fd); os.close(fd); fd = child
+        except BaseException:
+            os.close(fd); raise
+    try:
         yield fd
     finally: os.close(fd)
 
@@ -57,14 +65,20 @@ def publish(path, data):
             return
         temporary = '.morphology-' + uuid.uuid4().hex + '.tmp'
         fd = os.open(temporary, os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o644, dir_fd=parent)
+        moved = False
         try:
             with os.fdopen(fd, 'wb') as stream:
                 stream.write(data); stream.flush(); os.fsync(stream.fileno())
-            try: os.link(temporary, path.name, src_dir_fd=parent, dst_dir_fd=parent, follow_symlinks=False)
-            except FileExistsError:
-                if read_file(path.parent, path.name) != data: raise ValueError('Output appeared with different contents')
+            if hasattr(os, 'link'):
+                try: os.link(temporary, path.name, src_dir_fd=parent, dst_dir_fd=parent, follow_symlinks=False)
+                except FileExistsError:
+                    if read_file(path.parent, path.name) != data: raise ValueError('Output appeared with different contents')
+            else:
+                # Some Android builds omit hard links; rename publishes the complete file.
+                os.rename(temporary, path.name, src_dir_fd=parent, dst_dir_fd=parent); moved = True
             os.fsync(parent)
-        finally: os.unlink(temporary, dir_fd=parent)
+        finally:
+            if not moved: os.unlink(temporary, dir_fd=parent)
 
 def inventory(raw, name):
     if not raw.endswith(b'\n'): raise ValueError(name + ': final LF required')
@@ -74,9 +88,17 @@ def inventory(raw, name):
     if any(a >= b for a, b in zip(values, values[1:])): raise ValueError(name + ': unique scalar order required')
     return values
 
-def affix_parts(spelling, overrides):
+def affix_parts(spelling, overrides, marked_side=None):
     leading, trailing = spelling.startswith('-'), spelling.endswith('-')
-    side = overrides.get(spelling) if leading and trailing else 'suffix' if leading else 'prefix' if trailing else None
+    if marked_side == 'affix':
+        if not (leading and trailing) or spelling not in overrides: raise ValueError('Conjoining affix requires both markers and an explicit host side: ' + repr(spelling))
+        side = overrides[spelling]
+    elif marked_side is not None:
+        if marked_side not in ('prefix', 'suffix') or not (leading if marked_side == 'suffix' else trailing):
+            raise ValueError('Affix side conflicts with its host marker: ' + repr(spelling))
+        side = overrides.get(spelling, marked_side)
+    else:
+        side = overrides.get(spelling) if leading and trailing else 'suffix' if leading else 'prefix' if trailing else None
     if side not in ('prefix', 'suffix'): raise ValueError('Unresolved affix side: ' + repr(spelling))
     body = spelling[1:] if side == 'suffix' else spelling[:-1]
     if not body: raise ValueError('Empty affix body: ' + repr(spelling))
@@ -86,24 +108,32 @@ class Lexicon:
     def __init__(self, folder):
         self.folder = Path(folder)
         # Physical folders do not change the pinned logical inventory identities.
-        raw = {name: read_file(folder, 'inventories/' + name) for name in ('words.txt', 'roots.txt', 'affixiates.txt')}
+        raw = {name: read_file(folder, 'inventories/' + name) for name in ('words.txt', 'roots.txt', 'prefix.txt', 'suffix.txt', 'affix.txt')}
         self.pins = {name: {'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()} for name, data in raw.items()}
         self.words = inventory(raw['words.txt'], 'words.txt')
         self.word_ids = {word: i for i, word in enumerate(self.words)}
         self.roots = inventory(raw['roots.txt'], 'roots.txt')
         self.root_ids = {word: i for i, word in enumerate(self.roots)}
         if any(root not in self.word_ids for root in self.roots): raise ValueError('Every root must occur in words.txt')
-        self.affix_spellings = inventory(raw['affixiates.txt'], 'affixiates.txt')
+        self.prefixes = inventory(raw['prefix.txt'], 'prefix.txt')
+        self.suffixes = inventory(raw['suffix.txt'], 'suffix.txt')
+        self.conjoining = inventory(raw['affix.txt'], 'affix.txt')
+        prefix_set, suffix_set, conjoining_set = set(self.prefixes), set(self.suffixes), set(self.conjoining)
+        if prefix_set & suffix_set or prefix_set & conjoining_set or suffix_set & conjoining_set: raise ValueError('Affix inventories overlap')
+        if any(not value.endswith('-') for value in self.prefixes): raise ValueError('Prefix spelling has no host marker')
+        if any(not value.startswith('-') for value in self.suffixes): raise ValueError('Suffix spelling has no host marker')
+        if any(not (value.startswith('-') and value.endswith('-')) for value in self.conjoining): raise ValueError('Conjoining affix spelling is not marked at both ends')
+        self.affix_spellings = tuple(sorted(prefix_set | suffix_set | conjoining_set))
         manifest = json.loads(read_file(folder, 'source/source-manifest.json'))
         if not isinstance(manifest, dict) or not isinstance(manifest.get('inventories'), dict): raise ValueError('Invalid source manifest structure')
         overrides = manifest.get('affix_boundary_sides', {})
-        if not isinstance(overrides, dict) or any(k not in self.affix_spellings or v not in ('prefix', 'suffix') for k, v in overrides.items()):
+        if not isinstance(overrides, dict) or set(overrides) != conjoining_set or any(v not in ('prefix', 'suffix') for v in overrides.values()):
             raise ValueError('Invalid affix side overrides')
-        for name, values in (('words.txt', self.words), ('roots.txt', self.roots), ('affixiates.txt', self.affix_spellings)):
+        for name, values in (('words.txt', self.words), ('roots.txt', self.roots), ('prefix.txt', self.prefixes), ('suffix.txt', self.suffixes), ('affix.txt', self.conjoining)):
             if manifest.get('inventories', {}).get(name) != {**self.pins[name], 'lines': len(values)}:
                 raise ValueError('Source manifest does not pin ' + name)
         self.pins['affix_boundary_sides'] = {'value': overrides, 'sha256': hashlib.sha256(encoded(overrides)).hexdigest()}
-        self.affixes = [(s, *affix_parts(s, overrides)) for s in self.affix_spellings]
+        self.affixes = [(s, *affix_parts(s, overrides, 'affix' if s in conjoining_set else 'suffix' if s in suffix_set else 'prefix')) for s in self.affix_spellings]
         self.affix_lookup = {s: (side, body) for s, side, body in self.affixes}
         self.glyphs = tuple(sorted(set(''.join(self.words))))
         self.reversed_words = None

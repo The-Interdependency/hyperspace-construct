@@ -1,0 +1,26 @@
+{
+  "schema": "hc.punctuation-inventory/1",
+  "file": "inventories/punctuation_marks.txt",
+  "entries": 33,
+  "sha256": "6cbfda7f350f54abf4e9e3174f9671529154143e1eecc8584fe06efe01a32329",
+  "encoding": "UTF-8; one character per LF-terminated line; ascending scalar order",
+  "selection": "Punctuation characters already present in the pinned 235 carrier and the ASCII marks inventory",
+  "classification": {
+    "property": "Unicode General_Category begins with P",
+    "unicode_version": "15.0.0"
+  },
+  "sources": [
+    {
+      "repository": "The-Interdependency/uchc",
+      "commit": "ab5604d8a89ebf3e4d69df476a309a177a6425ad",
+      "path": "human/english/english_gonol/data/frequency_even_235.json",
+      "blob": "4c71c83c6bdb9e2ff1c641e459546532cc086f27"
+    },
+    {
+      "repository": "The-Interdependency/hyperspace-construct",
+      "commit": "543e53497b8dae43334dae972bae762eb2a36437",
+      "path": "src/model.js",
+      "selection": "ASCII punctuation in inventories.marks"
+    }
+  ]
+}
