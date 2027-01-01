@@ -8,7 +8,10 @@
 // id: additive_bearings
 //   summary: Add ordered constituent bearings exactly; do not substitute endpoint-vector summation.
 // id: space_entry
-//   summary: Place each child SPACE by its cumulative bearing and recorded radial depth; attach its complete local interior at that SPACE.
+//   summary: Enter at the preceding exit. The child contributes its own bearing to the next exit.
+// id: radial_affixiation
+//   given: Ordered closed participants in a local frame, including retained SPACE occurrences.
+//   then: The last participant has depth zero. Each later participant halves all earlier radii. SPACE marks entry without another halving.
 // id: concentric_units
 //   summary: Every participant owns a unit circle centered on its parent local SPACE before radial projection; axial separation is display only.
 // id: spatial_roundtrip
@@ -32,8 +35,30 @@
     if(Array.isArray(v)) return '['+v.map(canonical).join(',')+']';
     return '{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+canonical(v[k])).join(',')+'}';
   }
+  // Count later attachments in one reverse pass. Reusing a child never
+  // changes its interior. A source SPACE shares the next participant's slot.
+  const spaceRef='catalog:'+Gnl.filename(' ');
+  function stack(refs){
+    const children=new Array(refs.length);
+    let radius=0;
+    for(let i=refs.length-1;i>=0;i--){
+      const ref=refs[i];
+      if(ref===spaceRef){
+        children[i]={ref,depth:Math.max(0,radius-1)};
+      }else{
+        if(radius===255)throw Error('Stack exceeds the one-byte radius profile.');
+        children[i]={ref,depth:radius++};
+      }
+    }
+    return {children,radius};
+  }
   function construct(spec,bearings){
-    if(!spec || spec.schema!=='hc.spatial-spec/1' || !spec.nodes || !own(spec.nodes,spec.root)) throw Error('Invalid spatial specification.');
+    return reconstruct(spec,bearings,false);
+  }
+  // Only the historical reader may enter with legacy=true.
+  function reconstruct(spec,bearings,legacy){
+    const version=legacy?1:2;
+    if(!spec || spec.schema!=='hc.spatial-spec/'+version || !spec.nodes || !own(spec.nodes,spec.root)) throw Error('Invalid spatial specification.');
     if(Object.keys(spec.nodes).length>10000) throw Error('Spatial specification exceeds 10,000 retained definitions.');
     if(!spec.sourceRecords || typeof spec.sourceRecords!=='object')throw Error('Retained source records required.');
     const checked=new Set();
@@ -46,7 +71,10 @@
       for(const [key,source]of Object.entries(graph.definitions)){
         const n=spec.nodes['catalog:'+key];
         if(!n || n.identity!==key || n.kind!==source.kind || n.radius!==source.radius || n.left!==source.left || n.right!==source.right)throw Error('Canonical source identity mismatch: '+key);
-        const children=source.references.map((ref,i)=>({ref:'catalog:'+ref,depth:source.kind==='sequence'?i+1:0}));
+        const refs=source.references.map(ref=>'catalog:'+ref);
+        const children=legacy
+          ? refs.map((ref,i)=>({ref,depth:source.kind==='sequence'?i+1:0}))
+          : stack(refs).children;
         if(canonical(n.children)!==canonical(children))throw Error('Canonical source interior mismatch: '+key);
         const text=source.kind==='atom'?source.glyphs:source.kind==='affix'?(source.hostSide==='left'?source.glyphs.slice(1):source.glyphs.slice(0,-1)):key.slice(0,-4);
         if((n.kind==='atom'?n.glyph:n.text)!==text)throw Error('Canonical source spelling mismatch: '+key);
@@ -61,6 +89,8 @@
       active.add(id);
       const n=spec.nodes[id];
       if(!n || !Array.isArray(n.children) || !Number.isInteger(n.radius) || n.radius<0 || n.radius>255)throw Error('Invalid node: '+id);
+      const catalog=id.startsWith('catalog:') && n.kind!=='view';
+      if(!legacy && catalog && (id!=='catalog:'+n.identity || !checked.has(n.identity)))throw Error('Missing compact source: '+id);
       let total=[0,1],text='',circles=[];
       if(n.kind==='atom'){
         if(n.children.length || n.radius!==0)throw Error('Invalid atom.');
@@ -70,14 +100,20 @@
         circles=[{index:0,center:[0,0,0],unitRadius:1,depth:0,turn:total,tip:point(total),glyph:n.glyph}];
       }else{
         if(!['sequence','affix','view','word','definition','definitions'].includes(n.kind) || !n.children.length)throw Error('Unsupported or empty construction: '+id);
+        if(!legacy && !catalog){
+          const local=stack(n.children.map(e=>e.ref));
+          if(n.radius!==local.radius)throw Error('Invalid stack radius: '+id);
+          if(canonical(n.children)!==canonical(local.children))throw Error('Invalid append-and-halve depths: '+id);
+        }
         for(const [i,e] of n.children.entries()){
           if(!Number.isInteger(e.depth)||e.depth<0||e.depth>255)throw Error('Invalid child radial depth.');
           const child=visit(e.ref,level+1),before=total;
           total=add(total,child.bearing);text+=child.text;
-          const radius=2**(-e.depth),to=point(total,radius);
+          const radius=Bits.radius(e.depth).scale,entry=legacy?total:before,to=point(entry,radius);
           circles.push({index:i,ref:e.ref,center:[0,0,0],unitRadius:1,depth:e.depth,
             childBearing:child.bearing,rotationBefore:before,turn:total,
-            entryRay:{from:[0,0,0],to,vector:to.slice(),turn:total,length:radius},
+            entryRay:{from:[0,0,0],to,vector:to.slice(),turn:entry,length:radius},
+            ...(legacy?{}:{exitRay:{from:[0,0,0],to:point(total,radius),turn:total,length:radius}}),
             childTransform:{translation:to.slice(),rotation:before,scaleDepth:e.depth}});
         }
         if(n.text!==text)throw Error('Constructed text differs at '+id);
@@ -92,23 +128,26 @@
     visit(spec.root);
     // Retain removed portions and alternative source identities even when not active.
     for(const id of Object.keys(spec.nodes))visit(id);
-    return {schema:'hc.spatial/1',spec,geometry:{root:spec.root,frames}};
+    return {schema:'hc.spatial/'+version,spec,geometry:{root:spec.root,frames}};
   }
+  const marker=[254,72,67,83,50]; // FE HCS2
   function encode(packet){
-    if(!packet || packet.schema!=='hc.spatial/1')throw Error('Expected spatial packet.');
+    if(!packet || packet.schema!=='hc.spatial/2' || packet.spec?.schema!=='hc.spatial-spec/2')throw Error('Expected hc.spatial/2 packet.');
     const body=new TextEncoder().encode(canonical(packet));
-    const payload=new Uint8Array(body.length+5);payload.set([254,72,67,83,49]);payload.set(body,5);
+    const payload=new Uint8Array(body.length+5);payload.set(marker);payload.set(body,5);
     const root=packet.spec.nodes[packet.spec.root];
     return Bits.encode({left:root.left??0,payload,radius:root.radius,right:root.right??0});
   }
-  function decode(bytes,bearings){
+  function decode(bytes,bearings,{allowLegacy=false}={}){
     if(bytes.length>16*1024*1024)throw Error('Spatial file exceeds 16 MiB.');
     const e=Bits.decode(bytes);
-    if(!same(Array.from(e.payload.slice(0,5)),[254,72,67,83,49]))throw Error('Not hc.spatial/1; compact hc.gnl/1 uses its original decoder.');
+    const header=Array.from(e.payload.slice(0,5)),legacy=same(header,[254,72,67,83,49]);
+    if(legacy&&!allowLegacy)throw Error('Historical hc.spatial/1 geometry. Inspect the original or rebuild from source.');
+    if(!legacy&&!same(header,marker))throw Error('Not hc.spatial/2; compact hc.gnl/1 uses its original decoder.');
     const text=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(e.payload.slice(5));
     const p=JSON.parse(text);
     if(canonical(p)!==text)throw Error('Noncanonical spatial payload.');
-    const rebuilt=construct(p.spec,bearings);
+    const rebuilt=reconstruct(p.spec,bearings,legacy);
     if(canonical(rebuilt)!==text)throw Error('Spatial rays differ from their construction.');
     const root=p.spec.nodes[p.spec.root];
     if(e.radius!==root.radius || e.left!==(root.left??0) || e.right!==(root.right??0))throw Error('Spatial envelope mismatch.');
@@ -122,11 +161,11 @@
       const f=packet.geometry.frames[id];out.push({path,id,space,rotation,depth});
       if(f.kind==='atom')return;
       for(const c of f.circles){
-        const t=add(rotation,c.turn),v=point(t,2**(-depth-c.depth));
+        const t=add(rotation,c.entryRay.turn),v=point(t,2**(-depth-c.depth));
         walk(c.ref,path+'.'+c.index,space.map((a,i)=>a+v[i]),add(rotation,c.rotationBefore),depth+c.depth);
       }
     }
     walk(packet.spec.root,'0',[0,0,0],[0,1],0);return out;
   }
-  return Object.freeze({add,point,canonical,construct,encode,decode,occurrences});
+  return Object.freeze({add,point,canonical,stack,construct,encode,decode,occurrences});
 });

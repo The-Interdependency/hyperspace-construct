@@ -1,13 +1,19 @@
 # Spatial construction
 
-## Current revision target
+## Affixiation
 
-The owner corrected affixiation: append a circle at radius 1, halve every
-previous circle, and use the newest affixiate's bearing as the next attachment
-site. `-ing` applies radial halving internally and joins as one atomic affixiate.
-The authoritative [construction specification](../docs/construction-spec.md)
-also records the `a word` SPACE attachment example and sentence shared radius.
-The implementation documented below awaits that revision.
+The [construction specification](../docs/construction-spec.md) applies at each
+scale. Each new participant enters at radius 1 and halves the preceding radii.
+
+| Local frame | Reading order | Local radii |
+|---|---|---|
+| `running` | `run`, inserted `n`, `-ing` | ¼, ½, 1 |
+| `run` | `r`, `u`, `n` | ¼, ½, 1 |
+| `-ing` | `i`, `n`, `g` | ¼, ½, 1 |
+| `making` | retained `mak`, `-ing` | ½, 1 |
+
+The suffix contributes one attachment to the word. Open it to inspect all
+three letters. The three occurrences of `n` in `running` have distinct paths.
 
 The emitter constructs actual local unit-circle stacks, sums bearings, places
 SPACE entry rays and attaches retained child interiors. It emits binary
@@ -30,7 +36,9 @@ node tools/spatial.js inspect spatial/generated/running.gnl
 Outputs: `running.gnl`, `happiness.gnl`, `reductionism.gnl`,
 `unendurability.gnl`, `making.gnl`, `co-operate.gnl`, `dying.gnl`,
 `07541996-n.gnl` and `happiness.definitions.gnl`. Differing existing outputs
-are refused; build into a fresh directory to review a revision.
+are refused. If the default directory holds HCS1 outputs, move it aside before
+running the commands above. To compare revisions without touching it, use
+`node tools/spatial.js build-examples /tmp/hc-spatial-revision`.
 
 ```sh
 node tools/spatial.js build-examples /tmp/hc-spatial-revision
@@ -64,9 +72,11 @@ The construction rule is **bearings add**. This implementation treats
 bearings as clockwise turns from twelve o'clock, adds them exactly modulo one,
 and retains order in the cumulative bearings, radial depths and occurrence edges.
 
-For ordered children with complete local bearings `b_i`, cumulative bearing
-`t_i = (b_0 + ... + b_i) mod 1`. At recorded radial depth `d_i`, the child SPACE
-is `2^-d_i × (sin(2πt_i), cos(2πt_i), 0)` relative to parent SPACE.
+For each child with local bearing `b_i`, the entry turn is the preceding exit
+`t_(i-1)`, starting at zero. Its exit is `t_i = (t_(i-1) + b_i) mod 1`.
+Both rays have length `2^-d_i`. At turn `t` the endpoint relative to parent
+SPACE is `2^-d_i × (sin(2πt), cos(2πt), 0)`. The child's SPACE and translation
+use the entry ray. The child's exit supplies the next entry direction.
 The whole's bearing is the final sum, including every repeated occurrence.
 Exact rational turns are authoritative; Cartesian coordinates are floating-point
 evaluations of those turns. This is not an exact algebraic trigonometry engine.
@@ -75,11 +85,13 @@ Every local frame's structural SPACE is its origin `(0,0,0)`. The carrier's
 U+0020 scalar bearing at `(0,1,0)` is retained separately. Structural entry and
 the textual SPACE occurrence have different geometric roles; neither is dropped.
 
-Each local participant has its own unit circle centered on the same parent
-SPACE. Radial sequencing is a separate dyadic projection of that intrinsic unit
-circle. HC's existing sequence depths **1 through N** remain authoritative for
-this layer; affix letters retain depth zero and equal full radius. UCHC's
-different append-and-halve recurrence is not imported.
+Each local participant owns a unit circle centered on the same parent SPACE.
+Its depth counts later attachments in that frame. The emitter counts backwards
+once, while the checker independently halves earlier radii on every append.
+A retained U+0020 shares the following entry and contributes no extra halving.
+For explicit parts `["a"," ","word"]`, the two words have radii ½ and 1.
+The space and `word` enter at the exit bearing of `a`. Repeated spaces retain
+distinct occurrences. A trailing SPACE stays at full radius.
 
 Child-local interiors are translated to their child SPACE, rotated by the
 preceding cumulative bearing, and scaled by the recorded local dyadic depth.
@@ -95,8 +107,10 @@ Its spacing does not create an additional native geometric coordinate.
 Canonical compact records, exact Unicode scalars, side fields and interiors are
 retained. A partial source span creates a **view of that source**, rather than
 renaming the source or inventing a new root. The full original remains in the
-same file, including removed letters. A view's active bearing uses only its
-retained occurrences. Inserted glyphs retain their own canonical identities.
+same file, including removed letters. A view recomputes its local depths and
+bearing from retained occurrences. In `making`, the last retained letter `k`
+reaches radius 1 within `mak`. The source `make` still ends in `e` at radius 1.
+Inserted glyphs retain their own canonical identities.
 
 | Output | Explicit demonstrated spelling construction |
 | --- | --- |
@@ -133,22 +147,28 @@ commit, blob, field and license are in `inputs/definition.json`.
 
 ## Binary profile
 
-`hc.spatial/1` is a new, explicit profile. It does not replace or silently
-reinterpret `hc.gnl/1`. Both use the existing envelope:
+`hc.spatial/2` and the unchanged compact `hc.gnl/1` share the envelope
 
 `left4 | payload8n | radius8 | right4`
 
-The new payload starts `FE 48 43 53 31` (`FE HCS1`), followed by canonical
+The payload starts `FE 48 43 53 32` (`FE HCS2`), followed by canonical
 UTF-8 JSON containing the source closure, construction, selected alternative,
 retained alternatives and actual local geometric rays. There is one terminal
 radius byte in the outer gonol; recursively retained source gonols retain their
-own original radius fields. No new side-operation code is assigned.
+own original radius fields. For emitted words and definitions the byte counts
+attachments. For example, `running` retains byte 3 while its child depths are
+2, 1 and 0. No new side-operation code is assigned.
+
+The CLI `inspect` command and offline viewer can read historical `hc.spatial/1`
+files as labeled originals. The default decoder rejects HCS1. To inspect
+historical geometry explicitly use `S.decode(bytes,bearings,{allowLegacy:true})`.
+Only HCS2 is emitted. Rebuild from the source patch or supplied definition to
+change geometry. Relabeling a packet cannot migrate its rays.
 
 The spatial reader checks retained native sources, reconstructs every local
 frame and ray, and rejects mismatched geometry or envelope fields. It does not
 authenticate an untrusted file's claimed external provenance. The self-contained
-profile prioritizes inspectability; its 9–40 KiB demonstration files are not a
-claim of optimal compression.
+profile prioritizes inspectability over compression.
 
 The complete original bitstream is pageable and downloadable in the inspector.
 GIFs show the actual source envelopes while constructing a part and explicitly
@@ -205,11 +225,9 @@ at turn zero, used by SPACE.
 
 ## Preservation, validation and review
 
-The standalone spelling package's manifest and every declared member remain
-byte-identical to merged PR #4. Spatial code, definition prose, rendering tools
-and assets are outside that package. The original five-circle application is
-unchanged. Source changes are additive apart from this README entry and an
-ignored output directory.
+The spatial repair leaves the standalone spelling package at its merged PR #5
+state. Spatial code, definition prose, rendering tools and assets live outside
+that package. The original five-circle application is unchanged.
 
 `node tools/spatial-check.js` independently checks scalar sums, all emitted local
 rays and global child distances, source bytes/interiors, partial spans, order,
@@ -218,6 +236,4 @@ and every valid Unicode scalar. `docs/hc_msdmd.*` remains the historical PR #4
 metadata snapshot; this new module's live declarations are in `manifest.json`
 and its source contracts, not a falsely refreshed snapshot.
 
-To remove this layer, revert its additive source/manifest/README changes.
-No spelling migration, corpus rebuild, data deletion, merge or deployment is
-required. The generated HTML and GIFs are development outputs and can be rebuilt.
+The generated HTML and GIFs are development outputs and can be rebuilt.
