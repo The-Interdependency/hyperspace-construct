@@ -61,14 +61,20 @@ def scene(packet,f,upto,index,total,filebytes):
     child=frames[active['ref']] if f['kind']!='atom' else f
     label=name(f)
     im,d=canvas('Bearings add · SPACE is entry',f'Step {index}/{total}  •  Construct '+label)
-    text(d,(46,165),'UNIT CIRCLE',22,MUTED);text(d,(540,165),'CYLINDER / ORDER',22,MUTED)
+    text(d,(46,165),'CONCENTRIC RADII',22,MUTED);text(d,(540,165),'CYLINDER / ORDER',22,MUTED)
     cx,cy,r=235,390,163
     d.ellipse((cx-r,cy-r,cx+r,cy+r),outline=LINE,width=2)
     for c in rings[:upto]:
-        x,y=point(c['turn']);q=(cx+x*r,cy-y*r)
+        # Undo later halvings to show the actual prefix at this step.
+        rr=r*2**(active['depth']-c['depth'])
+        d.ellipse((cx-rr,cy-rr,cx+rr,cy+rr),outline=LINE,width=1)
+        x,y=point(c['turn']);q=(cx+x*rr,cy-y*rr)
         color=ACCENT if c is active else LINE
         d.line((cx,cy,*q),fill=color,width=5 if c is active else 2)
         d.ellipse((q[0]-6,q[1]-6,q[0]+6,q[1]+6),fill=color)
+        if 'exitRay' in c:
+            x,y=point(c['entryRay']['turn']);u,v=cx+x*rr,cy-y*rr
+            d.ellipse((u-8,v-8,u+8,v+8),outline=FG,width=2)
     d.ellipse((cx-6,cy-6,cx+6,cy+6),fill=FG);text(d,(cx-40,cy+13),'SPACE',20)
     text(d,(cx-27,cy-r-33),'0 turn',20,MUTED)
     step=min(32,270/max(1,len(rings)-1));rx,ry=120,28
@@ -81,8 +87,8 @@ def scene(packet,f,upto,index,total,filebytes):
         text(d,(811,y0-13),f'{i+1} '+name(cn)[:7],17,color)
     text(d,(46,585),f'Child {upto}/{len(rings)}: '+name(child),25)
     text(d,(46,628),'local '+turn(child['bearing'])+'  →  accumulated '+turn(active['turn'])+' turn',22,mono=True)
-    text(d,(46,668),f'Intrinsic radius 1.  Radial sequence: 2^−{active["depth"]}.',22,MUTED)
-    text(d,(46,704),'The child keeps its own SPACE and complete interior.',21,MUTED)
+    text(d,(46,668),f'Radius at this step 1. Final depth {active["depth"]} in this whole.',22,MUTED)
+    text(d,(46,704),'Hollow marks show SPACE entry. Solid marks show exit.',21,MUTED)
     source=packet['spec']['sourceRecords'].get(child['identity'])
     data=bytes.fromhex(source) if source else filebytes
     bits_panel(d,data,('Source '+child['identity']) if source else 'Emitted spatial .gnl · binary envelope')
@@ -91,12 +97,15 @@ def scene(packet,f,upto,index,total,filebytes):
 def animation(filename):
     src=ROOT/'spatial/generated'/filename;raw=src.read_bytes()
     packet=json.loads(subprocess.check_output(['node','tools/spatial.js','inspect',str(src)],cwd=ROOT))
+    if packet['schema']!='hc.spatial/2':raise ValueError('Rebuild spatial examples before rendering')
     frames=packet['geometry']['frames'];root=frames[packet['spec']['root']];steps=[]
     def visit(id):
         f=frames[id]
         if f['kind']=='atom':steps.append((f,1));return
         for i,c in enumerate(f['circles']):
             if frames[c['ref']]['kind']!='atom':visit(c['ref'])
+            # Reveal each intervening SPACE with the participant it enters.
+            if c['ref']=='catalog: .gnl' and i+1<len(f['circles']):continue
             steps.append((f,i+1))
     visit(root['id'])
     intro,d=canvas(filename,'The actual emitted file drives each construction step.')

@@ -1,7 +1,9 @@
 {
   "schema": "hc.spatial-module/1",
   "purpose": "Construct and serialize retained unit-circle stacks from HC spelling records and explicit definition spans.",
-  "source_base": "543e53497b8dae43334dae972bae762eb2a36437",
+  "source_base": "92aab3113521b900cd20cbdeef88c8be2c02daa9",
+  "spatial_profile": "hc.spatial/2",
+  "construction": "Append at radius 1 and halve previous participants independently in each local frame. SPACE retains the next entry without another halving.",
   "bearing_source": {
     "repository": "The-Interdependency/uchc",
     "commit": "ab5604d8a89ebf3e4d69df476a309a177a6425ad",
@@ -19,28 +21,29 @@
     "probability-equalized",
     "clockwise"
   ],
-  "scope": "Dependency-free HC implementation; consumes pinned bearing data, not a UCHC runtime. Does not transfer UCHC sequence recurrence or inference claims.",
+  "scope": "Dependency-free HC implementation of docs/construction-spec.md with pinned bearing data. No UCHC runtime or inference claims.",
   "boundaries": {
     "network": "none at runtime",
     "spelling_package": "package-manifest.json and all spelling-layer inputs remain unchanged",
-    "output": "New explicit spatial profile; existing hc.gnl/1 records remain readable and unchanged",
+    "output": "Emit FE HCS2. Historical HCS1 files are inspectable read-only. Compact hc.gnl/1 records remain byte-identical.",
     "source_text": "Exact scalars and declared spans; no case folding, normalization, parser, grammar or sense selection"
   },
   "validation": [
     "all 235 exact turns",
     "same-circle punctuation collisions",
     "local concentric unit circles",
+    "independent forward halving replay, ordered entry and exit rays, SPACE retention and partial views",
     "recursive identity and ordered occurrence preservation",
     "binary roundtrip and corruption refusal",
     "isolated spelling package unchanged"
   ],
   "rollout": "Separate spatial CLI and viewer; no merge or deployment implicit",
-  "rollback": "Remove the additive spatial module and its entry link",
+  "rollback": "Keep HCS2 files separate. Restore the previous spatial implementation only for historical replay.",
   "hmmm": [
     "full-Unicode probability profile: corpus, language weighting, unseen-character policy",
     "orthogonal category membership, order and plane",
     "14 unassigned side operations",
     "semantic and grammatical inference"
   ],
-  "clarification": "User: bearings add. Exact additive turns with SPACE-to-SPACE entry; no endpoint-bearing substitution."
+  "clarification": "Bearings add. Each child enters at its predecessor's exit. The whole exits at the cumulative turn."
 }

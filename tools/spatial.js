@@ -24,7 +24,10 @@ function builder(load){
     if(nodes[id])return id;
     const graph=G.resolve(name,n=>{const b=load(n);records[n]=Buffer.from(b).toString('hex');return b;});
     for(const [key,n] of Object.entries(graph.definitions)){
-      const node={identity:key,kind:n.kind,radius:n.radius,left:n.left,right:n.right,children:n.references.map((ref,i)=>({ref:'catalog:'+ref,depth:n.kind==='sequence'?i+1:0}))};
+      // Keep the compact envelope verbatim. Its reference order, not its
+      // historical occurrence depths, supplies the new local construction.
+      const {children}=S.stack(n.references.map(ref=>'catalog:'+ref));
+      const node={identity:key,kind:n.kind,radius:n.radius,left:n.left,right:n.right,children};
       if(n.kind==='atom')node.glyph=n.glyphs;
       else node.text=n.kind==='affix'?(n.hostSide==='left'?n.glyphs.slice(1):n.glyphs.slice(0,-1)):key.slice(0,-4);
       if(n.kind==='affix')node.hostSide=n.hostSide;
@@ -39,13 +42,13 @@ function builder(load){
     if(start===0 && end===chars.length)return id;
     const key=id+'#span:'+start+':'+end;
     if(nodes[key])return key;
-    let offset=0;const children=[];
+    let offset=0;const refs=[];
     for(const e of n.children){
       const count=[...textOf(e.ref)].length,a=Math.max(0,start-offset),b=Math.min(count,end-offset);
-      if(a<b)children.push({ref:view(e.ref,a,b),depth:e.depth});
+      if(a<b)refs.push(view(e.ref,a,b));
       offset+=count;
     }
-    nodes[key]={identity:n.identity,kind:'view',source:id,span:[start,end],text:chars.slice(start,end).join(''),radius:n.radius,left:n.left,right:n.right,children};
+    nodes[key]={identity:n.identity,kind:'view',source:id,span:[start,end],text:chars.slice(start,end).join(''),left:n.left,right:n.right,...S.stack(refs)};
     return key;
   }
   function literal(text){
@@ -60,9 +63,9 @@ function builder(load){
     const refs=[...text].map(g=>literal(g));
     if(refs.length>255)throw Error('A sequence exceeds the one-byte radius profile.');
     const id='literal:'+name;
-    nodes[id]={identity:name,kind:'sequence',text,radius:refs.length,left:0,right:0,children:refs.map((ref,i)=>({ref,depth:i+1}))};return id;
+    nodes[id]={identity:name,kind:'sequence',text,left:0,right:0,...S.stack(refs)};return id;
   }
-  const spec=(root,provenance)=>({schema:'hc.spatial-spec/1',display:'probability-equalized',bearingProfile:table.profile,bearingTableSha256:profileHash,root,nodes,sourceRecords:records,provenance});
+  const spec=(root,provenance)=>({schema:'hc.spatial-spec/2',display:'probability-equalized',bearingProfile:table.profile,bearingTableSha256:profileHash,root,nodes,sourceRecords:records,provenance});
   return {nodes,canonical,view,literal,textOf,spec};
 }
 
@@ -81,33 +84,33 @@ function fromPatch(p,load,alternatives=[p],selection=0){
     return chars.slice(0,span[0]).join('')+inserts+chars.slice(span[1]).join('');
   });
   if((p.side==='prefix'?edited[1]+edited[0]:edited[0]+edited[1])!==p.target)throw Error('Operand edits do not produce the target.');
-  const children=p.ordered_segments.map((e,i)=>{
+  const refs=p.ordered_segments.map(e=>{
     const id=b.canonical(e.reference),node=b.nodes[id];
     const allowed=e.coordinates==='glyph'?node.kind==='atom':
       e.coordinates==='affix-body'?e.reference===p.affix_reference:
       e.coordinates==='root-glyphs'?e.reference===p.root_reference&&base.kind!=='affix':
       e.coordinates==='base-affix-body'?e.reference===p.root_reference&&base.kind==='affix':false;
     if(!allowed)throw Error('Segment source coordinates do not match canonical identity.');
-    return {ref:b.view(id,...e.span),depth:i+1};
+    return b.view(id,...e.span);
   });
-  const text=children.map(e=>b.textOf(e.ref)).join('');
+  const text=refs.map(b.textOf).join('');
   if(text!==p.target)throw Error('Patch does not reconstruct target.');
-  if(children.length>255)throw Error('Word exceeds one-byte radius profile.');
+  if(refs.length>255)throw Error('Word exceeds one-byte radius profile.');
   const root='word:'+G.filename(p.target);
-  b.nodes[root]={identity:G.filename(p.target),kind:'word',text,radius:children.length,left:0,right:0,children};
+  b.nodes[root]={identity:G.filename(p.target),kind:'word',text,left:0,right:0,...S.stack(refs)};
   return S.construct(b.spec(root,{kind:'spelling-patch',selectedAlternative:selection,alternatives:copy(alternatives),claim:'Spelling compatibility, not semantic selection or geometric derivation of the spelling edit'}),bearings);
 }
 
 function fromDefinition(input,load){
   if(input.schema!=='hc.definition-input/1'||!Array.isArray(input.parts)||input.parts.join('')!==input.text||!input.parts.length)throw Error('Definition needs explicit exact parts covering all source text.');
   G.filename(input.id);G.filename(input.term);
-  const b=builder(load),children=input.parts.map((part,i)=>({ref:b.literal(part),depth:i+1}));
-  if(children.length>255)throw Error('Definition exceeds one-byte radius profile.');
+  const b=builder(load),refs=input.parts.map(b.literal);
+  if(refs.length>255)throw Error('Definition exceeds one-byte radius profile.');
   const root='definition:'+input.id;
-  b.nodes[root]={identity:input.id+'.gnl',kind:'definition',text:input.text,radius:children.length,left:0,right:0,children};
+  b.nodes[root]={identity:input.id+'.gnl',kind:'definition',text:input.text,left:0,right:0,...S.stack(refs)};
   const packet=S.construct(b.spec(root,{kind:'definition',input:copy(input),claim:'Exact supplied definition spans; no parsing, grammar, meaning recovery or sense selection'}),bearings);
   const parent=copy(packet.spec),collection='definitions:'+input.term;
-  parent.nodes[collection]={identity:input.term+'.definitions.gnl',kind:'definitions',text:input.text,radius:1,left:0,right:0,children:[{ref:root,depth:1}]};parent.root=collection;
+  parent.nodes[collection]={identity:input.term+'.definitions.gnl',kind:'definitions',text:input.text,left:0,right:0,...S.stack([root])};parent.root=collection;
   return [packet,S.construct(parent,bearings)];
 }
 function fromDefinitions(inputs,load){
@@ -119,7 +122,7 @@ function fromDefinitions(inputs,load){
     spec[field][id]=value;
   }
   const root='definitions:'+inputs[0].term;
-  spec.nodes[root]={identity:inputs[0].term+'.definitions.gnl',kind:'definitions',text:inputs.map(i=>i.text).join(''),radius:inputs.length,left:0,right:0,children:packets.map((p,i)=>({ref:p.spec.root,depth:i+1}))};
+  spec.nodes[root]={identity:inputs[0].term+'.definitions.gnl',kind:'definitions',text:inputs.map(i=>i.text).join(''),left:0,right:0,...S.stack(packets.map(p=>p.spec.root))};
   spec.root=root;spec.provenance={kind:'definitions',inputs:copy(inputs),claim:'Explicit ordered definitions; no inferred relation or sense preference'};
   return [...packets,S.construct(spec,bearings)];
 }
@@ -145,7 +148,9 @@ function main(args){
     }
     for(const p of fromDefinition(readJSON(path.join(ROOT,'spatial/inputs/definition.json')),load))console.log(savePacket(out,p));
   }else if(command==='inspect'){
-    const p=S.decode(fs.readFileSync(args[0]),bearings);console.log(JSON.stringify(p,null,2));
+    const p=S.decode(fs.readFileSync(args[0]),bearings,{allowLegacy:true});
+    if(p.schema==='hc.spatial/1')console.error('Historical hc.spatial/1 geometry. Rebuild from source for append-and-halve radii.');
+    console.log(JSON.stringify(p,null,2));
   }else if(command==='definition'){
     for(const p of fromDefinitions(readJSON(args[0]),load))console.log(savePacket(args[1],p));
   }else if(command==='word'){

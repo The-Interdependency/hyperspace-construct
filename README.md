@@ -6,10 +6,11 @@ The [current construction specification](docs/construction-spec.md) records the
 owner's corrected rule: each affixiation adds a circle at radius 1 and halves
 every earlier circle. Affixiates apply that rule internally and participate as
 atomic wholes. It also defines the English master lists and recursive stack
-hierarchy. The existing spatial emitter is awaiting revision to this rule.
+hierarchy. In the spatial emitter, both `run | n | -ing` and the three letters
+inside `-ing` now occupy ¼, ½ and 1 of their own local radius.
 
-Spatial word and definition construction is now available as a separate,
-dependency-free layer. Run `node tools/spatial.js build-examples` and
+Spatial word and definition construction uses the dependency-free HCS2 profile.
+Run `node tools/spatial.js build-examples`, `node tools/spatial-check.js` and
 `node tools/spatial-view.js`, then open
 `spatial/generated/Spatial-Construction.html`. It emits all seven demonstration
 words as binary `.gnl` files, retains their recursive interiors, and uses additive
@@ -45,7 +46,8 @@ Build its standalone distribution with `python3 tools/package.py build --output 
 
 Audio and video remain the sixth and seventh circles for later work.
 
-**hmmm:** The specified side fields and radial depths retain the construction. Full spatial exit placement and the reserved structural operators remain separate work.
+**hmmm:** This emitter requires witnessed spelling patches or explicit definition
+parts. The reserved punctuation and sentence operators remain separate work.
 
 HC code is MIT licensed; see `LICENSE`. The spelling inventories retain their
 source licenses and attribution in [English/source/](English/source/README.md).
